@@ -1,0 +1,1146 @@
+{
+  "Abrams": [
+    {
+      "filename": "Neco Arc - Abrams as Neco Kouma (Big Model).zip",
+      "asset": "Neco-Arc-Abrams-as-Neco-Kouma-Big-Model.zip",
+      "size": 21345929,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Abrams as Neco Kouma (Original Size).zip",
+      "asset": "Neco-Arc-Abrams-as-Neco-Kouma-Original-Size.zip",
+      "size": 21339472,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Abrams - HUD Animations.zip",
+      "asset": "Neco-Arc-Abrams-HUD-Animations.zip",
+      "size": 1281546,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Abrams - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Abrams-Voice-Lines-and-Ability-Music.zip",
+      "size": 5862872,
+      "kind": "audio"
+    }
+  ],
+  "Apollo": [
+    {
+      "filename": "Neco Arc - Apollo as Neco Noel (Big Model).zip",
+      "asset": "Neco-Arc-Apollo-as-Neco-Noel-Big-Model.zip",
+      "size": 20987311,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Apollo as Neco Noel (Original Size).zip",
+      "asset": "Neco-Arc-Apollo-as-Neco-Noel-Original-Size.zip",
+      "size": 20981414,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Apollo - HUD Animations.zip",
+      "asset": "Neco-Arc-Apollo-HUD-Animations.zip",
+      "size": 8560817,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Apollo - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Apollo-Voice-Lines-and-Ability-Music.zip",
+      "size": 31879260,
+      "kind": "audio"
+    }
+  ],
+  "Baba": [
+    {
+      "filename": "Neco Arc - Baba as Neco Chaos (Big Model).zip",
+      "asset": "Neco-Arc-Baba-as-Neco-Chaos-Big-Model.zip",
+      "size": 19174194,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Baba as Neco Chaos (Original Size).zip",
+      "asset": "Neco-Arc-Baba-as-Neco-Chaos-Original-Size.zip",
+      "size": 19174290,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Baba - HUD Animations.zip",
+      "asset": "Neco-Arc-Baba-HUD-Animations.zip",
+      "size": 602319,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Baba - Voice Lines, Sounds and Ability Music.zip",
+      "asset": "Neco-Arc-Baba-Voice-Lines-Sounds-and-Ability-Music.zip",
+      "size": 48983434,
+      "kind": "audio"
+    }
+  ],
+  "Bebop": [
+    {
+      "filename": "Neco Arc - Bebop as Neco Arc (Big Model).zip",
+      "asset": "Neco-Arc-Bebop-as-Neco-Arc-Big-Model.zip",
+      "size": 63110359,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Bebop as Neco Arc (Original Size).zip",
+      "asset": "Neco-Arc-Bebop-as-Neco-Arc-Original-Size.zip",
+      "size": 66824453,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Bebop - HUD Animations.zip",
+      "asset": "Neco-Arc-Bebop-HUD-Animations.zip",
+      "size": 1309590,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Bebop - Voice Lines and Sounds.zip",
+      "asset": "Neco-Arc-Bebop-Voice-Lines-and-Sounds.zip",
+      "size": 270972717,
+      "kind": "audio"
+    }
+  ],
+  "Billy": [
+    {
+      "filename": "Neco Arc - Billy as Neco Saber (Big Model).zip",
+      "asset": "Neco-Arc-Billy-as-Neco-Saber-Big-Model.zip",
+      "size": 16992434,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Billy as Neco Saber (Original Size).zip",
+      "asset": "Neco-Arc-Billy-as-Neco-Saber-Original-Size.zip",
+      "size": 17006352,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Billy - HUD Animations.zip",
+      "asset": "Neco-Arc-Billy-HUD-Animations.zip",
+      "size": 2326068,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Billy - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Billy-Voice-Lines-and-Ability-Music.zip",
+      "size": 11481555,
+      "kind": "audio"
+    }
+  ],
+  "Calico": [
+    {
+      "filename": "Neco Arc - Calico as Neco Len (Big Model).zip",
+      "asset": "Neco-Arc-Calico-as-Neco-Len-Big-Model.zip",
+      "size": 30187386,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Calico as Neco Len (Original Size).zip",
+      "asset": "Neco-Arc-Calico-as-Neco-Len-Original-Size.zip",
+      "size": 30186120,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Calico - HUD Animations.zip",
+      "asset": "Neco-Arc-Calico-HUD-Animations.zip",
+      "size": 598699,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Calico - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Calico-Voice-Lines-and-Ability-Music.zip",
+      "size": 953591,
+      "kind": "audio"
+    }
+  ],
+  "Celeste": [
+    {
+      "filename": "Neco Arc - Celeste as Neco Dead Apostle Noel (Big Model).zip",
+      "asset": "Neco-Arc-Celeste-as-Neco-Dead-Apostle-Noel-Big-Model.zip",
+      "size": 7418401,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Celeste as Neco Dead Apostle Noel (Original Size).zip",
+      "asset": "Neco-Arc-Celeste-as-Neco-Dead-Apostle-Noel-Original-Size.zip",
+      "size": 7404994,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Celeste - HUD Animations.zip",
+      "asset": "Neco-Arc-Celeste-HUD-Animations.zip",
+      "size": 1090005,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Celeste - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Celeste-Voice-Lines-and-Ability-Music.zip",
+      "size": 16126967,
+      "kind": "audio"
+    }
+  ],
+  "Deadman Danny": [
+    {
+      "filename": "Neco Arc - Deadman Danny as Neco Mech-Hisui (Big Model).zip",
+      "asset": "Neco-Arc-Deadman-Danny-as-Neco-Mech-Hisui-Big-Model.zip",
+      "size": 55619720,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Deadman Danny as Neco Mech-Hisui (Original Size).zip",
+      "asset": "Neco-Arc-Deadman-Danny-as-Neco-Mech-Hisui-Original-Size.zip",
+      "size": 55617563,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Deadman Danny - HUD Animations.zip",
+      "asset": "Neco-Arc-Deadman-Danny-HUD-Animations.zip",
+      "size": 1223340,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Deadman Danny - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Deadman-Danny-Voice-Lines-and-Ability-Music.zip",
+      "size": 2874854,
+      "kind": "audio"
+    }
+  ],
+  "Doorman": [
+    {
+      "filename": "Neco Arc - Doorman as Neco Archetype Earth (Big Model).zip",
+      "asset": "Neco-Arc-Doorman-as-Neco-Archetype-Earth-Big-Model.zip",
+      "size": 23366213,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Doorman as Neco Archetype Earth (Original Size).zip",
+      "asset": "Neco-Arc-Doorman-as-Neco-Archetype-Earth-Original-Size.zip",
+      "size": 23357296,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Doorman - HUD Animations.zip",
+      "asset": "Neco-Arc-Doorman-HUD-Animations.zip",
+      "size": 679349,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Doorman - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Doorman-Voice-Lines-and-Ability-Music.zip",
+      "size": 1776969,
+      "kind": "audio"
+    }
+  ],
+  "Drifter": [
+    {
+      "filename": "Neco Arc - Drifter as Neco Wallachia (Big Model).zip",
+      "asset": "Neco-Arc-Drifter-as-Neco-Wallachia-Big-Model.zip",
+      "size": 7361534,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Drifter as Neco Wallachia (Original Size).zip",
+      "asset": "Neco-Arc-Drifter-as-Neco-Wallachia-Original-Size.zip",
+      "size": 7356076,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Drifter - HUD Animations.zip",
+      "asset": "Neco-Arc-Drifter-HUD-Animations.zip",
+      "size": 777791,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Drifter - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Drifter-Voice-Lines-and-Ability-Music.zip",
+      "size": 2262451,
+      "kind": "audio"
+    }
+  ],
+  "Dynamo": [
+    {
+      "filename": "Neco Arc - Dynamo as Neco Ciel (Big Model).zip",
+      "asset": "Neco-Arc-Dynamo-as-Neco-Ciel-Big-Model.zip",
+      "size": 21733631,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Dynamo as Neco Ciel (Original Size).zip",
+      "asset": "Neco-Arc-Dynamo-as-Neco-Ciel-Original-Size.zip",
+      "size": 21804426,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Dynamo - HUD Animations.zip",
+      "asset": "Neco-Arc-Dynamo-HUD-Animations.zip",
+      "size": 731649,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Dynamo - Voice Lines, Sounds and Ability Music.zip",
+      "asset": "Neco-Arc-Dynamo-Voice-Lines-Sounds-and-Ability-Music.zip",
+      "size": 27248620,
+      "kind": "audio"
+    }
+  ],
+  "Graves": [
+    {
+      "filename": "Neco Arc - Graves as Hisui and Kohaku (Big Model).zip",
+      "asset": "Neco-Arc-Graves-as-Hisui-and-Kohaku-Big-Model.zip",
+      "size": 40501000,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Graves as Hisui and Kohaku (Original Size).zip",
+      "asset": "Neco-Arc-Graves-as-Hisui-and-Kohaku-Original-Size.zip",
+      "size": 40556692,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Graves - HUD Animations.zip",
+      "asset": "Neco-Arc-Graves-HUD-Animations.zip",
+      "size": 738228,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Graves - Voice Lines, Sounds and Ability Music.zip",
+      "asset": "Neco-Arc-Graves-Voice-Lines-Sounds-and-Ability-Music.zip",
+      "size": 29551603,
+      "kind": "audio"
+    }
+  ],
+  "Grey Talon": [
+    {
+      "filename": "Neco Arc - Grey Talon as Neco Akiha Vermilion (Big Model).zip",
+      "asset": "Neco-Arc-Grey-Talon-as-Neco-Akiha-Vermilion-Big-Model.zip",
+      "size": 22256559,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Grey Talon as Neco Akiha Vermilion (Original Size).zip",
+      "asset": "Neco-Arc-Grey-Talon-as-Neco-Akiha-Vermilion-Original-Size.zip",
+      "size": 22243204,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Grey Talon - HUD Animations.zip",
+      "asset": "Neco-Arc-Grey-Talon-HUD-Animations.zip",
+      "size": 666988,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Grey Talon - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Grey-Talon-Voice-Lines-and-Ability-Music.zip",
+      "size": 14885707,
+      "kind": "audio"
+    }
+  ],
+  "Haze": [
+    {
+      "filename": "Neco Arc - Haze as Neco Kohaku (Big Model).zip",
+      "asset": "Neco-Arc-Haze-as-Neco-Kohaku-Big-Model.zip",
+      "size": 10722814,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Haze as Neco Kohaku (Original Size).zip",
+      "asset": "Neco-Arc-Haze-as-Neco-Kohaku-Original-Size.zip",
+      "size": 10722552,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Haze - HUD Animations.zip",
+      "asset": "Neco-Arc-Haze-HUD-Animations.zip",
+      "size": 1447065,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Haze - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Haze-Voice-Lines-and-Ability-Music.zip",
+      "size": 25028351,
+      "kind": "audio"
+    }
+  ],
+  "Holliday": [
+    {
+      "filename": "Neco Arc - Holliday as Neco Sion Eltnam Atlasia (Big Model).zip",
+      "asset": "Neco-Arc-Holliday-as-Neco-Sion-Eltnam-Atlasia-Big-Model.zip",
+      "size": 15838756,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Holliday as Neco Sion Eltnam Atlasia (Original Size).zip",
+      "asset": "Neco-Arc-Holliday-as-Neco-Sion-Eltnam-Atlasia-Original-Size.zip",
+      "size": 15840670,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Holliday - HUD Animations.zip",
+      "asset": "Neco-Arc-Holliday-HUD-Animations.zip",
+      "size": 669111,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Holliday - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Holliday-Voice-Lines-and-Ability-Music.zip",
+      "size": 1677579,
+      "kind": "audio"
+    }
+  ],
+  "Infernus": [
+    {
+      "filename": "Neco Arc - Infernus as Neco Vlov (Big Model).zip",
+      "asset": "Neco-Arc-Infernus-as-Neco-Vlov-Big-Model.zip",
+      "size": 20457925,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Infernus as Neco Vlov (Original Size).zip",
+      "asset": "Neco-Arc-Infernus-as-Neco-Vlov-Original-Size.zip",
+      "size": 20454160,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Infernus - HUD Animations.zip",
+      "asset": "Neco-Arc-Infernus-HUD-Animations.zip",
+      "size": 954431,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Infernus - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Infernus-Voice-Lines-and-Ability-Music.zip",
+      "size": 10855646,
+      "kind": "audio"
+    }
+  ],
+  "Ivy": [
+    {
+      "filename": "Neco Arc - Ivy as Neco Riesbyfe Stridberg (Big Model).zip",
+      "asset": "Neco-Arc-Ivy-as-Neco-Riesbyfe-Stridberg-Big-Model.zip",
+      "size": 39009850,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Ivy as Neco Riesbyfe Stridberg (Original Size).zip",
+      "asset": "Neco-Arc-Ivy-as-Neco-Riesbyfe-Stridberg-Original-Size.zip",
+      "size": 39003038,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Ivy - HUD Animations.zip",
+      "asset": "Neco-Arc-Ivy-HUD-Animations.zip",
+      "size": 648684,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Ivy - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Ivy-Voice-Lines-and-Ability-Music.zip",
+      "size": 1936968,
+      "kind": "audio"
+    }
+  ],
+  "Kelvin": [
+    {
+      "filename": "Neco Arc - Kelvin as Neco Santa (Big Model).zip",
+      "asset": "Neco-Arc-Kelvin-as-Neco-Santa-Big-Model.zip",
+      "size": 40330541,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Kelvin as Neco Santa (Original Size).zip",
+      "asset": "Neco-Arc-Kelvin-as-Neco-Santa-Original-Size.zip",
+      "size": 40323499,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Kelvin - HUD Animations.zip",
+      "asset": "Neco-Arc-Kelvin-HUD-Animations.zip",
+      "size": 1008822,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Kelvin - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Kelvin-Voice-Lines-and-Ability-Music.zip",
+      "size": 22577748,
+      "kind": "audio"
+    }
+  ],
+  "Lady Geist": [
+    {
+      "filename": "Neco Arc - Lady Geist as Neco Aoko (Big Model).zip",
+      "asset": "Neco-Arc-Lady-Geist-as-Neco-Aoko-Big-Model.zip",
+      "size": 15941534,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Lady Geist as Neco Aoko (Original Size).zip",
+      "asset": "Neco-Arc-Lady-Geist-as-Neco-Aoko-Original-Size.zip",
+      "size": 15931267,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Lady Geist - HUD Animations.zip",
+      "asset": "Neco-Arc-Lady-Geist-HUD-Animations.zip",
+      "size": 971540,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Lady Geist - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Lady-Geist-Voice-Lines-and-Ability-Music.zip",
+      "size": 11336865,
+      "kind": "audio"
+    }
+  ],
+  "Lash": [
+    {
+      "filename": "Neco Arc - Lash as Neco Arc Chaos (Big Model).zip",
+      "asset": "Neco-Arc-Lash-as-Neco-Arc-Chaos-Big-Model.zip",
+      "size": 19932760,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Lash as Neco Arc Chaos (Original Size).zip",
+      "asset": "Neco-Arc-Lash-as-Neco-Arc-Chaos-Original-Size.zip",
+      "size": 19942343,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Lash - HUD Animations.zip",
+      "asset": "Neco-Arc-Lash-HUD-Animations.zip",
+      "size": 645525,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Lash - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Lash-Voice-Lines-and-Ability-Music.zip",
+      "size": 26055797,
+      "kind": "audio"
+    }
+  ],
+  "McGinnis": [
+    {
+      "filename": "Neco Arc - McGinnis as Neco Ryougi Shiki (Big Model).zip",
+      "asset": "Neco-Arc-McGinnis-as-Neco-Ryougi-Shiki-Big-Model.zip",
+      "size": 34055648,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - McGinnis as Neco Ryougi Shiki (Original Size).zip",
+      "asset": "Neco-Arc-McGinnis-as-Neco-Ryougi-Shiki-Original-Size.zip",
+      "size": 34048476,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - McGinnis - HUD Animations.zip",
+      "asset": "Neco-Arc-McGinnis-HUD-Animations.zip",
+      "size": 626909,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - McGinnis - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-McGinnis-Voice-Lines-and-Ability-Music.zip",
+      "size": 1248063,
+      "kind": "audio"
+    }
+  ],
+  "Mina": [
+    {
+      "filename": "Neco Arc - Mina as Neco Sion Tatari (Big Model).zip",
+      "asset": "Neco-Arc-Mina-as-Neco-Sion-Tatari-Big-Model.zip",
+      "size": 9038817,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Mina as Neco Sion Tatari (Original Size).zip",
+      "asset": "Neco-Arc-Mina-as-Neco-Sion-Tatari-Original-Size.zip",
+      "size": 9034396,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Mina - HUD Animations.zip",
+      "asset": "Neco-Arc-Mina-HUD-Animations.zip",
+      "size": 670509,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Mina - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Mina-Voice-Lines-and-Ability-Music.zip",
+      "size": 1576116,
+      "kind": "audio"
+    }
+  ],
+  "Mirage": [
+    {
+      "filename": "Neco Arc - Mirage as Neco Hisui (Big Model).zip",
+      "asset": "Neco-Arc-Mirage-as-Neco-Hisui-Big-Model.zip",
+      "size": 30694480,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Mirage as Neco Hisui (Original Size).zip",
+      "asset": "Neco-Arc-Mirage-as-Neco-Hisui-Original-Size.zip",
+      "size": 30688407,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Mirage - HUD Animations.zip",
+      "asset": "Neco-Arc-Mirage-HUD-Animations.zip",
+      "size": 849092,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Mirage - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Mirage-Voice-Lines-and-Ability-Music.zip",
+      "size": 14104180,
+      "kind": "audio"
+    }
+  ],
+  "Mo & Krill": [
+    {
+      "filename": "Neco Arc - Mo & Krill as Neco Miyako (Big Model).zip",
+      "asset": "Neco-Arc-Mo-and-Krill-as-Neco-Miyako-Big-Model.zip",
+      "size": 20404407,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Mo & Krill as Neco Miyako (Original Size).zip",
+      "asset": "Neco-Arc-Mo-and-Krill-as-Neco-Miyako-Original-Size.zip",
+      "size": 20404504,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Mo & Krill - HUD Animations.zip",
+      "asset": "Neco-Arc-Mo-and-Krill-HUD-Animations.zip",
+      "size": 1458533,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Mo & Krill - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Mo-and-Krill-Voice-Lines-and-Ability-Music.zip",
+      "size": 18592002,
+      "kind": "audio"
+    }
+  ],
+  "Nurse Harrow": [
+    {
+      "filename": "Neco Arc - Nurse Harrow as Neco White Len (Big Model).zip",
+      "asset": "Neco-Arc-Nurse-Harrow-as-Neco-White-Len-Big-Model.zip",
+      "size": 31882292,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Nurse Harrow as Neco White Len (Original Size).zip",
+      "asset": "Neco-Arc-Nurse-Harrow-as-Neco-White-Len-Original-Size.zip",
+      "size": 31870306,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Nurse Harrow - HUD Animations.zip",
+      "asset": "Neco-Arc-Nurse-Harrow-HUD-Animations.zip",
+      "size": 647003,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Nurse Harrow - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Nurse-Harrow-Voice-Lines-and-Ability-Music.zip",
+      "size": 2541660,
+      "kind": "audio"
+    }
+  ],
+  "Paige": [
+    {
+      "filename": "Neco Arc - Paige as Neco Mash (Big Model).zip",
+      "asset": "Neco-Arc-Paige-as-Neco-Mash-Big-Model.zip",
+      "size": 35049281,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Paige as Neco Mash (Original Size).zip",
+      "asset": "Neco-Arc-Paige-as-Neco-Mash-Original-Size.zip",
+      "size": 35046894,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Paige - HUD Animations.zip",
+      "asset": "Neco-Arc-Paige-HUD-Animations.zip",
+      "size": 2136708,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Paige - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Paige-Voice-Lines-and-Ability-Music.zip",
+      "size": 13791751,
+      "kind": "audio"
+    }
+  ],
+  "Paradox": [
+    {
+      "filename": "Neco Arc - Paradox as Neco Akiha (Big Model).zip",
+      "asset": "Neco-Arc-Paradox-as-Neco-Akiha-Big-Model.zip",
+      "size": 13552802,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Paradox as Neco Akiha (Original Size).zip",
+      "asset": "Neco-Arc-Paradox-as-Neco-Akiha-Original-Size.zip",
+      "size": 13672718,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Paradox - HUD Animations.zip",
+      "asset": "Neco-Arc-Paradox-HUD-Animations.zip",
+      "size": 834856,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Paradox - Voice Lines, Sounds and Ability Music.zip",
+      "asset": "Neco-Arc-Paradox-Voice-Lines-Sounds-and-Ability-Music.zip",
+      "size": 27894171,
+      "kind": "audio"
+    }
+  ],
+  "Pocket": [
+    {
+      "filename": "Neco Arc - Pocket as Neco Nanaya Shiki (Big Model).zip",
+      "asset": "Neco-Arc-Pocket-as-Neco-Nanaya-Shiki-Big-Model.zip",
+      "size": 28256022,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Pocket as Neco Nanaya Shiki (Original Size).zip",
+      "asset": "Neco-Arc-Pocket-as-Neco-Nanaya-Shiki-Original-Size.zip",
+      "size": 28249729,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Pocket - HUD Animations.zip",
+      "asset": "Neco-Arc-Pocket-HUD-Animations.zip",
+      "size": 797579,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Pocket - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Pocket-Voice-Lines-and-Ability-Music.zip",
+      "size": 28925868,
+      "kind": "audio"
+    }
+  ],
+  "Rat King": [
+    {
+      "filename": "Neco Arc - Rat King as King Neco Arc (Big Model).zip",
+      "asset": "Neco-Arc-Rat-King-as-King-Neco-Arc-Big-Model.zip",
+      "size": 115582169,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Rat King as King Neco Arc (Original Size).zip",
+      "asset": "Neco-Arc-Rat-King-as-King-Neco-Arc-Original-Size.zip",
+      "size": 115582238,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Rat King - HUD Animations.zip",
+      "asset": "Neco-Arc-Rat-King-HUD-Animations.zip",
+      "size": 1050275,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Rat King - Voice Lines, Sounds and Ability Music.zip",
+      "asset": "Neco-Arc-Rat-King-Voice-Lines-Sounds-and-Ability-Music.zip",
+      "size": 39058382,
+      "kind": "audio"
+    }
+  ],
+  "Rem": [
+    {
+      "filename": "Neco Arc - Rem as Neco Arc (Big Model).zip",
+      "asset": "Neco-Arc-Rem-as-Neco-Arc-Big-Model.zip",
+      "size": 20919093,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Rem as Neco Arc (Original Size).zip",
+      "asset": "Neco-Arc-Rem-as-Neco-Arc-Original-Size.zip",
+      "size": 20919187,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Rem - HUD Animations.zip",
+      "asset": "Neco-Arc-Rem-HUD-Animations.zip",
+      "size": 1600864,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Rem - Voice Lines, Sounds and Ability Music.zip",
+      "asset": "Neco-Arc-Rem-Voice-Lines-Sounds-and-Ability-Music.zip",
+      "size": 145946011,
+      "kind": "audio"
+    }
+  ],
+  "Seven": [
+    {
+      "filename": "Neco Arc - Seven as Neco The Count of Monte Cristo (Big Model).zip",
+      "asset": "Neco-Arc-Seven-as-Neco-The-Count-of-Monte-Cristo-Big-Model.zip",
+      "size": 13863936,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Seven as Neco The Count of Monte Cristo (Original Size).zip",
+      "asset": "Neco-Arc-Seven-as-Neco-The-Count-of-Monte-Cristo-Original-Size.zip",
+      "size": 13855869,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Seven - HUD Animations.zip",
+      "asset": "Neco-Arc-Seven-HUD-Animations.zip",
+      "size": 763679,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Seven - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Seven-Voice-Lines-and-Ability-Music.zip",
+      "size": 13469038,
+      "kind": "audio"
+    }
+  ],
+  "Shiv": [
+    {
+      "filename": "Neco Arc - Shiv as Neco Shiki (Big Model).zip",
+      "asset": "Neco-Arc-Shiv-as-Neco-Shiki-Big-Model.zip",
+      "size": 7108365,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Shiv as Neco Shiki (Original Size).zip",
+      "asset": "Neco-Arc-Shiv-as-Neco-Shiki-Original-Size.zip",
+      "size": 7104242,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Shiv - HUD Animations.zip",
+      "asset": "Neco-Arc-Shiv-HUD-Animations.zip",
+      "size": 1470490,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Shiv - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Shiv-Voice-Lines-and-Ability-Music.zip",
+      "size": 30172086,
+      "kind": "audio"
+    }
+  ],
+  "Silver": [
+    {
+      "filename": "Neco Arc - Silver as Red Neco Arc (Big Model).zip",
+      "asset": "Neco-Arc-Silver-as-Red-Neco-Arc-Big-Model.zip",
+      "size": 25745054,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Silver as Red Neco Arc (Original Size).zip",
+      "asset": "Neco-Arc-Silver-as-Red-Neco-Arc-Original-Size.zip",
+      "size": 25737992,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Silver - HUD Animations.zip",
+      "asset": "Neco-Arc-Silver-HUD-Animations.zip",
+      "size": 942144,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Silver - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Silver-Voice-Lines-and-Ability-Music.zip",
+      "size": 14642174,
+      "kind": "audio"
+    }
+  ],
+  "Sinclair": [
+    {
+      "filename": "Neco Arc - Sinclair as Neco Arc & Riesbyfe Stridberg (Big Model).zip",
+      "asset": "Neco-Arc-Sinclair-as-Neco-Arc-and-Riesbyfe-Stridberg-Big-Model.zip",
+      "size": 16587564,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Sinclair as Neco Arc & Riesbyfe Stridberg (Original Size).zip",
+      "asset": "Neco-Arc-Sinclair-as-Neco-Arc-and-Riesbyfe-Stridberg-Original-Size.zip",
+      "size": 16592424,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Sinclair - HUD Animations.zip",
+      "asset": "Neco-Arc-Sinclair-HUD-Animations.zip",
+      "size": 1343143,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Sinclair - Voice Lines.zip",
+      "asset": "Neco-Arc-Sinclair-Voice-Lines.zip",
+      "size": 107108917,
+      "kind": "audio"
+    }
+  ],
+  "Solomon": [
+    {
+      "filename": "Neco Arc - Solomon as Neco Mario Gallo Bestino (Big Model).zip",
+      "asset": "Neco-Arc-Solomon-as-Neco-Mario-Gallo-Bestino-Big-Model.zip",
+      "size": 28950102,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Solomon as Neco Mario Gallo Bestino (Original Size).zip",
+      "asset": "Neco-Arc-Solomon-as-Neco-Mario-Gallo-Bestino-Original-Size.zip",
+      "size": 29386401,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Solomon - HUD Animations.zip",
+      "asset": "Neco-Arc-Solomon-HUD-Animations.zip",
+      "size": 1541250,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Solomon - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Solomon-Voice-Lines-and-Ability-Music.zip",
+      "size": 20973310,
+      "kind": "audio"
+    }
+  ],
+  "Venator": [
+    {
+      "filename": "Neco Arc - Venator as Neco Powered Ciel (Big Model).zip",
+      "asset": "Neco-Arc-Venator-as-Neco-Powered-Ciel-Big-Model.zip",
+      "size": 25151444,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Venator as Neco Powered Ciel (Original Size).zip",
+      "asset": "Neco-Arc-Venator-as-Neco-Powered-Ciel-Original-Size.zip",
+      "size": 25149172,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Venator - HUD Animations.zip",
+      "asset": "Neco-Arc-Venator-HUD-Animations.zip",
+      "size": 1420221,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Venator - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Venator-Voice-Lines-and-Ability-Music.zip",
+      "size": 6376257,
+      "kind": "audio"
+    }
+  ],
+  "Victor": [
+    {
+      "filename": "Neco Arc - Victor as Neco Mech-Hisui & Kohaku (Big Model).zip",
+      "asset": "Neco-Arc-Victor-as-Neco-Mech-Hisui-and-Kohaku-Big-Model.zip",
+      "size": 18616526,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Victor as Neco Mech-Hisui & Kohaku (Original Size).zip",
+      "asset": "Neco-Arc-Victor-as-Neco-Mech-Hisui-and-Kohaku-Original-Size.zip",
+      "size": 18613151,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Victor - HUD Animations.zip",
+      "asset": "Neco-Arc-Victor-HUD-Animations.zip",
+      "size": 1712689,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Victor - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Victor-Voice-Lines-and-Ability-Music.zip",
+      "size": 2682088,
+      "kind": "audio"
+    }
+  ],
+  "Vindicta": [
+    {
+      "filename": "Neco Arc - Vindicta as Neco Satsuki Yumizuka (Big Model).zip",
+      "asset": "Neco-Arc-Vindicta-as-Neco-Satsuki-Yumizuka-Big-Model.zip",
+      "size": 7646472,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Vindicta as Neco Satsuki Yumizuka (Original Size).zip",
+      "asset": "Neco-Arc-Vindicta-as-Neco-Satsuki-Yumizuka-Original-Size.zip",
+      "size": 7638120,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Vindicta - HUD Animations.zip",
+      "asset": "Neco-Arc-Vindicta-HUD-Animations.zip",
+      "size": 1235040,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Vindicta - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Vindicta-Voice-Lines-and-Ability-Music.zip",
+      "size": 5255998,
+      "kind": "audio"
+    }
+  ],
+  "Violet": [
+    {
+      "filename": "Neco Arc - Violet as Neco Arc V (Big Model).zip",
+      "asset": "Neco-Arc-Violet-as-Neco-Arc-V-Big-Model.zip",
+      "size": 81313852,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Violet as Neco Arc V (Original Size).zip",
+      "asset": "Neco-Arc-Violet-as-Neco-Arc-V-Original-Size.zip",
+      "size": 81303195,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Violet - HUD Animations.zip",
+      "asset": "Neco-Arc-Violet-HUD-Animations.zip",
+      "size": 1600610,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Violet - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Violet-Voice-Lines-and-Ability-Music.zip",
+      "size": 122614428,
+      "kind": "audio"
+    }
+  ],
+  "Viscous": [
+    {
+      "filename": "Neco Arc - Viscous as Neco Arc & Mech-Hisui (Big Model).zip",
+      "asset": "Neco-Arc-Viscous-as-Neco-Arc-and-Mech-Hisui-Big-Model.zip",
+      "size": 29822388,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Viscous as Neco Arc & Mech-Hisui (Original Size).zip",
+      "asset": "Neco-Arc-Viscous-as-Neco-Arc-and-Mech-Hisui-Original-Size.zip",
+      "size": 29821722,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Viscous - HUD Animations.zip",
+      "asset": "Neco-Arc-Viscous-HUD-Animations.zip",
+      "size": 2053668,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Viscous - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Viscous-Voice-Lines-and-Ability-Music.zip",
+      "size": 6423510,
+      "kind": "audio"
+    }
+  ],
+  "Vyper": [
+    {
+      "filename": "Neco Arc - Vyper as Neco Roa (Big Model).zip",
+      "asset": "Neco-Arc-Vyper-as-Neco-Roa-Big-Model.zip",
+      "size": 10568015,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Vyper as Neco Roa (Original Size).zip",
+      "asset": "Neco-Arc-Vyper-as-Neco-Roa-Original-Size.zip",
+      "size": 10554155,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Vyper - HUD Animations.zip",
+      "asset": "Neco-Arc-Vyper-HUD-Animations.zip",
+      "size": 851430,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Vyper - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Vyper-Voice-Lines-and-Ability-Music.zip",
+      "size": 15993481,
+      "kind": "audio"
+    }
+  ],
+  "Warden": [
+    {
+      "filename": "Neco Arc - Warden as Necoco-Necocolight (Big Model).zip",
+      "asset": "Neco-Arc-Warden-as-Necoco-Necocolight-Big-Model.zip",
+      "size": 25351956,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Warden as Necoco-Necocolight (Original Size).zip",
+      "asset": "Neco-Arc-Warden-as-Necoco-Necocolight-Original-Size.zip",
+      "size": 25340880,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Warden - HUD Animations.zip",
+      "asset": "Neco-Arc-Warden-HUD-Animations.zip",
+      "size": 2136781,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Warden - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Warden-Voice-Lines-and-Ability-Music.zip",
+      "size": 13667672,
+      "kind": "audio"
+    }
+  ],
+  "Wraith": [
+    {
+      "filename": "Neco Arc - Wraith as Neco Dust of Osiris (Big Model).zip",
+      "asset": "Neco-Arc-Wraith-as-Neco-Dust-of-Osiris-Big-Model.zip",
+      "size": 18713719,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Wraith as Neco Dust of Osiris (Original Size).zip",
+      "asset": "Neco-Arc-Wraith-as-Neco-Dust-of-Osiris-Original-Size.zip",
+      "size": 18706541,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Wraith - HUD Animations.zip",
+      "asset": "Neco-Arc-Wraith-HUD-Animations.zip",
+      "size": 678953,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Wraith - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Wraith-Voice-Lines-and-Ability-Music.zip",
+      "size": 1782665,
+      "kind": "audio"
+    }
+  ],
+  "Yamato": [
+    {
+      "filename": "Neco Arc - Yamato as Neco Ushiwakamaru (Big Model).zip",
+      "asset": "Neco-Arc-Yamato-as-Neco-Ushiwakamaru-Big-Model.zip",
+      "size": 43344599,
+      "kind": "big"
+    },
+    {
+      "filename": "Neco Arc - Yamato as Neco Ushiwakamaru (Original Size).zip",
+      "asset": "Neco-Arc-Yamato-as-Neco-Ushiwakamaru-Original-Size.zip",
+      "size": 43331170,
+      "kind": "original"
+    },
+    {
+      "filename": "Neco Arc - Yamato - HUD Animations.zip",
+      "asset": "Neco-Arc-Yamato-HUD-Animations.zip",
+      "size": 1631930,
+      "kind": "hud"
+    },
+    {
+      "filename": "Neco Arc - Yamato - Voice Lines and Ability Music.zip",
+      "asset": "Neco-Arc-Yamato-Voice-Lines-and-Ability-Music.zip",
+      "size": 3723634,
+      "kind": "audio"
+    }
+  ]
+}

@@ -1,0 +1,618 @@
+{
+  "Abrams": {
+    "file": "assets/dances/abrams.glb",
+    "center": [
+      -0.0123,
+      0.0043,
+      -0.103
+    ],
+    "size": [
+      2.0533,
+      2.0293,
+      2.0067
+    ],
+    "duration": 21.4
+  },
+  "Apollo": {
+    "file": "assets/dances/apollo.glb",
+    "center": [
+      0.0405,
+      -0.0042,
+      -0.1175
+    ],
+    "size": [
+      2.1696,
+      1.9841,
+      1.9814
+    ],
+    "duration": 18.5667
+  },
+  "Baba": {
+    "file": "assets/dances/baba.glb",
+    "center": [
+      -0.0211,
+      -0.0204,
+      -0.0574
+    ],
+    "size": [
+      0.8064,
+      1.1479,
+      0.7348
+    ],
+    "duration": 2.3667
+  },
+  "Bebop": {
+    "file": "assets/dances/bebop.glb",
+    "center": [
+      0.3032,
+      -0.005,
+      -0.5114
+    ],
+    "size": [
+      7.3904,
+      1.926,
+      4.3786
+    ],
+    "duration": 12.3667
+  },
+  "Billy": {
+    "file": "assets/dances/billy.glb",
+    "center": [
+      0.0026,
+      0.005,
+      -0.2958
+    ],
+    "size": [
+      1.2421,
+      1.9435,
+      1.737
+    ],
+    "duration": 2.0333
+  },
+  "Calico": {
+    "file": "assets/dances/calico.glb",
+    "center": [
+      0.1694,
+      0.0076,
+      -0.2378
+    ],
+    "size": [
+      2.311,
+      2.0892,
+      1.6699
+    ],
+    "duration": 7.3333
+  },
+  "Celeste": {
+    "file": "assets/dances/celeste.glb",
+    "center": [
+      0.0288,
+      0.0011,
+      -0.1448
+    ],
+    "size": [
+      1.4729,
+      1.8888,
+      1.9175
+    ],
+    "duration": 4.7667
+  },
+  "Deadman Danny": {
+    "file": "assets/dances/deadman-danny.glb",
+    "center": [
+      -0.0944,
+      0.0047,
+      0.0278
+    ],
+    "size": [
+      2.1148,
+      2.0898,
+      2.0963
+    ],
+    "duration": 15.4333
+  },
+  "Doorman": {
+    "file": "assets/dances/doorman.glb",
+    "center": [
+      -0.0539,
+      0.0009,
+      -0.2599
+    ],
+    "size": [
+      1.5286,
+      1.9943,
+      1.7559
+    ],
+    "duration": 12.3667
+  },
+  "Drifter": {
+    "file": "assets/dances/drifter.glb",
+    "center": [
+      -0.0247,
+      -0.0017,
+      -0.0969
+    ],
+    "size": [
+      2.2191,
+      2.3644,
+      2.2474
+    ],
+    "duration": 20.9
+  },
+  "Dynamo": {
+    "file": "assets/dances/dynamo.glb",
+    "center": [
+      0.0131,
+      -0.0343,
+      -0.1447
+    ],
+    "size": [
+      1.1781,
+      1.8389,
+      1.7426
+    ],
+    "duration": 8.2333
+  },
+  "Graves": {
+    "file": "assets/dances/graves.glb",
+    "center": [
+      -0.2362,
+      -0.5437,
+      1.0582
+    ],
+    "size": [
+      4.4931,
+      2.5095,
+      3.2575
+    ],
+    "duration": 18.8333
+  },
+  "Grey Talon": {
+    "file": "assets/dances/grey-talon.glb",
+    "center": [
+      0.1879,
+      0.007,
+      0.0042
+    ],
+    "size": [
+      2.2998,
+      2.0546,
+      2.0126
+    ],
+    "duration": 2.4667
+  },
+  "Haze": {
+    "file": "assets/dances/haze.glb",
+    "center": [
+      -0.1341,
+      0.0163,
+      -0.2216
+    ],
+    "size": [
+      2.4522,
+      2.0992,
+      2.2252
+    ],
+    "duration": 4.8667
+  },
+  "Holliday": {
+    "file": "assets/dances/holliday.glb",
+    "center": [
+      -0.1303,
+      0.004,
+      0.2119
+    ],
+    "size": [
+      2.5573,
+      2.1293,
+      2.4643
+    ],
+    "duration": 10.6
+  },
+  "Infernus": {
+    "file": "assets/dances/infernus.glb",
+    "center": [
+      0.0899,
+      0.0033,
+      -0.0295
+    ],
+    "size": [
+      1.3802,
+      1.9658,
+      2.224
+    ],
+    "duration": 7.8
+  },
+  "Ivy": {
+    "file": "assets/dances/ivy.glb",
+    "center": [
+      0.0724,
+      0.0025,
+      -0.2217
+    ],
+    "size": [
+      1.7976,
+      2.0329,
+      1.5354
+    ],
+    "duration": 4.1
+  },
+  "Kelvin": {
+    "file": "assets/dances/kelvin.glb",
+    "center": [
+      -0.0102,
+      0.0003,
+      1.0601
+    ],
+    "size": [
+      1.3822,
+      2.4346,
+      4.0204
+    ],
+    "duration": 0.6333
+  },
+  "Lady Geist": {
+    "file": "assets/dances/lady-geist.glb",
+    "center": [
+      -0.0324,
+      0.0002,
+      -0.2172
+    ],
+    "size": [
+      2.112,
+      1.9791,
+      2.3586
+    ],
+    "duration": 6.7
+  },
+  "Lash": {
+    "file": "assets/dances/lash.glb",
+    "center": [
+      0.0142,
+      0.0047,
+      -0.219
+    ],
+    "size": [
+      1.2376,
+      1.8941,
+      1.5837
+    ],
+    "duration": 2.3667
+  },
+  "McGinnis": {
+    "file": "assets/dances/mcginnis.glb",
+    "center": [
+      0.0706,
+      0.0005,
+      -0.0579
+    ],
+    "size": [
+      1.7589,
+      2.0047,
+      1.9155
+    ],
+    "duration": 11.6667
+  },
+  "Mina": {
+    "file": "assets/dances/mina.glb",
+    "center": [
+      0.0561,
+      0.0042,
+      -0.2377
+    ],
+    "size": [
+      1.4151,
+      2.1339,
+      1.6281
+    ],
+    "duration": 10.7667
+  },
+  "Mirage": {
+    "file": "assets/dances/mirage.glb",
+    "center": [
+      -0.0616,
+      0.0148,
+      -0.2764
+    ],
+    "size": [
+      1.6144,
+      2.0214,
+      1.6235
+    ],
+    "duration": 2.2667
+  },
+  "Mo & Krill": {
+    "file": "assets/dances/mo-krill.glb",
+    "center": [
+      0.0174,
+      0.0041,
+      -0.0715
+    ],
+    "size": [
+      2.1296,
+      1.841,
+      2.1259
+    ],
+    "duration": 19.6333
+  },
+  "Nurse Harrow": {
+    "file": "assets/dances/nurse-harrow.glb",
+    "center": [
+      -0.0114,
+      0.0173,
+      0.0186
+    ],
+    "size": [
+      1.2952,
+      1.9936,
+      2.1864
+    ],
+    "duration": 5.2
+  },
+  "Paige": {
+    "file": "assets/dances/paige.glb",
+    "center": [
+      -0.0081,
+      0.0015,
+      -0.2033
+    ],
+    "size": [
+      1.7626,
+      1.9934,
+      1.9285
+    ],
+    "duration": 6.1
+  },
+  "Paradox": {
+    "file": "assets/dances/paradox.glb",
+    "center": [
+      -0.0003,
+      -0.1576,
+      -0.1698
+    ],
+    "size": [
+      1.4779,
+      1.8816,
+      1.4805
+    ],
+    "duration": 3.8333
+  },
+  "Pocket": {
+    "file": "assets/dances/pocket.glb",
+    "center": [
+      0.0853,
+      0.0044,
+      -0.0296
+    ],
+    "size": [
+      2.1638,
+      1.9512,
+      2.2971
+    ],
+    "duration": 16.0667
+  },
+  "Rat King": {
+    "file": "assets/dances/rat-king.glb",
+    "center": [
+      -0.0036,
+      0,
+      -0.0654
+    ],
+    "size": [
+      2.6006,
+      4.3742,
+      1.9451
+    ],
+    "duration": 0
+  },
+  "Rem": {
+    "file": "assets/dances/rem.glb",
+    "center": [
+      0.0918,
+      -0.0314,
+      0.0417
+    ],
+    "size": [
+      1.3898,
+      1.6211,
+      0.9688
+    ],
+    "duration": 12.3667
+  },
+  "Seven": {
+    "file": "assets/dances/seven.glb",
+    "center": [
+      -0.0262,
+      0.0021,
+      -0.0288
+    ],
+    "size": [
+      2.1471,
+      2.0263,
+      2.1662
+    ],
+    "duration": 27.8667
+  },
+  "Shiv": {
+    "file": "assets/dances/shiv.glb",
+    "center": [
+      0.0853,
+      0.0044,
+      -0.0296
+    ],
+    "size": [
+      2.1638,
+      1.9512,
+      2.2971
+    ],
+    "duration": 16.0667
+  },
+  "Silver": {
+    "file": "assets/dances/silver.glb",
+    "center": [
+      -0.0599,
+      0.0049,
+      -0.0094
+    ],
+    "size": [
+      2.7005,
+      2.2073,
+      2.2738
+    ],
+    "duration": 15.3333
+  },
+  "Sinclair": {
+    "file": "assets/dances/sinclair.glb",
+    "center": [
+      0.0141,
+      0.0035,
+      -0.2791
+    ],
+    "size": [
+      3.6267,
+      2.0519,
+      1.9518
+    ],
+    "duration": 12.3667
+  },
+  "Solomon": {
+    "file": "assets/dances/solomon.glb",
+    "center": [
+      0.0031,
+      0.0018,
+      -0.022
+    ],
+    "size": [
+      2.1304,
+      1.9082,
+      2.1421
+    ],
+    "duration": 15.6667
+  },
+  "Venator": {
+    "file": "assets/dances/venator.glb",
+    "center": [
+      0.0271,
+      0.0595,
+      -0.2333
+    ],
+    "size": [
+      1.3608,
+      2.0547,
+      2.0641
+    ],
+    "duration": 15.7667
+  },
+  "Victor": {
+    "file": "assets/dances/victor.glb",
+    "center": [
+      0.0619,
+      0.0011,
+      -0.045
+    ],
+    "size": [
+      4.694,
+      2.1986,
+      2.2755
+    ],
+    "duration": 77.3
+  },
+  "Vindicta": {
+    "file": "assets/dances/vindicta.glb",
+    "center": [
+      0.0472,
+      0.0046,
+      -0.1325
+    ],
+    "size": [
+      1.857,
+      2.0279,
+      1.7563
+    ],
+    "duration": 15.9667
+  },
+  "Violet": {
+    "file": "assets/dances/violet.glb",
+    "center": [
+      0.0059,
+      -0.0478,
+      0.0198
+    ],
+    "size": [
+      1.9285,
+      2.2223,
+      2.0682
+    ],
+    "duration": 27.8667
+  },
+  "Viscous": {
+    "file": "assets/dances/viscous.glb",
+    "center": [
+      0.0718,
+      0.0045,
+      -0.0401
+    ],
+    "size": [
+      3.7494,
+      2.0886,
+      2.4752
+    ],
+    "duration": 61.8333
+  },
+  "Vyper": {
+    "file": "assets/dances/vyper.glb",
+    "center": [
+      0.1346,
+      0.0056,
+      0.1033
+    ],
+    "size": [
+      2.0306,
+      2.3402,
+      2.447
+    ],
+    "duration": 3.1667
+  },
+  "Warden": {
+    "file": "assets/dances/warden.glb",
+    "center": [
+      0.0345,
+      0.0048,
+      0.1709
+    ],
+    "size": [
+      2.3024,
+      1.9594,
+      2.4984
+    ],
+    "duration": 8.8333
+  },
+  "Wraith": {
+    "file": "assets/dances/wraith.glb",
+    "center": [
+      0.0258,
+      0.0044,
+      -0.2466
+    ],
+    "size": [
+      1.3743,
+      2.1958,
+      2.0683
+    ],
+    "duration": 2.0667
+  },
+  "Yamato": {
+    "file": "assets/dances/yamato.glb",
+    "center": [
+      0.0159,
+      0.0057,
+      -0.1778
+    ],
+    "size": [
+      2.153,
+      1.9724,
+      1.763
+    ],
+    "duration": 15.9333
+  }
+}

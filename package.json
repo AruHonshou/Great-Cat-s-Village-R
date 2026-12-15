@@ -1,0 +1,17 @@
+{
+  "name": "great-cats-village-selector",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild client/stage.js --bundle --minify --format=esm --legal-comments=linked --outfile=site/character-stage.js",
+    "measure": "node tools/measure-dances.mjs",
+    "test": "node --test tools/catalog.test.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10",
+    "gltfpack": "0.24.0"
+  }
+}

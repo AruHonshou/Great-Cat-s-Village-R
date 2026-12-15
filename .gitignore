@@ -6,3 +6,6 @@ receiver/wrangler.json
 *.csv
 *.pem
 receiver/
+
+.work/
+__pycache__/

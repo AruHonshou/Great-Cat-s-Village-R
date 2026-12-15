@@ -1,0 +1,618 @@
+{
+  "Abrams": {
+    "name": "Neco Kouma",
+    "accent": "#93ace7",
+    "portrait": "assets/portraits/abrams-portrait.webp",
+    "card": "assets/portraits/abrams-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Apollo": {
+    "name": "Neco Noel",
+    "accent": "#ee858c",
+    "portrait": "assets/portraits/apollo-portrait.webp",
+    "card": "assets/portraits/apollo-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Baba": {
+    "name": "Neco Chaos",
+    "accent": "#b4c8e0",
+    "portrait": "assets/portraits/baba-portrait.webp",
+    "card": "assets/portraits/baba-card.webp",
+    "frame": [
+      280,
+      380,
+      14,
+      65,
+      266,
+      268
+    ]
+  },
+  "Bebop": {
+    "name": "Neco Arc",
+    "accent": "#ffad74",
+    "portrait": "assets/portraits/bebop-portrait.webp",
+    "card": "assets/portraits/bebop-card.webp",
+    "frame": [
+      280,
+      380,
+      13,
+      3,
+      253,
+      374
+    ]
+  },
+  "Billy": {
+    "name": "Neco Saber",
+    "accent": "#5acbab",
+    "portrait": "assets/portraits/billy-portrait.webp",
+    "card": "assets/portraits/billy-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Calico": {
+    "name": "Neco Len",
+    "accent": "#a5bcff",
+    "portrait": "assets/portraits/calico-portrait.webp",
+    "card": "assets/portraits/calico-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Celeste": {
+    "name": "Neco Dead Apostle Noel",
+    "accent": "#ff76b1",
+    "portrait": "assets/portraits/celeste-portrait.webp",
+    "card": "assets/portraits/celeste-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Deadman Danny": {
+    "name": "Neco Mech-Hisui",
+    "accent": "#df90e9",
+    "portrait": "assets/portraits/deadman-danny-portrait.webp",
+    "card": "assets/portraits/deadman-danny-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Doorman": {
+    "name": "Neco Archetype Earth",
+    "accent": "#ffcd80",
+    "portrait": "assets/portraits/doorman-portrait.webp",
+    "card": "assets/portraits/doorman-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Drifter": {
+    "name": "Neco Wallachia",
+    "accent": "#edb85f",
+    "portrait": "assets/portraits/drifter-portrait.webp",
+    "card": "assets/portraits/drifter-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Dynamo": {
+    "name": "Neco Ciel",
+    "accent": "#6699ff",
+    "portrait": "assets/portraits/dynamo-portrait.webp",
+    "card": "assets/portraits/dynamo-card.webp",
+    "frame": [
+      280,
+      380,
+      27,
+      6,
+      222,
+      356
+    ]
+  },
+  "Graves": {
+    "name": "Hisui and Kohaku",
+    "accent": "#ff708c",
+    "portrait": "assets/portraits/graves-portrait.webp",
+    "card": "assets/portraits/graves-card.webp",
+    "frame": [
+      240,
+      320,
+      0,
+      49,
+      236,
+      227
+    ]
+  },
+  "Grey Talon": {
+    "name": "Neco Akiha Vermilion",
+    "accent": "#f54b65",
+    "portrait": "assets/portraits/grey-talon-portrait.webp",
+    "card": "assets/portraits/grey-talon-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Haze": {
+    "name": "Neco Kohaku",
+    "accent": "#ff7884",
+    "portrait": "assets/portraits/haze-portrait.webp",
+    "card": "assets/portraits/haze-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Holliday": {
+    "name": "Neco Sion Eltnam Atlasia",
+    "accent": "#ce88d9",
+    "portrait": "assets/portraits/holliday-portrait.webp",
+    "card": "assets/portraits/holliday-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Infernus": {
+    "name": "Neco Vlov",
+    "accent": "#9abdfa",
+    "portrait": "assets/portraits/infernus-portrait.webp",
+    "card": "assets/portraits/infernus-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Ivy": {
+    "name": "Neco Riesbyfe Stridberg",
+    "accent": "#bac8ff",
+    "portrait": "assets/portraits/ivy-portrait.webp",
+    "card": "assets/portraits/ivy-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Kelvin": {
+    "name": "Neco Santa",
+    "accent": "#ff6566",
+    "portrait": "assets/portraits/kelvin-portrait.webp",
+    "card": "assets/portraits/kelvin-card.webp",
+    "frame": [
+      280,
+      380,
+      8,
+      56,
+      263,
+      267
+    ]
+  },
+  "Lady Geist": {
+    "name": "Neco Aoko",
+    "accent": "#ff5867",
+    "portrait": "assets/portraits/lady-geist-portrait.webp",
+    "card": "assets/portraits/lady-geist-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Lash": {
+    "name": "Neco Arc Chaos",
+    "accent": "#b2b9d8",
+    "portrait": "assets/portraits/lash-portrait.webp",
+    "card": "assets/portraits/lash-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "McGinnis": {
+    "name": "Neco Ryougi Shiki",
+    "accent": "#f15261",
+    "portrait": "assets/portraits/mcginnis-portrait.webp",
+    "card": "assets/portraits/mcginnis-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Mina": {
+    "name": "Neco Sion Tatari",
+    "accent": "#b08ce1",
+    "portrait": "assets/portraits/mina-portrait.webp",
+    "card": "assets/portraits/mina-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Mirage": {
+    "name": "Neco Hisui",
+    "accent": "#75dbe7",
+    "portrait": "assets/portraits/mirage-portrait.webp",
+    "card": "assets/portraits/mirage-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Mo & Krill": {
+    "name": "Neco Miyako",
+    "accent": "#ff6750",
+    "portrait": "assets/portraits/mo-krill-portrait.webp",
+    "card": "assets/portraits/mo-krill-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Nurse Harrow": {
+    "name": "Neco White Len",
+    "accent": "#ff91a2",
+    "portrait": "assets/portraits/nurse-harrow-portrait.webp",
+    "card": "assets/portraits/nurse-harrow-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Paige": {
+    "name": "Neco Mash",
+    "accent": "#a18aff",
+    "portrait": "assets/portraits/paige-portrait.webp",
+    "card": "assets/portraits/paige-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Paradox": {
+    "name": "Neco Akiha",
+    "accent": "#52cffa",
+    "portrait": "assets/portraits/paradox-portrait.webp",
+    "card": "assets/portraits/paradox-card.webp",
+    "frame": [
+      280,
+      380,
+      23,
+      1,
+      234,
+      378
+    ]
+  },
+  "Pocket": {
+    "name": "Neco Nanaya Shiki",
+    "accent": "#82a1f0",
+    "portrait": "assets/portraits/pocket-portrait.webp",
+    "card": "assets/portraits/pocket-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Rat King": {
+    "name": "King Neco Arc",
+    "accent": "#ffbc41",
+    "portrait": "assets/portraits/rat-king-portrait.webp",
+    "card": "assets/portraits/rat-king-card.webp",
+    "frame": [
+      280,
+      380,
+      8,
+      68,
+      263,
+      243
+    ]
+  },
+  "Rem": {
+    "name": "Neco Arc",
+    "accent": "#ffbd72",
+    "portrait": "assets/portraits/rem-portrait.webp",
+    "card": "assets/portraits/rem-card.webp",
+    "frame": [
+      280,
+      380,
+      41,
+      21,
+      197,
+      340
+    ]
+  },
+  "Seven": {
+    "name": "Neco The Count of Monte Cristo",
+    "accent": "#eabf67",
+    "portrait": "assets/portraits/seven-portrait.webp",
+    "card": "assets/portraits/seven-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Shiv": {
+    "name": "Neco Shiki",
+    "accent": "#8ea6eb",
+    "portrait": "assets/portraits/shiv-portrait.webp",
+    "card": "assets/portraits/shiv-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Silver": {
+    "name": "Red Neco Arc",
+    "accent": "#ff9c7e",
+    "portrait": "assets/portraits/silver-portrait.webp",
+    "card": "assets/portraits/silver-card.webp",
+    "frame": [
+      240,
+      320,
+      35,
+      43,
+      169,
+      262
+    ]
+  },
+  "Sinclair": {
+    "name": "Neco Arc & Riesbyfe Stridberg",
+    "accent": "#9ebfff",
+    "portrait": "assets/portraits/sinclair-portrait.webp",
+    "card": "assets/portraits/sinclair-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      134,
+      196,
+      227
+    ]
+  },
+  "Solomon": {
+    "name": "Neco Mario Gallo Bestino",
+    "accent": "#43d4c9",
+    "portrait": "assets/portraits/solomon-portrait.webp",
+    "card": "assets/portraits/solomon-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Venator": {
+    "name": "Neco Powered Ciel",
+    "accent": "#5099fb",
+    "portrait": "assets/portraits/venator-portrait.webp",
+    "card": "assets/portraits/venator-card.webp",
+    "frame": [
+      240,
+      320,
+      35,
+      43,
+      169,
+      262
+    ]
+  },
+  "Victor": {
+    "name": "Neco Mech-Hisui & Kohaku",
+    "accent": "#e080ce",
+    "portrait": "assets/portraits/victor-portrait.webp",
+    "card": "assets/portraits/victor-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      134,
+      196,
+      227
+    ]
+  },
+  "Vindicta": {
+    "name": "Neco Satsuki Yumizuka",
+    "accent": "#fbc968",
+    "portrait": "assets/portraits/vindicta-portrait.webp",
+    "card": "assets/portraits/vindicta-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Violet": {
+    "name": "Neco Arc V",
+    "accent": "#fac470",
+    "portrait": "assets/portraits/violet-portrait.webp",
+    "card": "assets/portraits/violet-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Viscous": {
+    "name": "Neco Arc & Mech-Hisui",
+    "accent": "#da8bef",
+    "portrait": "assets/portraits/viscous-portrait.webp",
+    "card": "assets/portraits/viscous-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      134,
+      196,
+      227
+    ]
+  },
+  "Vyper": {
+    "name": "Neco Roa",
+    "accent": "#f55969",
+    "portrait": "assets/portraits/vyper-portrait.webp",
+    "card": "assets/portraits/vyper-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Warden": {
+    "name": "Necoco-Necocolight",
+    "accent": "#ef94b3",
+    "portrait": "assets/portraits/warden-portrait.webp",
+    "card": "assets/portraits/warden-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Wraith": {
+    "name": "Neco Dust of Osiris",
+    "accent": "#b786ff",
+    "portrait": "assets/portraits/wraith-portrait.webp",
+    "card": "assets/portraits/wraith-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  },
+  "Yamato": {
+    "name": "Neco Ushiwakamaru",
+    "accent": "#b5a3f4",
+    "portrait": "assets/portraits/yamato-portrait.webp",
+    "card": "assets/portraits/yamato-card.webp",
+    "frame": [
+      280,
+      380,
+      42,
+      51,
+      196,
+      310
+    ]
+  }
+}
