@@ -1,40 +1,25 @@
-CREDITS AND SOURCE ATTRIBUTION
+GREAT CAT’S VILLAGE R
+Credits and attribution
 
-NECO-ARC MODELS
-AruHonshou created all 44 Neco-Arc models for Great Cat’s Village R.
-JustNerro’s Neco Arc Remake was the inspiration for their design.
+Neco-Arc models
+AruHonshou created all 44 models for the Deadlock mod. JustNerro’s Neco Arc
+Remake (CC BY-NC-SA) inspired their design.
 
-REFERENCE ARTWORK
-The original source notes list JustNerro’s Neco Arc Remake under
-CC BY-NC-SA. That attribution describes the reference model.
+Village and characters
+The Great Cat’s Village R stage and Neco-Arc dialogue portraits come from
+MELTY BLOOD: TYPE LUMINA (TYPE-MOON / Project LUMINA). Eiton created the
+original 3D conversion of the stage. AruHonshou adapted the village, moon
+and animation for the Deadlock Hideout.
 
-GRAVES
-The Thriller Part 2 dance and Great Cat’s Village background were supplied
-by the mod creator. Authorship remains with their respective creators.
+Animation references
+Thriller Part 2 (Graves), Rumba, Gangnam Style, Hip Hop Dancing and
+Neco Muscular Arc are credited to their respective creators.
 
-OTHER RESOURCES
-Neco Arc, related characters, voices, and illustrations belong to their
-respective rights holders. Artwork, GIFs, audio, and reference animations were
-supplied during the project. Their publication permissions must be considered separately.
-Earlier environment notes also identify Rumba, Gangnam Style, Hip Hop Dancing,
-and Neco Muscular Arc among the supplied reference resources. Preserve their
-applicable creator credits and redistribution terms.
+Great Cat’s Village R is an unofficial fan project. Deadlock belongs to Valve.
+The original characters, artwork, voices, music and animations belong to
+their respective rights holders.
 
-Deadlock and its original assets belong to Valve and their respective rights
-holders. This is an unofficial fan modification.
-
-DEVELOPMENT TOOLS (NOT REQUIRED FOR INSTALLATION)
-Source 2 Viewer / ValveResourceFormat: https://s2v.app/
-VPKEdit, the Source 2 resource compiler, Blender, and PulseSrcOps.
-
-WEBSITE DECORATIVE ANIMATIONS
-Seven original GIFs supplied by the project creator. Neco-Arc sprites identified in the supplied filenames as Melty Blood: Type Lumina. Character and game rights remain with their respective owners. The supplied GIF files are preserved unchanged; website SVG viewboxes crop only their transparent margins.
-
-VILLAGE AND STORY INTERFACE
-The Great Cat’s Village R stage originates in MELTY BLOOD: TYPE LUMINA
-(TYPE-MOON / Project LUMINA). Eiton created the original 3D conversion.
-AruHonshou supplied the Deadlock Hideout adaptation, including its village,
-moon and animation, and the 21 Neco-Arc portraits for the dialogue view.
-Zen Kaku Gothic New is distributed under the SIL Open Font License, see
-assets/fonts/LICENSE. Three.js and meshoptimizer license notices are in
-three-license.txt and meshoptimizer-license.txt.
+Website licenses
+Zen Kaku Gothic New (SIL Open Font License) — assets/fonts/LICENSE
+Three.js — three-license.txt and character-stage.js.LEGAL.txt
+meshoptimizer — meshoptimizer-license.txt

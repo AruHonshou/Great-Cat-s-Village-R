@@ -7,11 +7,11 @@ from zipfile import ZipFile
 
 import vpk
 
+from mod_paths import INDIVIDUAL as ARCHIVES
 from native_dance import NATIVE, export_glb
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / '.work'
-ARCHIVES = Path(r'C:\TODO SOBRE MODELADO DEADLOCK\mod completado\PERSONAJE DEADLOCK INDIVIDUAL')
 
 
 def model_path(hero, package):

@@ -6,10 +6,11 @@ import re
 from pathlib import Path
 from zipfile import ZipFile
 
+from mod_paths import INDIVIDUAL as ARCHIVES
+
 
 SITE = Path(__file__).resolve().parents[1] / "site"
 MANIFEST = SITE / "skins-downloads.json"
-ARCHIVES = Path(r"C:\TODO SOBRE MODELADO DEADLOCK\mod completado\PERSONAJE DEADLOCK INDIVIDUAL")
 KINDS = ("big", "original", "hud", "audio")
 
 

@@ -10,14 +10,14 @@ from zipfile import ZipFile
 
 from PIL import Image
 
+from mod_paths import COMPLETE
 from native_dance import read_model
 from pack_dances import PACK, ROOT, WORK
 
 
 BUILD = WORK / 'village'
 RAW = BUILD / 'raw/models'
-SOURCE = Path(r'C:\TODO SOBRE MODELADO DEADLOCK\mod completado\COMPLETO') / (
-    'Neco Arc - Hideout, Rem Room and Menus.zip')
+SOURCE = COMPLETE / 'Neco Arc - Hideout, Rem Room and Menus.zip'
 OUTPUT = ROOT / 'site/assets/village/village.glb'
 VILLAGE = 'aru_menu_village_r69'
 MOON = 'aru_menu_moon_r69'

@@ -87,8 +87,8 @@ export function conversations(lang,stats) {
       go('hud', '¿Cuándo sale la animación?', 'When does the animation play?'), skins),
 
     'faq-crates': scene(111, 'faq-compatibility',
-      'En los ZIP que revisamos, Navidad y las cajas incluyen archivos distintos llamados pak17_dir.vpk. Si reemplazas uno por el otro, pierdes parte del contenido.',
-      'The Christmas and crates ZIPs we checked contain different files named pak17_dir.vpk. Overwriting one with the other removes part of the content.',
+      'El refugio de Navidad y las cajas usan archivos distintos con el mismo nombre, pak17_dir.vpk. Si reemplazas uno por el otro, pierdes parte del contenido.',
+      'The Christmas hideout and crates use different files with the same name, pak17_dir.vpk. Overwriting one with the other removes part of the content.',
       go('hideout', 'Refugio de Navidad', 'Christmas hideout'),
       go('crates', 'Cajas y jarrones', 'Crates and vases'), fullMod),
 
@@ -107,8 +107,8 @@ export function conversations(lang,stats) {
       contents, go('report', '¿Cómo reporto un problema?', 'How do I report a problem?')),
 
     'faq-variants': scene(110, 'faq-gamebanana',
-      'La lista de GameBanana que revisamos para la versión 5.0 incluye Big Models y el refugio de Navidad. Original Size y el refugio normal no figuraban entre las descargas.',
-      'The GameBanana file list we checked for version 5.0 includes Big Models and the Christmas hideout. Original Size and the regular hideout weren’t listed for download.',
+      'La versión 5.0 publicada en GameBanana incluye Big Models y el refugio de Navidad. Original Size y el refugio normal quedaron fuera de esa versión.',
+      'Version 5.0 on GameBanana includes Big Models and the Christmas hideout. Original Size and the regular hideout were unavailable in that release.',
       go('big-models', 'Skins de Big Models', 'Big Models skins'),
       go('hideout', 'Refugio de Navidad', 'Christmas hideout'), fullMod),
 

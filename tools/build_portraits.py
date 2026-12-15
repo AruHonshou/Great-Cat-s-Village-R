@@ -1,6 +1,6 @@
 """Export the two in-game portraits from each individual skin ZIP.
 
-Requires Pillow and vpk. Pass the PERSONAJE DEADLOCK INDIVIDUAL directory
+Requires Pillow and vpk. Pass the individual mods directory
 as the optional first argument. No game installation or unpacked cache needed.
 Use --frames-only to refresh the card bounds from the existing WebP files.
 """
@@ -18,9 +18,10 @@ from pathlib import Path
 import vpk
 from PIL import Image
 
+from mod_paths import INDIVIDUAL as DEFAULT_SOURCE
+
 SITE = Path(__file__).resolve().parents[1] / "site"
 MANIFEST = SITE / "skins-portraits.json"
-DEFAULT_SOURCE = Path(r"C:\TODO SOBRE MODELADO DEADLOCK\mod completado\PERSONAJE DEADLOCK INDIVIDUAL")
 
 # Stage lighting based on each costume, hair and eye palette. Near-neutral
 # colors use a lighter tint to keep the stage readable on dark backgrounds.

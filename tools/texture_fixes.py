@@ -11,9 +11,10 @@ from zipfile import ZipFile
 import vpk
 from PIL import Image
 
+from mod_paths import INDIVIDUAL as ARCHIVES
+
 
 WORK = Path(__file__).resolve().parents[1] / ".work"
-ARCHIVES = Path(r"C:\TODO SOBRE MODELADO DEADLOCK\mod completado\PERSONAJE DEADLOCK INDIVIDUAL")
 
 # The two actors' materials occur in this order in each selection model.
 # These are the original VMAT texture directories, in the individual ZIPs.
