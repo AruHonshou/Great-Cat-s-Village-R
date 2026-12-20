@@ -19,6 +19,14 @@ const village=import('./character-stage.js').then(mod=>mod.showVillage($('#villa
   });
 let lang='es';
 try {lang=(localStorage.getItem('neco-language')||navigator.language).startsWith('es')?'es':'en'} catch{}
+const entryURL=new URL(location.href);
+const requested=entryURL.searchParams.get('lang');
+if(requested==='es'||requested==='en'){
+  lang=requested;
+  try{localStorage.setItem('neco-language',lang)}catch{}
+  entryURL.searchParams.delete('lang');
+  history.replaceState(history.state,'',entryURL);
+}
 const t=(es,en)=>lang==='es'?es:en;
 const name=(el,value)=>{el.title=value;el.setAttribute('aria-label',value)};
 let scenes,scene='',trail=[],choice=0,typing=0,started=false;
@@ -40,7 +48,7 @@ function settings(){
 function localize(){
   document.documentElement.lang=lang;
   settings();
-  scenes=conversations(lang,stats);
+  scenes=conversations(lang,stats,window.NECO_SITE_CONFIG?.duelUrl);
   document.dispatchEvent(new Event('neco:languagechange'));
   if(started)route(true);
 }
@@ -88,8 +96,10 @@ function makeOption(item,i){
   b.append(panel,title);
   if(item.href){
     b.href=item.href;
-    b.target='_blank';
-    b.rel='noopener noreferrer';
+    if(!item.sameTab){
+      b.target='_blank';
+      b.rel='noopener noreferrer';
+    }
   } else if(item.start){
     b.onclick=()=>{
       waitingForStart=false;
@@ -150,7 +160,8 @@ function route(instant=false,starting=false){
   const key=hash==='the-mod'?'project':hash;
   scene=key==='skins'||Object.hasOwn(scenes,key)?key:'home';
   const selecting=scene==='skins';
-  const intro=!started&&scene==='home';
+  const returning=!started&&hash==='home';
+  const intro=!started&&scene==='home'&&!returning;
   // Keep shared links to individual heroes and FAQ topics directly accessible.
   if(intro)waitingForStart=sound.locked;
   if(scene!=='home')waitingForStart=false;
@@ -190,11 +201,12 @@ function route(instant=false,starting=false){
   $('#mod-file').hidden=!node.file;
   $('#mod-file').textContent=node.file||'';
   const choices=waitingForStart?[{start:true,label:t('Empezar','Start')}]:node.choices;
+  $('#choices').classList.toggle('five',choices.length===5);
   strip.replaceChildren(...choices.map(makeOption));
   highlight(instant?old:0);
   if(scene==='donors')board.show(lang);
   if(scene==='creator')showDownloads();
-  typeLine(node.text,instant,intro);
+  typeLine(node.text,instant||returning,intro);
 }
 function showDownloads(){
   if(scene==='creator'){

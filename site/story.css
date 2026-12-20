@@ -118,6 +118,7 @@ html[lang="es"] #language [lang="es"],html[lang="en"] #language [lang="en"] {col
 }
 #story.ready :is(#choices,#supporters){opacity:1;visibility:visible;pointer-events:auto}
 #answers {display:grid;gap:inherit}
+#choices.five {top:42%;gap:1.35vh}
 #mod-file {
   position:relative;isolation:isolate;
   padding:.65em 1.35em .75em;color:white;text-align:center;
@@ -259,6 +260,8 @@ html[lang="es"] #language [lang="es"],html[lang="en"] #language [lang="en"] {col
   #speaker,#story.staged #speaker {left:50%;width:min(71vw,32dvh);top:calc(41% - min(71vw,32dvh))}
   #story.staged #speaker {top:calc(40% - min(71vw,32dvh))}
   #choices,#supporters {left:50%;width:86vw;top:54%;gap:1.03dvh}
+  #choices.five {top:51.5%;gap:.8dvh;min-height:0}
+  #choices.five .choice {height:min(5.65dvh,70px);font-size:clamp(13px,min(4vw,2.26dvh),24px)}
   #choices {min-height:32%;align-content:center;background:linear-gradient(180deg,transparent,#1d12404a 36%,transparent)}
   .choice {height:clamp(36px,6.1dvh,72px);font-size:clamp(15px,4.15vw,2.5dvh)}
   #supporters {height:37dvh;top:52%;width:92vw;font-size:clamp(13px,3.5vw,22px);gap:0}
@@ -280,6 +283,8 @@ html[lang="es"] #language [lang="es"],html[lang="en"] #language [lang="en"] {col
   #speech {width:80vw;font-size:clamp(12px,min(1.8vw,3.72vh),17px);min-height:23vh;padding:.75em 1.2em}
   #line {line-height:1.36}
   #choices {gap:1.5vh;top:43%}
+  #choices.five {top:42%;gap:1.2vh}
+  #choices.five .choice {height:7.8vh;font-size:min(1.82vw,3.9vh,17px)}
   #mod-file {font-size:clamp(12px,3.3vh,15px);padding:.35em .85em .45em}
   .choice {height:8.5vh;font-size:clamp(12px,1.86vw,17px)}
   #supporters {top:41%;height:49dvh;font-size:clamp(11px,2.95dvh,15px)}
@@ -290,6 +295,7 @@ html[lang="es"] #language [lang="es"],html[lang="en"] #language [lang="en"] {col
 @media (max-height:685px) and (orientation:portrait) {
   #speech {min-height:23%;font-size:clamp(13px,2.38dvh,16px);padding:.7em 1em 1em}
   #choices {top:51%;gap:.8dvh}
+  #choices.five {top:49.5%}
   #mod-file {font-size:clamp(13px,2.25dvh,15px);padding:.45em 1em .55em}
   #supporters {top:50.2%;height:35.5dvh}
   .ranking-head,#summary {padding-block:.23em}

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#0b0a2c">
+<title data-en="Neco Arc · Midnight Duel">Neco Arc · Duelo de medianoche</title>
+<link rel="icon" href="../assets/neco-favicon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <filter id="crimson-night" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0.025 .115 .36 .6 .78 .91 .99 1 1 1 1"/>
+        <feFuncG type="table" tableValues="0 .005 .012 .018 .032 .065 .13 .24 .39 .62 .93"/>
+        <feFuncB type="table" tableValues=".04 .07 .105 .13 .135 .125 .11 .13 .18 .28 .68"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+</svg>
+<main id="game">
+  <div id="stage"></div><canvas width="1600" height="900" id="fx"></canvas>
+  <section id="menu" hidden>
+    <div class="mast"><h1 data-en="Character Select">Selección de personaje</h1><p id="guidance" aria-live="polite"></p></div>
+    <button id="p1" class="side" data-act="side" data-side="0" data-en="Your character">Tu personaje</button>
+    <button id="p2" class="side" data-act="side" data-side="1" data-en="Model to unlock">Modelo a desbloquear</button>
+    <div id="roster" role="group" aria-label="Modelos del mod" data-en-label="Character models"></div>
+    <div class="tag left"><small data-en="PLAYER 1">JUGADOR 1</small><span id="hero1"></span></div>
+    <div class="tag right"><small id="player2">CPU</small><span id="hero2"></span></div>
+    <div id="picker">
+      <button class="choose" id="confirm" data-act="play" data-en="Lock in character">Fijar personaje</button>
+      <button id="final" data-act="final" aria-keyshortcuts="F" aria-pressed="false" disabled>
+        <span class="final-art"><img id="finalPortrait" alt="" draggable="false"></span>
+        <span class="final-details">
+          <strong id="finalName">?????</strong>
+          <span class="final-gauge" aria-hidden="true"></span>
+          <small id="finalStatus"></small>
+        </span>
+      </button>
+    </div>
+    <div class="footer"><button data-act="collection"><span data-en="Collection">Colección</span> <span id="total"></span></button>
+      <button id="home" data-act="home" data-en="Return to main menu">Volver al menú principal</button>
+      <div id="moveHint"><kbd>W A S D</kbd> <kbd>← ↑ ↓ →</kbd> <span data-en="Move">Mover</span></div>
+      <div id="backHint" hidden><kbd>Esc</kbd> <span data-en="Back">Volver</span></div>
+      <div><kbd>Enter</kbd> <span id="enterHint" data-en="Confirm">Confirmar</span></div>
+    </div>
+  </section>
+  <div id="utils" hidden>
+    <button data-act="help" id="showhelp"><kbd>?</kbd> <span data-en="Controls">Controles</span></button>
+    <button data-act="sound" aria-label="Sonido" data-en-label="Sound" id="sound"><svg width="27" height="27" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path fill="currentColor" d="M3 11h5l7-6v20l-7-6H3z"/><path id="on" d="M19 10q5 5 0 10 M23 6q9 9 0 18"/><path id="off" d="M20 11l8 8m-8 0 8-8"/></svg></button>
+  </div>
+  <button id="pauseBtn" data-act="pause" hidden><kbd>Esc</kbd> <span data-en="Pause">Pausa</span></button>
+  <button id="skip" data-act="skip" hidden><span data-en="Skip">Omitir</span> <kbd>Enter</kbd></button>
+  <section id="story" class="ready" hidden aria-live="polite">
+    <div id="portrait"></div>
+    <div id="outcome">
+      <div class="crest" id="resultKicker"></div>
+      <h2></h2>
+        <div id="continueClock" hidden role="timer" aria-live="off" aria-label="Segundos para continuar" data-en-label="Seconds left to continue">
+          <svg viewBox="0 0 476 148" role="presentation" fill="none">
+            <path d="M2 74h157m158 0h157M80 80h65l16 16m235-16h-65l-16 16" stroke="currentColor" opacity=".65"/>
+            <path d="m130 74 8-5 8 5-8 5zm200 0 8-5 8 5-8 5zM12 74l8-4 65 4-65 4zm452 0-8-4-65 4 65 4z" fill="currentColor"/>
+            <g transform="translate(238 74)">
+              <g transform="rotate(-90)" stroke="currentColor">
+                <circle r="70" opacity=".44"/>
+                <circle r="58" fill="#0b123be0" stroke-width="1.5"/>
+                <circle r="64" stroke-width="6" opacity=".18"/>
+                <circle id="timeArc" r="64" pathLength="1" stroke-dasharray="1" stroke-width="6"/>
+                <circle r="64" pathLength="100" stroke="#151b46" stroke-width="8" stroke-dasharray=".65 9.35"/>
+              </g>
+              <text id="secondsLeft" fill="currentColor"></text>
+            </g>
+          </svg>
+        </div>
+      <div id="resultActions"></div>
+    </div>
+    <div id="speech">
+      <div class="crystal"></div><div class="speaker-name"></div>
+      <div id="line"></div>
+    </div>
+  </section>
+  <section id="collection" class="modal" hidden><div class="pane">
+    <div class="crest" lang="en">GREAT CAT’S VILLAGE R</div><h2 data-en="My collection">Mi colección</h2>
+    <div id="collectionInfo"></div>
+    <div id="saveInfo" data-en="Each ZIP includes Blender (.blend), FBX and GLB files. Progress is saved in this browser profile on this device.">Cada ZIP incluye archivos de Blender (.blend), FBX y GLB. El progreso se guarda en este perfil del navegador en este dispositivo.</div>
+    <div id="library"></div>
+    <button class="choose" data-act="libraryClose" data-en="Back">Volver</button>
+  </div></section>
+  <section id="pause" class="modal" hidden><div class="pane narrow"><div class="crest" lang="en">GREAT CAT’S VILLAGE R</div><h2 data-en="Paused">Pausa</h2>
+  <button class="choose" data-act="resume" data-en="Resume">Continuar</button>
+  <button data-act="help" data-en="Controls">Controles</button><button data-act="rematch" data-en="Restart duel">Reiniciar duelo</button><button data-act="menu" data-en="Character Select">Selección de personaje</button></div></section>
+  <section id="help" class="modal" hidden><div class="pane">
+    <div class="crest">NECO ARC</div><h2 data-en="Controls and moves">Controles y técnicas</h2>
+    <div class="cols">
+      <table><thead><tr><th data-en="Action">Acción</th><th>1P</th></tr></thead>
+      <tbody>
+       <tr><td data-en="Move">Moverse</td><td>A / D</td></tr>
+       <tr><td data-en="Jump · double jump">Saltar · doble salto</td><td>W</td></tr>
+       <tr><td data-en="Crouch">Agacharse</td><td>S</td></tr>
+       <tr><td data-en="Light / medium / heavy attack">Golpe leve / medio / fuerte</td><td>J K L</td></tr>
+       <tr><td data-en="Shield · hold to block">Escudo · mantener para cubrir</td><td>I</td></tr>
+       <tr><td data-en="Throw">Agarre</td><td>H</td></tr>
+       <tr><td data-en="Dash">Impulso</td><td data-en="Space">Espacio</td></tr>
+       <tr><td data-en="Special">Especial</td><td>U</td></tr>
+       <tr><td data-en="EX · one charge">EX · una carga</td><td>M</td></tr>
+       <tr><td data-en="Super · two charges">Súper · dos cargas</td><td>O</td></tr>
+       <tr><td data-en="Ultimate · three charges">Final · tres cargas</td><td>N</td></tr>
+       <tr><td data-en="Summon a clone">Invocar un clon</td><td>Y</td></tr>
+      </tbody></table>
+      <table><thead><tr><th data-en="Facing right">Mirando a la derecha</th><th>1P</th><th data-en="Charges">Cargas</th></tr></thead>
+      <tbody>
+       <tr><td data-en="Eye Beam / Rocket / Flare">Rayo / Cohete / Llamarada</td><td>U / → U / ↓ U</td><td>0</td></tr>
+       <tr><td data-en="Midair · Dive / Spin">En el aire · Picada / Giro</td><td>U / ← U</td><td>0</td></tr>
+       <tr><td data-en="Flash Step / Clone">Paso fugaz / Clon</td><td>← U / Y</td><td>¼ / ½</td></tr>
+       <tr><td data-en="Triple Beam EX">Rayo triple EX</td><td>M</td><td>1</td></tr>
+       <tr><td data-en="Rocket EX">Cohete EX</td><td data-en="→ M or M in midair">→ M o M en el aire</td><td>1</td></tr>
+       <tr><td data-en="Rising Kick EX">Patada ascendente EX</td><td>↓ M</td><td>1</td></tr>
+       <tr><td data-en="Summon Mini-Cats">Llamada de minigatos</td><td data-en="← M or ↙ U">← M o ↙ U</td><td>1</td></tr>
+       <tr><td data-en="Midnight Beam">Rayo de medianoche</td><td>O</td><td>2</td></tr>
+       <tr><td data-en="Lunar Thrust">Estocada lunar</td><td>↓ O</td><td>2</td></tr>
+       <tr><td data-en="Fist Barrage">Ráfaga de puños</td><td>→ O</td><td>2</td></tr>
+       <tr><td data-en="Neco Rain">Lluvia de Necos</td><td>N</td><td>3</td></tr>
+       <tr><td data-en="Supernova Beam">Rayo de supernova</td><td data-en="← N or ← O">← N o ← O</td><td>3</td></tr>
+      </tbody></table>
+    </div>
+    <p>
+      <span data-en="Quick close-range combo · J × 4　　Air combo · ↓ J then J × 6　　With two charges · J, K, L, ↓ U, O">Combo rápido a corta distancia · J × 4　　Aéreo · ↓ J y luego J × 6　　Con dos cargas · J, K, L, ↓ U, O</span><br>
+      <span data-en="Hold L to charge your kick. Your shield (I) only refills at the start of each round.">Mantén L para cargar la patada. El escudo (I) solo se recarga al empezar una ronda.</span><br>
+      <span data-en="With three charges, press M, then O on the second hit. Use ↑ M or ↓ M to steer Rocket EX in midair.">Con tres cargas, pulsa M y luego O al segundo impacto. En Cohete EX aéreo, ↑ M o ↓ M cambia el rumbo.</span>
+    </p>
+    <button class="choose" data-act="close" data-en="Back">Volver</button>
+  </div></section>
+  <div id="loading"><div class="crest" lang="en">GREAT CAT’S VILLAGE R</div><h2 data-en="Midnight Duel">Duelo de medianoche</h2><p data-en="Preparing the stage…">Preparando el escenario…</p></div>
+</main>
+<script type="module" src="duel.js"></script></body></html>
