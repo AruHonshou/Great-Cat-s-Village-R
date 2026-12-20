@@ -11,10 +11,11 @@
   <link rel="preload" as="image" href="assets/guide/st_face_0019_100.png">
   <link rel="stylesheet" href="story.css">
   <link rel="stylesheet" href="selector.css">
+  <link rel="stylesheet" href="volume.css?v=1">
   <link rel="modulepreload" href="./character-stage.js">
   <script src="site-config.js" defer></script>
   <script src="api-client.js" defer></script>
-  <script type="module" src="story.js"></script>
+  <script type="module" src="story.js?v=2"></script>
 </head>
 <body class="opening">
   <h1 class="sr-only">GREAT CAT’S VILLAGE R</h1>
@@ -26,6 +27,7 @@
       <button id="home"><svg viewBox="0 0 24 24"><path d="m2 11 10-8 10 8M5 9v12h5v-7h4v7h5V9"/></svg></button>
     </nav>
     <div class="settings">
+      <div class="volume-control"></div>
       <button id="language" disabled><span lang="es">ES</span><i></i><span lang="en">EN</span></button>
       <button id="look"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -4 22 12Q12 28 2 12Z"/><circle cx="12" cy="12" r="3.4"/></svg></button>
       <button id="expand-stage" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>

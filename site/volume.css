@@ -1,0 +1,192 @@
+.volume-control {
+  --beam:#61f4ff;
+  --core:#5e84ff;
+  --edge:#a7dfff;
+  --level:40%;
+  display:flex;
+  align-items:center;
+  flex:none;
+  position:relative;
+  width:12em;
+  height:2.4em;
+  color:#fff;
+  font-weight:700;
+  isolation:isolate;
+}
+.boss-select .volume-control,.boss-fight .volume-control {
+  --beam:#ffde88;
+  --core:#ff435a;
+  --edge:#ffb083;
+}
+.volume-control.is-muted {
+  --beam:#c1c9ec;
+  --core:#737ea3;
+  --edge:#a2acd0;
+}
+.volume-control .volume-toggle,#controls .volume-toggle {
+  display:grid;
+  place-items:center;
+  margin:0;
+  padding:0;
+  min-width:0;
+  min-height:0;
+  width:2.25em;
+  height:100%;
+  flex:none;
+  color:inherit;
+  font:inherit;
+}
+.volume-toggle svg {
+  width:1.42em;
+  height:1.42em;
+  filter:drop-shadow(0 0 .26em var(--core));
+  transition:transform .18s,color .18s;
+}
+.volume-control .wave-one,.volume-control .wave-two {color:var(--beam)}
+.volume-control:not(.is-muted) .wave-off,
+.volume-control.is-muted .wave-one,
+.volume-control.is-quiet .wave-two {display:none}
+.is-muted .volume-toggle svg {color:#ffb6c6;filter:drop-shadow(0 0 .28em #fa49676e)}
+.volume-toggle:is(:focus-visible,:hover) svg {transform:scale(1.12)}
+.volume-fader {
+  position:relative;
+  flex:1;
+  min-width:0;
+  height:100%;
+  margin-inline:.12em;
+  touch-action:none;
+}
+.volume-fader input {
+  position:absolute;
+  inset:0;
+  margin:0;
+  padding:0;
+  width:100%;
+  height:100%;
+  appearance:none;
+  -webkit-appearance:none;
+  opacity:0;
+  cursor:pointer;
+  font:inherit;
+  touch-action:none;
+}
+.volume-fader input::-webkit-slider-thumb {
+  appearance:none;
+  -webkit-appearance:none;
+  width:1em;
+  height:100%;
+}
+.volume-fader input::-moz-range-thumb {width:1em;height:100%;border:0}
+.volume-rail {
+  position:absolute;
+  inset:50% .5em auto;
+  color:var(--beam);
+  pointer-events:none;
+}
+.volume-track,.volume-fill {
+  position:absolute;
+  inset:0;
+  display:block;
+}
+.volume-track {
+  inset:-.22em 0;
+  transform:skewX(-18deg);
+  border-radius:.05em;
+  background:linear-gradient(#111a3d,#344374);
+  box-shadow:0 0 0 1px #e4ecff66,0 1px 3px #03041a;
+}
+.volume-fill {
+  width:var(--level);
+  overflow:hidden;
+  background:linear-gradient(180deg,#fff9,transparent 50%),linear-gradient(95deg,var(--core),var(--beam));
+  box-shadow:0 0 .5em var(--core),0 0 .18em var(--beam);
+}
+.volume-track::after {
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(90deg,#071534a3 1px,transparent 1px) repeat-x 0 0/10% 100%;
+}
+.volume-jewel {
+  position:absolute;
+  left:var(--level);
+  top:0;
+  width:.74em;
+  height:.74em;
+  transform:translate(-50%,-50%) rotate(45deg);
+  background:linear-gradient(135deg,#fff 5%,var(--beam) 48%,var(--core) 55%,var(--edge));
+  border:1px solid white;
+  box-shadow:0 0 0 1px #121735aa,0 0 .46em var(--beam),0 0 .72em var(--core);
+  transition:scale .16s;
+}
+.volume-jewel::before {
+  content:"";
+  position:absolute;
+  inset:22%;
+  background:#fff;
+  box-shadow:0 0 .25em white;
+}
+.volume-control.is-muted .volume-jewel {box-shadow:0 0 .24em #9aabcf}
+.volume-percent {
+  width:3.2em;
+  text-align:right;
+  font:700 .85em/1 "Segoe UI",Arial,sans-serif;
+  font-variant-numeric:tabular-nums;
+  color:#fff;
+  text-shadow:0 0 .4em var(--core),0 1px 2px #060927;
+  pointer-events:none;
+}
+.volume-control.is-muted .volume-percent {color:var(--beam)}
+.volume-fader:has(input:focus-visible) {outline:2px solid #ffe598;outline-offset:-2px}
+.volume-control:is(:hover,:focus-within,.adjusting) .volume-track {box-shadow:0 0 0 1px var(--edge),0 0 .58em var(--core)}
+.volume-control:is(:hover,:focus-within,.adjusting) .volume-percent {color:var(--beam)}
+@media (prefers-reduced-motion:no-preference){
+  .volume-control:not(.is-muted) .volume-fill::before {
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(100deg,transparent 24%,#fff 50%,transparent 76%);
+    animation:volume-sheen 3.8s ease-in-out infinite;
+  }
+  .volume-control.adjusting .volume-jewel::after {
+    content:"";
+    position:absolute;
+    inset:-1.15em;
+    background:radial-gradient(circle,#fff 0%,var(--beam) 16%,transparent 65%);
+    clip-path:polygon(50% 0,54% 43%,100% 50%,54% 57%,50% 100%,46% 57%,0 50%,46% 43%);
+    animation:volume-spark .46s ease-out both;
+  }
+  .volume-control.adjusting .volume-toggle svg {animation:volume-beat .36s ease-out}
+  @keyframes volume-sheen{
+    0%,65%{transform:translateX(-110%)}
+    92%,100%{transform:translateX(110%)}
+  }
+  @keyframes volume-spark{
+    0%{opacity:0;transform:rotate(-90deg) scale(.2)}
+    30%{opacity:1}
+    100%{opacity:0;transform:rotate(-15deg) scale(1.2)}
+  }
+  @keyframes volume-beat{45%{transform:scale(1.16)}}
+}
+#controls .volume-control {
+  height:2.5em;
+  width:clamp(12em,15.6vw,15em);
+  padding-right:.8em;
+}
+#controls .volume-control::after{
+  content:"";position:absolute;right:0;top:22%;height:56%;width:1px;
+  background:#b8caff5c;transform:skewX(-13deg);
+}
+@media (max-width:720px){
+  #controls .volume-control {width:clamp(9.2em,38vw,12em);padding-right:.6em}
+  #controls .volume-percent {font-size:.8em}
+}
+@media (max-width:475px){
+  #controls #back span {display:none}
+  #controls .volume-control {width:min(39vw,11em)}
+}
+@media (max-width:375px){
+  #controls .volume-control {width:35vw}
+  #controls .volume-percent {display:none}
+}
+@media (max-height:580px) and (orientation:landscape){
+  #controls .volume-control {height:2.18em}
+}

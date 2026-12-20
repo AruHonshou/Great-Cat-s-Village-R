@@ -36,13 +36,27 @@ export function createVoicePicker(){
 export function createSound(context){
   try{context??=new AudioContext({latencyHint:'interactive'})}
   catch{ // The site remains navigable without an audio device.
-    return {locked:false,prepare(){},scene(){},resume(){},cue(){},speak(){},stopVoice(){},voiceLevel:()=>null};
+    return {locked:false,prepare(){},scene(){},resume(){},setVolume(){},cue(){},speak(){},stopVoice(){},voiceLevel:()=>null};
   }
   const buffers=new Map(),positions=new Map();
-  const music=context.createGain();
-  music.connect(context.destination);
-  let wanted,current,effect,lastMove=-Infinity;
+  const music=context.createGain(),master=context.createGain();
+  music.connect(master);
+  master.connect(context.destination);
+  let wanted,current,effect,lastMove=-Infinity,started=false;
   let line,request=0;
+  function setVolume(fraction){
+    if(!Number.isFinite(fraction))return;
+    const target=Math.max(0,Math.min(1,fraction)),now=context.currentTime,gain=master.gain;
+    if(gain.cancelAndHoldAtTime)gain.cancelAndHoldAtTime(now);
+    else{
+      const value=gain.value;
+      gain.cancelScheduledValues(now);
+      gain.setValueAtTime(value,now);
+    }
+    // Apply the saved setting before any sound starts, then smooth live changes.
+    if(!started||context.state!=='running')gain.setValueAtTime(target,now);
+    else gain.linearRampToValueAtTime(target,now+.03);
+  }
   function load(clip){
     if(!buffers.has(clip)){
       // Some static servers ignore Range. Still decode just the useful frames.
@@ -65,8 +79,9 @@ export function createSound(context){
     if(!selecting)clips.push(voices.get('start'),voices.get('select-character'));
     return Promise.all(clips.map(load));
   }
-  function source(buffer,output=context.destination){
+  function source(buffer,output=master){
     const node=context.createBufferSource(),level=context.createGain();
+    started=true;
     node.buffer=buffer;
     node.connect(level).connect(output);
     node.onended=()=>{node.disconnect();level.disconnect()};
@@ -177,13 +192,13 @@ export function createSound(context){
   }
   return {
     get locked(){return context.state==='suspended'||context.state==='interrupted'},
-    prepare,scene,resume,cue,speak,stopVoice,voiceLevel,
+    prepare,scene,resume,setVolume,cue,speak,stopVoice,voiceLevel,
   };
 }
 
 // Listen once, including dynamically created choices, portraits and ZIP links.
 export function bindSounds(sound){
-  const control=target=>target?.closest?.('button, a[href], #cast-search, #speech');
+  const control=target=>target?.closest?.('.volume-control')?null:target?.closest?.('button, a[href], #cast-search, #speech');
   let keyboard=false,hovered=null;
   // A newly revealed option under a stationary cursor isn't a mouse move.
   document.addEventListener('pointermove',event=>{

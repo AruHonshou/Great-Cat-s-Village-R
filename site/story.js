@@ -2,12 +2,14 @@ import {createSpeaker} from './speaker.js';
 import {conversations} from './conversations.js';
 import {welcome,watchDownloads} from './download-count.js';
 import {supporterBoard} from './supporter-board.js';
-import {createSound,bindSounds,createVoicePicker} from './music.js';
+import {createSound,bindSounds,createVoicePicker} from './music.js?v=2';
+import {installVolume} from './volume.js?v=1';
 
 const $=selector=>document.querySelector(selector);
 const story=$('#story'),strip=$('#answers'),speech=$('#speech');
 const cast=$('#skins'), reduced=matchMedia('(prefers-reduced-motion: reduce)');
 const sound=createSound();
+installVolume(sound,()=>sound.resume());
 const pickVoice=createVoicePicker();
 const speaker=createSpeaker($('#neco'),sound.voiceLevel);
 sound.prepare(location.hash==='#skins');
