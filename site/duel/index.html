@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#0b0a2c">
 <title data-en="Neco Arc · Midnight Duel">Neco Arc · Duelo de medianoche</title>
 <link rel="icon" href="../assets/neco-favicon.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -50,7 +50,14 @@
   <div id="utils" hidden>
     <button data-act="help" id="showhelp"><kbd>?</kbd> <span data-en="Controls">Controles</span></button>
     <button data-act="sound" aria-label="Sonido" data-en-label="Sound" id="sound"><svg width="27" height="27" viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path fill="currentColor" d="M3 11h5l7-6v20l-7-6H3z"/><path id="on" d="M19 10q5 5 0 10 M23 6q9 9 0 18"/><path id="off" d="M20 11l8 8m-8 0 8-8"/></svg></button>
+    <button id="fullscreen" data-act="fullscreen" aria-keyshortcuts="Alt+Enter" hidden>
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+        <path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/>
+      </svg>
+    </button>
   </div>
+  <div id="notice" role="status" hidden></div>
   <button id="pauseBtn" data-act="pause" hidden><kbd>Esc</kbd> <span data-en="Pause">Pausa</span></button>
   <button id="skip" data-act="skip" hidden><span data-en="Skip">Omitir</span> <kbd>Enter</kbd></button>
   <section id="story" class="ready" hidden aria-live="polite">
@@ -90,6 +97,7 @@
   </div></section>
   <section id="pause" class="modal" hidden><div class="pane narrow"><div class="crest" lang="en">GREAT CAT’S VILLAGE R</div><h2 data-en="Paused">Pausa</h2>
   <button class="choose" data-act="resume" data-en="Resume">Continuar</button>
+  <button id="pauseScreen" data-act="fullscreen" aria-keyshortcuts="Alt+Enter" hidden></button>
   <button data-act="help" data-en="Controls">Controles</button><button data-act="rematch" data-en="Restart duel">Reiniciar duelo</button><button data-act="menu" data-en="Character Select">Selección de personaje</button></div></section>
   <section id="help" class="modal" hidden><div class="pane">
     <div class="crest">NECO ARC</div><h2 data-en="Controls and moves">Controles y técnicas</h2>
@@ -134,4 +142,4 @@
   </div></section>
   <div id="loading"><div class="crest" lang="en">GREAT CAT’S VILLAGE R</div><h2 data-en="Midnight Duel">Duelo de medianoche</h2><p data-en="Preparing the stage…">Preparando el escenario…</p></div>
 </main>
-<script type="module" src="duel.js"></script></body></html>
+<script type="module" src="duel.js?v=2"></script></body></html>
