@@ -1,0 +1,27 @@
+#game:not([style]) #loading{position:fixed;inset:0;width:100vw;height:auto;aspect-ratio:16/9;margin:auto}
+.phone-loader{
+  position:absolute;inset:0;container-type:size;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:linear-gradient(#0a082638,#09072775),#171443 url(../village.webp) center 64%/cover no-repeat;
+}
+/* Neco-Arc, six phone poses per row. The second row closes her eyes. */
+.phone-loader::before{
+  content:"";width:10cqw;aspect-ratio:100/164;
+  background:url(phone.png) 0 0/600% 200% no-repeat;
+  image-rendering:pixelated;filter:drop-shadow(0 .32cqw .3cqw #090621a6);
+  animation:phone-type .54s steps(6) infinite,phone-blink 2.16s step-end infinite;
+}
+.phone-loader span{
+  margin-top:1cqw;font:italic bold 2.35cqw/1.15 Georgia,serif;
+  color:#fff8e3;text-shadow:0 .12em .18em #090621,0 0 .5em #090621;
+}
+.phone-loader span::after{
+  content:"...";display:inline-block;vertical-align:bottom;
+  animation:phone-dots 1.2s steps(4) infinite;
+}
+@keyframes phone-type{to{background-position-x:120%}}
+@keyframes phone-blink{0%,91%{background-position-y:0}83%{background-position-y:100%}}
+@keyframes phone-dots{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -33.333% 0 0)}}
+@media(prefers-reduced-motion:reduce){
+  .phone-loader::before,.phone-loader span::after{animation:none}
+}

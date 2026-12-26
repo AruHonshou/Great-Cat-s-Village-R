@@ -17,13 +17,14 @@ export function conversations(lang,stats,duelUrl) {
 
   const contents = go('contents', '¿Qué incluye el mod?', 'What’s in the mod?');
   const duel = duelUrl && new URL(duelUrl);
+  const gameLabel = duel?.pathname?.includes('/arcade/') ? 'NECO ARCade' : t('Jugar y desbloquear modelos 3D', 'Play to unlock 3D models');
   if(duel)duel.searchParams.set('lang',lang);
   return {
     ...modScenes({scene,go,skins,fullMod}),
     home: {
       face:100, back:'home', text:welcome(lang,stats),
       choices:[
-        ...(duel ? [{...link(duel.href,'Jugar y desbloquear modelos 3D','Play to unlock 3D models'),sameTab:true}] : []),
+        ...(duel ? [{...link(duel.href, gameLabel), sameTab:true}] : []),
         go('skins', 'Ver los 44 personajes', 'View all 44 characters'),
         contents, fullMod,
         go('more', 'Más información', 'More information'),

@@ -1,9 +1,10 @@
 import {createSpeaker} from './speaker.js';
-import {conversations} from './conversations.js';
+import {conversations} from './conversations.js?v=4';
 import {welcome,watchDownloads} from './download-count.js';
 import {supporterBoard} from './supporter-board.js';
 import {createSound,bindSounds,createVoicePicker} from './music.js?v=2';
 import {installVolume} from './volume.js?v=1';
+import {createGamepad,createPadNavigation} from './gamepad.js';
 
 const $=selector=>document.querySelector(selector);
 const story=$('#story'),strip=$('#answers'),speech=$('#speech');
@@ -251,6 +252,36 @@ speech.onclick=()=>{if(typing)finish();else strip.children[choice]?.focus()};
 story.addEventListener('click',e=>{
   if(e.target===story&&typing){sound.resume();finish()}
 });
+function moveChoice(step){
+  if(typing)finish();
+  highlight(choice+step);
+  strip.children[choice]?.focus({preventScroll:true});
+}
+function confirmChoice(){
+  if(typing)finish();
+  else strip.children[choice]?.click();
+}
+const pads=createGamepad(),readMenu=createPadNavigation();
+// A held confirm from the arcade's return link must not reopen it.
+let acceptPad=false;
+function menuPad(now){
+  requestAnimationFrame(menuPad);
+  const pad=pads.read();
+  const ready=!!scene&&!document.hidden&&document.hasFocus();
+  const tap=readMenu(pad,now,!ready||!acceptPad);
+  acceptPad=ready;
+  if(!tap.some(Boolean)||$('dialog[open]'))return;
+  if(document.body.classList.contains('scenery')){
+    if(tap[0]||tap[1])$('#return-to-story').click();
+    return;
+  }
+  if(tap[1]&&scene!=='home')return $('#back').click();
+  if(scene==='skins'||scene==='donors')return;
+  if(tap[12]||tap[14])moveChoice(-1);
+  else if(tap[13]||tap[15])moveChoice(1);
+  else if(tap[0])confirmChoice();
+}
+requestAnimationFrame(menuPad);
 document.addEventListener('keydown',e=>{
   if(e.altKey||e.ctrlKey||e.metaKey||!scene)return;
   if(document.body.classList.contains('scenery')){
@@ -263,12 +294,10 @@ document.addEventListener('keydown',e=>{
   if(scene==='donors'&&!typing)return;
   if(e.key==='ArrowUp'||e.key==='ArrowDown'){
     e.preventDefault();
-    if(typing)finish();
-    highlight(choice+(e.key==='ArrowUp'?-1:1));
-    strip.children[choice]?.focus({preventScroll:true});
+    moveChoice(e.key==='ArrowUp'?-1:1);
   }else if((e.key==='Enter'||e.key===' ')&&!e.target.closest('button,a')){
     e.preventDefault();
-    if(!e.repeat){if(typing)finish();else strip.children[choice]?.click()}
+    if(!e.repeat)confirmChoice();
   }
 });
 window.addEventListener('popstate',e=>{

@@ -3,10 +3,12 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#0b0a2c">
-<title data-en="Neco Arc · Midnight Duel">Neco Arc · Duelo de medianoche</title>
+<title data-en="NECO ARCade · Midnight Duel">NECO ARCade · Duelo de medianoche</title>
 <link rel="icon" href="../assets/neco-favicon.svg">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="preload" as="image" href="../assets/loading/phone.png">
+<link rel="stylesheet" href="style.css?v=4"><link rel="stylesheet" href="challenge.css?v=2">
 <link rel="stylesheet" href="../volume.css?v=1">
+<link rel="stylesheet" href="../assets/loading/scene.css?v=2">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -24,23 +26,16 @@
 <main id="game">
   <div id="stage"></div><canvas width="1600" height="900" id="fx"></canvas>
   <section id="menu" hidden>
-    <div class="mast"><h1 data-en="Character Select">Selección de personaje</h1><p id="guidance" aria-live="polite"></p></div>
-    <button id="p1" class="side" data-act="side" data-side="0" data-en="Your character">Tu personaje</button>
-    <button id="p2" class="side" data-act="side" data-side="1" data-en="Model to unlock">Modelo a desbloquear</button>
-    <div id="roster" role="group" aria-label="Modelos del mod" data-en-label="Character models"></div>
-    <div class="tag left"><small data-en="PLAYER 1">JUGADOR 1</small><span id="hero1"></span></div>
-    <div class="tag right"><small id="player2">CPU</small><span id="hero2"></span></div>
-    <div id="picker">
-      <button class="choose" id="confirm" data-act="play" data-en="Lock in character">Fijar personaje</button>
-      <button id="final" data-act="final" aria-keyshortcuts="F" aria-pressed="false" disabled>
-        <span class="final-art"><img id="finalPortrait" alt="" draggable="false"></span>
-        <span class="final-details">
-          <strong id="finalName">?????</strong>
-          <span class="final-gauge" aria-hidden="true"></span>
-          <small id="finalStatus"></small>
-        </span>
-      </button>
+    <img id="finalPortrait" src="assets/g-akiha-boss.png" alt="" hidden>
+    <div class="match">
+      <div class="crest">NECO ARCade　 /　 01</div>
+      <h1>Midnight Duel</h1>
+      <div class="duel-mark">VS</div>
+      <p id="guidance"></p>
+      <button class="choose ready" id="confirm" data-act="play" data-en="Fight">Combatir</button>
     </div>
+    <div class="tag left"><small data-en="PLAYER 1">JUGADOR 1</small><span>Neco-Arc</span></div>
+    <div class="tag right"><small>CPU</small><span id="rivalName">Chaos</span></div>
     <div class="footer">
       <div id="utils">
         <button data-act="help" id="showhelp"><kbd>?</kbd> <span data-en="Controls">Controles</span></button>
@@ -52,11 +47,8 @@
           </svg>
         </button>
       </div>
-      <button data-act="collection"><span data-en="Collection">Colección</span> <span id="total"></span></button>
-      <button id="home" data-act="home" data-en="Return to main menu">Volver al menú principal</button>
-      <div id="moveHint"><kbd>W A S D</kbd> <kbd>← ↑ ↓ →</kbd> <span data-en="Move">Mover</span></div>
-      <div id="backHint" hidden><kbd>Esc</kbd> <span data-en="Back">Volver</span></div>
-      <div><kbd>Enter</kbd> <span id="enterHint" data-en="Confirm">Confirmar</span></div>
+      <button id="home" data-act="home"><kbd id="backKey">Esc</kbd> <span data-en="Back to NECO ARCade">Volver a NECO ARCade</span></button>
+      <div><kbd>Enter</kbd> <span data-en="Fight">Combatir</span></div>
     </div>
   </section>
   <div id="notice" role="status" hidden></div>
@@ -93,22 +85,16 @@
       <div id="line"></div>
     </div>
   </section>
-  <section id="collection" class="modal" hidden><div class="pane">
-    <div class="crest" lang="en">GREAT CAT’S VILLAGE R</div><h2 data-en="My collection">Mi colección</h2>
-    <div id="collectionInfo"></div>
-    <div id="saveInfo" data-en="Each ZIP includes Blender (.blend), FBX and GLB files. Progress is saved in this browser profile on this device.">Cada ZIP incluye archivos de Blender (.blend), FBX y GLB. El progreso se guarda en este perfil del navegador en este dispositivo.</div>
-    <div id="library"></div>
-    <button class="choose" data-act="libraryClose" data-en="Back">Volver</button>
-  </div></section>
   <section id="pause" class="modal" hidden><div class="pane narrow"><div class="crest" lang="en">GREAT CAT’S VILLAGE R</div><h2 data-en="Paused">Pausa</h2>
   <div class="volume-control"></div>
   <button class="choose" data-act="resume" data-en="Resume">Continuar</button>
   <button id="pauseScreen" data-act="fullscreen" aria-keyshortcuts="Alt+Enter" hidden></button>
-  <button data-act="help" data-en="Controls">Controles</button><button data-act="rematch" data-en="Restart duel">Reiniciar duelo</button><button data-act="menu" data-en="Character Select">Selección de personaje</button></div></section>
+  <button data-act="help" data-en="Controls">Controles</button><button data-act="rematch" data-en="Restart duel">Reiniciar duelo</button><button data-act="menu" data-en="Exit to NECO ARCade">Salir a NECO ARCade</button>
+  <div id="pauseHints" hidden data-en="↑ ↓ Select　·　← → Volume">↑ ↓ Elegir　·　← → Volumen</div></div></section>
   <section id="help" class="modal" hidden><div class="pane">
-    <div class="crest">NECO ARC</div><h2 data-en="Controls and moves">Controles y técnicas</h2>
+    <div class="crest" id="helpMode">NECO ARC</div><h2 data-en="Controls and moves">Controles y técnicas</h2>
     <div class="cols">
-      <table><thead><tr><th data-en="Action">Acción</th><th>1P</th></tr></thead>
+      <table><thead><tr><th data-en="Action">Acción</th><th data-en="Keyboard">Teclado</th></tr></thead>
       <tbody>
        <tr><td data-en="Move">Moverse</td><td>A / D</td></tr>
        <tr><td data-en="Jump · double jump">Saltar · doble salto</td><td>W</td></tr>
@@ -123,7 +109,7 @@
        <tr><td data-en="Ultimate · three charges">Final · tres cargas</td><td>N</td></tr>
        <tr><td data-en="Summon a clone">Invocar un clon</td><td>Y</td></tr>
       </tbody></table>
-      <table><thead><tr><th data-en="Facing right">Mirando a la derecha</th><th>1P</th><th data-en="Charges">Cargas</th></tr></thead>
+      <table><thead><tr><th data-en="Facing right">Mirando a la derecha</th><th data-en="Keyboard">Teclado</th><th data-en="Charges">Cargas</th></tr></thead>
       <tbody>
        <tr><td data-en="Eye Beam / Rocket / Flare">Rayo / Cohete / Llamarada</td><td>U / → U / ↓ U</td><td>0</td></tr>
        <tr><td data-en="Midair · Dive / Spin">En el aire · Picada / Giro</td><td>U / ← U</td><td>0</td></tr>
@@ -146,6 +132,6 @@
     </p>
     <button class="choose" data-act="close" data-en="Back">Volver</button>
   </div></section>
-  <div id="loading"><div class="crest" lang="en">GREAT CAT’S VILLAGE R</div><h2 data-en="Midnight Duel">Duelo de medianoche</h2><p data-en="Preparing the stage…">Preparando el escenario…</p></div>
+  <div id="loading" role="status"><div class="phone-loader" lang="en"><span>Loading</span></div></div>
 </main>
-<script type="module" src="duel.js?v=4"></script></body></html>
+<script type="module" src="duel.js?v=12"></script></body></html>
