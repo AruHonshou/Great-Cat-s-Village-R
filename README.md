@@ -8,6 +8,12 @@ En el selector puedes ver los modelos en 3D, girarlos, ampliar los bailes y desc
 
 La web incluye [preguntas frecuentes](https://aruhonshou.github.io/Great-Cat-s-Village-R/#faq), [precios y contacto para encargos de mods](https://aruhonshou.github.io/Great-Cat-s-Village-R/#commissions) y [opciones para apoyar el proyecto](https://aruhonshou.github.io/Great-Cat-s-Village-R/#support).
 
+## Crea tu propio mod
+
+En el [catálogo](https://aruhonshou.github.io/Great-Cat-s-Village-R/?lang=es#catalog) puedes descargar **251 módulos** por separado. Para combinarlos, abre [Crea tu propio mod](https://aruhonshou.github.io/Great-Cat-s-Village-R/?lang=es#builder), elige los que quieras y descarga el resultado. El navegador prepara los archivos en tu equipo. Elige un solo tamaño por héroe y deja la pestaña abierta hasta que termine.
+
+**English** · [Browse 251 standalone mods](https://aruhonshou.github.io/Great-Cat-s-Village-R/?lang=en#catalog) or [build your own pack](https://aruhonshou.github.io/Great-Cat-s-Village-R/?lang=en#builder). Pick one size per hero and keep the tab open while your browser builds the download on your device.
+
 ## NECO ARCade
 
 En [NECO ARCade](https://aruhonshou.github.io/Great-Cat-s-Village-R/arcade/?lang=es) puedes jugar con teclado o mando y desbloquear **53 ZIP de modelos 3D**. Los cinco minijuegos están disponibles desde el inicio. Elige el que quieras según el premio que busques.

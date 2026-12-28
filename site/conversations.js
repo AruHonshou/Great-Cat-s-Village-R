@@ -1,10 +1,9 @@
 import {welcome} from './download-count.js';
-import {modScenes} from './mod-contents.js';
 
 // Keep both languages on the same paths so a language change preserves the scene.
 export function conversations(lang,stats,duelUrl) {
   const t = (es, en) => lang === 'es' ? es : en;
-  const go = (to, es, en) => ({ label: t(es, en), to });
+  const go = (to, es, en = es) => ({ label: t(es, en), to });
   const link = (href, es, en = es) => ({ label: t(es, en), href });
   const scene = (face, back, es, en, ...choices) => ({ face, text: t(es, en), choices, back });
 
@@ -15,18 +14,17 @@ export function conversations(lang,stats,duelUrl) {
   const x = link('https://x.com/Honshou__Aru', 'X · @Honshou__Aru');
   const discord = link('https://discord.com/users/413389568029753354', 'Discord');
 
-  const contents = go('contents', '¿Qué incluye el mod?', 'What’s in the mod?');
+  const catalog = go('catalog', 'MOD COMPLETO INDIVIDUAL');
   const duel = duelUrl && new URL(duelUrl);
   const gameLabel = duel?.pathname?.includes('/arcade/') ? 'NECO ARCade' : t('Jugar y desbloquear modelos 3D', 'Play to unlock 3D models');
   if(duel)duel.searchParams.set('lang',lang);
   return {
-    ...modScenes({scene,go,skins,fullMod}),
     home: {
       face:100, back:'home', text:welcome(lang,stats),
       choices:[
         ...(duel ? [{...link(duel.href, gameLabel), sameTab:true}] : []),
         go('skins', 'Ver los 44 personajes', 'View all 44 characters'),
-        contents, fullMod,
+        catalog, fullMod,
         go('more', 'Más información', 'More information'),
       ],
     },
@@ -46,7 +44,7 @@ export function conversations(lang,stats,duelUrl) {
     project: scene(109, 'more',
       'AruHonshou creó 44 skins de Neco-Arc para Deadlock, cada una con su escena de selección. También puedes cambiar la ciudad y la música.',
       'AruHonshou made this Deadlock mod with 44 Neco-Arc skins. Each has its own selection scene. You can also change the city and the music.',
-      contents, fullMod,
+      catalog, fullMod,
       go('creator', 'Conocer al creador', 'Meet the creator'),
       go('credits', 'Créditos', 'Credits')),
 
@@ -71,57 +69,48 @@ export function conversations(lang,stats,duelUrl) {
       go('faq-gamebanana', 'Versiones y problemas', 'Updates and issues')),
 
     'faq-files': scene(106, 'faq',
-      'Cada héroe tiene cuatro ZIP. Para la skin y sus efectos, elige Big Model u Original Size. Las animaciones del HUD y el audio se descargan por separado.',
-      'Each hero has four ZIPs. Choose Big Model or Original Size for the skin and effects. HUD animations and audio are separate downloads.',
-      skins, contents,
-      go('big-models', '¿Qué tamaño tienen las skins?', 'How big are the skins?'),
-      fullMod),
+      'En el catálogo, busca a tu héroe y elige Big Model u Original Size. Si prefieres descargar el HUD o el audio por separado, usa el selector de héroes.',
+      'Find your hero in the catalog and choose Big Model or Original Size. For separate HUD or audio downloads, use the hero selector.',
+      skins, catalog, fullMod),
 
     'faq-compatibility': scene(109, 'faq',
       'Puedes elegir un tamaño distinto para cada héroe. Desactiva el paquete global de skins antes de usar las individuales. Para el refugio, elige la versión normal o la de Navidad.',
       'You can pick a different size for each hero. Disable the all-heroes skin pack before using individual skins. For the hideout, choose either the regular or Christmas version.',
       go('faq-hud', '¿Puedo mezclar los HUD?', 'Can I mix HUD packs?'),
       go('faq-crates', '¿Navidad y cajas a la vez?', 'Christmas and crates together?'),
-      go('original-size', 'Comparar tamaños', 'Compare sizes'),
-      go('hideout', 'Comparar refugios', 'Compare hideouts')),
+      catalog),
 
     'faq-hud': scene(109, 'faq-compatibility',
       'El HUD global y el de cada héroe modifican la misma interfaz. Elige el global para ver las animaciones de los 44, o el individual para un solo personaje.',
       'The global and single-hero HUD packs change the same interface files. Pick the global pack for all 44 heroes or the individual one for just your character.',
-      go('hud', '¿Cuándo sale la animación?', 'When does the animation play?'), skins),
+      catalog, skins),
 
     'faq-crates': scene(111, 'faq-compatibility',
-      'El refugio de Navidad y las cajas usan archivos distintos con el mismo nombre, pak17_dir.vpk. Si reemplazas uno por el otro, pierdes parte del contenido.',
-      'The Christmas hideout and crates use different files with the same name, pak17_dir.vpk. Overwriting one with the other removes part of the content.',
-      go('hideout', 'Refugio de Navidad', 'Christmas hideout'),
-      go('crates', 'Cajas y jarrones', 'Crates and vases'), fullMod),
+      'Si el refugio de Navidad y las cajas traen un archivo llamado pak17_dir.vpk, evita sobrescribirlo. Usa Pack Builder para combinar los ZIP individuales.',
+      'If the Christmas hideout and crates both include a file named pak17_dir.vpk, avoid overwriting it. Use Pack Builder to combine the individual ZIPs.',
+      catalog, fullMod),
 
     'faq-gameplay': scene(106, 'faq',
       'Los cambios aparecen en momentos distintos. Por ejemplo, el HUD reacciona al lanzar habilidades y el fondo de la aldea vuelve al terminar la partida.',
       'Different changes appear at different times. The HUD reacts to ability casts, for example, and the village backdrop returns after a match.',
-      go('voices', '¿Quién oye la música?', 'Who hears the music?'),
-      go('hud', '¿Por qué no aparece el HUD?', 'Why can’t I see the HUD effect?'),
       go('faq-map', '¿Qué ZIP cambia el mapa?', 'Which ZIP changes the map?'),
-      go('npc', '¿Quién le da voz a cada NPC?', 'Who voices each NPC?')),
+      catalog),
 
     'faq-gamebanana': scene(109, 'faq',
       'AruHonshou publica las actualizaciones del mod completo en GameBanana. Allí puedes comprobar qué variantes están disponibles en cada versión.',
       'AruHonshou publishes updates to the full mod on GameBanana. Check the file list there to see which variants are available for each release.',
       fullMod, go('faq-variants', '¿Qué variantes hay en la versión 5.0?', 'Which variants are in version 5.0?'),
-      contents, go('report', '¿Cómo reporto un problema?', 'How do I report a problem?')),
+      catalog, go('report', '¿Cómo reporto un problema?', 'How do I report a problem?')),
 
     'faq-variants': scene(110, 'faq-gamebanana',
       'La versión 5.0 publicada en GameBanana incluye Big Models y el refugio de Navidad. Original Size y el refugio normal quedaron fuera de esa versión.',
       'Version 5.0 on GameBanana includes Big Models and the Christmas hideout. Original Size and the regular hideout were unavailable in that release.',
-      go('big-models', 'Skins de Big Models', 'Big Models skins'),
-      go('hideout', 'Refugio de Navidad', 'Christmas hideout'), fullMod),
+      catalog, fullMod),
 
     'faq-map': scene(106, 'faq-gameplay',
-      'City Map cambia la ciudad donde juegas. Hideout cambia el refugio y la habitación de Rem. Menu Background muestra la aldea 3D en menús y resultados.',
-      'City Map changes the city you play in. Hideout changes the hideout and Rem’s room. Menu Background shows the 3D village in menus and match results.',
-      go('city', 'La ciudad', 'The city'),
-      go('hideout', 'El refugio', 'The hideout'),
-      go('village', 'El fondo 3D', 'The 3D background')),
+      'Busca la ciudad en 11 - Midtown, el refugio y la habitación de Rem en 12 - Hideout y los fondos de la aldea en 14 - Backgrounds.',
+      'Look for the city in 11 - Midtown, the hideout and Rem’s room in 12 - Hideout, and village backgrounds in 14 - Backgrounds.',
+      catalog),
 
     report: scene(113, 'faq-gamebanana',
       'Deja un comentario en GameBanana con lo que pasó, el personaje y las versiones del mod y de Deadlock que usas.',

@@ -29,13 +29,12 @@ export function createSpeaker(canvas,voiceLevel) {
     if(level!==null)voiced=true;
     const typing=speaking&&!voiced;
     // A lower closing threshold avoids flicker on sustained vowels.
-    open=level!==null&&level>(open ? .32 : .49);
+    open=level!==null ? level>(open ? .32 : .49) : typing&&Math.sin(t*24)+.35*Math.cos(17*t)>-.12;
     let face=current;
     if(normal.has(current)&&move){
       if(now>blink+125)blink=now+2600+Math.random()*2700;
       if(now>=blink)face=120;
-      else if(level!==null)face=open?100:110;
-      else if(typing)face=Math.sin(t*24)+.35*Math.cos(17*t)>-.12?100:110;
+      else if(level!==null||typing)face=open?100:110;
       else if(current===100)face=110;
     }
     let img=load(face);
@@ -56,7 +55,7 @@ export function createSpeaker(canvas,voiceLevel) {
     // the parting, leaving the illustrated face, glasses and raised paw intact.
     const swing=move ? .034*Math.sin(t*2.6)+.06*bounce:0;
     ctx.drawImage(img,350,492,290,268,350,492,290,268);
-    if(level!==null&&!open&&face===114){
+    if((level!==null||typing)&&!open&&face===114){
       // Keep the laughing eyes while resting on the small smile between syllables.
       const smile=load(120);
       if(smile.naturalWidth){
@@ -72,7 +71,7 @@ export function createSpeaker(canvas,voiceLevel) {
         ctx.drawImage(lips,457,621,37,23,463,622,27,18);
         ctx.restore();
       }
-    }else if(level!==null&&((open&&smiling.has(face))||(!open&&face===101))){
+    }else if((level!==null||typing)&&((open&&smiling.has(face))||(!open&&face===101))){
       const lips=load(open?100:110);
       if(lips.naturalWidth){
         ctx.save();

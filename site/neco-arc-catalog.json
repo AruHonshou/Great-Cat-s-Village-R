@@ -1,0 +1,4791 @@
+{
+  "name": "MOD COMPLETO INDIVIDUAL",
+  "build": 6965,
+  "welcome": {
+    "es": "¡Nya! ¿Qué quieres cambiar en Deadlock? Señala un ZIP y te contaré qué hace.",
+    "en": "Nya! What do you want to change in Deadlock? Point to a ZIP or tap it and I’ll tell you what it does."
+  },
+  "folders": [
+    {
+      "name": "01 - Heroes",
+      "count": 88
+    },
+    {
+      "name": "02 - Breakable Objects",
+      "count": 6
+    },
+    {
+      "name": "03 - Buffs and Collectibles",
+      "count": 16
+    },
+    {
+      "name": "04 - Guardians and Structures",
+      "count": 5
+    },
+    {
+      "name": "05 - Patrons and Teams",
+      "count": 10
+    },
+    {
+      "name": "06 - Troopers",
+      "count": 6
+    },
+    {
+      "name": "07 - Jungle and Mid Boss",
+      "count": 44
+    },
+    {
+      "name": "08 - Shops and Newspaper",
+      "count": 7
+    },
+    {
+      "name": "09 - Objectives and Items",
+      "count": 5
+    },
+    {
+      "name": "10 - Match Sounds",
+      "count": 18
+    },
+    {
+      "name": "11 - Midtown",
+      "count": 15
+    },
+    {
+      "name": "12 - Hideout",
+      "count": 7
+    },
+    {
+      "name": "13 - Menus and Interface",
+      "count": 13
+    },
+    {
+      "name": "14 - Backgrounds",
+      "count": 11
+    },
+    {
+      "name": "16 - Pack Builder",
+      "count": 1
+    }
+  ],
+  "items": [
+    {
+      "id": "001",
+      "folder": "01 - Heroes",
+      "subfolder": "Abrams",
+      "title": "Abrams as Neco Kouma (Original Size)",
+      "filename": "Neco Arc - Abrams as Neco Kouma (Original Size).zip",
+      "bytes": 28787390,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Kouma al ataque! Con Abrams verás ilustraciones en Shoulder Charge y Seismic Impact. Tus habilidades 1 y 4 tienen música propia. Conserva el tamaño original.",
+        "en": "Kouma charges in! Play Abrams to see custom art for Shoulder Charge and Seismic Impact. Abilities 1 and 4 have their own music. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Kouma",
+      "chooseOneWith": [
+        "002"
+      ],
+      "abilityMusic": [
+        "A1",
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_abrams_original"
+    },
+    {
+      "id": "002",
+      "folder": "01 - Heroes",
+      "subfolder": "Abrams",
+      "title": "Abrams as Neco Kouma (Big Model)",
+      "filename": "Neco Arc - Abrams as Neco Kouma (Big Model).zip",
+      "bytes": 28795037,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Kouma al ataque! Con Abrams verás ilustraciones en Shoulder Charge y Seismic Impact. Tus habilidades 1 y 4 tienen música propia. De pie mide un 80 % más, aproximadamente.",
+        "en": "Kouma charges in! Play Abrams to see custom art for Shoulder Charge and Seismic Impact. Abilities 1 and 4 have their own music. About 80% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Kouma",
+      "chooseOneWith": [
+        "001"
+      ],
+      "abilityMusic": [
+        "A1",
+        "A4"
+      ],
+      "heightChangePercent": 80,
+      "facialLipSync": false,
+      "moduleId": "hero_abrams_big"
+    },
+    {
+      "id": "003",
+      "folder": "01 - Heroes",
+      "subfolder": "Apollo",
+      "title": "Apollo as Neco Noel (Original Size)",
+      "filename": "Neco Arc - Apollo as Neco Noel (Original Size).zip",
+      "bytes": 62194589,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Apollo se viste de Neco Noel. Encadena las tres estocadas de Flawless Advance para ver una ilustración distinta en cada una. Conserva el tamaño original.",
+        "en": "Apollo becomes Neco Noel. Chain all three Flawless Advance thrusts to see a different illustration with each one. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Noel",
+      "chooseOneWith": [
+        "004"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_apollo_original"
+    },
+    {
+      "id": "004",
+      "folder": "01 - Heroes",
+      "subfolder": "Apollo",
+      "title": "Apollo as Neco Noel (Big Model)",
+      "filename": "Neco Arc - Apollo as Neco Noel (Big Model).zip",
+      "bytes": 62214180,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Apollo se viste de Neco Noel. Encadena las tres estocadas de Flawless Advance para ver una ilustración distinta en cada una. De pie mide un 45 % más, aproximadamente.",
+        "en": "Apollo becomes Neco Noel. Chain all three Flawless Advance thrusts to see a different illustration with each one. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Noel",
+      "chooseOneWith": [
+        "003"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_apollo_big"
+    },
+    {
+      "id": "005",
+      "folder": "01 - Heroes",
+      "subfolder": "Baba",
+      "title": "Baba as Neco Arc Chaos (Original Size)",
+      "filename": "Neco Arc - Baba as Neco Arc Chaos (Original Size).zip",
+      "bytes": 110797953,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Chaos se queda con el ramo de Baba! Cambia de expresión, mueve la boca al hablar y tiene música al usar la habilidad 2. Big Model conserva esta misma altura.",
+        "en": "Chaos gets Baba’s bouquet! He changes expressions, moves his mouth when he speaks and gets his own music on ability 2. Big Model keeps this same height."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Arc Chaos",
+      "chooseOneWith": [
+        "006"
+      ],
+      "abilityMusic": [
+        "A2"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": true,
+      "moduleId": "hero_baba_original"
+    },
+    {
+      "id": "006",
+      "folder": "01 - Heroes",
+      "subfolder": "Baba",
+      "title": "Baba as Neco Arc Chaos (Big Model)",
+      "filename": "Neco Arc - Baba as Neco Arc Chaos (Big Model).zip",
+      "bytes": 110797950,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Chaos se queda con el ramo de Baba! Cambia de expresión, mueve la boca al hablar y tiene música al usar la habilidad 2. Misma altura que en Original Size.",
+        "en": "Chaos gets Baba’s bouquet! He changes expressions, moves his mouth when he speaks and gets his own music on ability 2. Same height as Original Size."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Arc Chaos",
+      "chooseOneWith": [
+        "005"
+      ],
+      "abilityMusic": [
+        "A2"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": true,
+      "moduleId": "hero_baba_big"
+    },
+    {
+      "id": "007",
+      "folder": "01 - Heroes",
+      "subfolder": "Bebop",
+      "title": "Bebop as Neco Arc (Original Size)",
+      "filename": "Neco Arc - Bebop as Neco Arc (Original Size).zip",
+      "bytes": 327144964,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Soy yo con el gancho de Bebop! Verás mi ilustración al lanzar Hyper Beam y oirás efectos propios. Mi altura cambia con la postura. Esta es la escala original.",
+        "en": "That’s me with Bebop’s hook! Look for my artwork when you fire Hyper Beam and listen for the custom effects. My height varies with my pose. This is the original scale."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Arc",
+      "chooseOneWith": [
+        "008"
+      ],
+      "abilityMusic": [],
+      "heightChangePercent": null,
+      "facialLipSync": false,
+      "moduleId": "hero_bebop_original"
+    },
+    {
+      "id": "008",
+      "folder": "01 - Heroes",
+      "subfolder": "Bebop",
+      "title": "Bebop as Neco Arc (Big Model)",
+      "filename": "Neco Arc - Bebop as Neco Arc (Big Model).zip",
+      "bytes": 324285234,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Soy yo con el gancho de Bebop! Verás mi ilustración al lanzar Hyper Beam y oirás efectos propios. Mi altura cambia con la postura. Esta es la versión ampliada.",
+        "en": "That’s me with Bebop’s hook! Look for my artwork when you fire Hyper Beam and listen for the custom effects. My height varies with my pose. This is the larger version."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Arc",
+      "chooseOneWith": [
+        "007"
+      ],
+      "abilityMusic": [],
+      "heightChangePercent": null,
+      "facialLipSync": false,
+      "moduleId": "hero_bebop_big"
+    },
+    {
+      "id": "009",
+      "folder": "01 - Heroes",
+      "subfolder": "Billy",
+      "title": "Billy as Neco Saber (Original Size)",
+      "filename": "Neco Arc - Billy as Neco Saber (Original Size).zip",
+      "bytes": 31222233,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Saber toma el lugar de Billy. Busca su ilustración en Bashdown y escucha la música de tu tercera habilidad. Conserva el tamaño original.",
+        "en": "Neco Saber takes Billy’s place. Watch for her artwork during Bashdown and listen for music on your third ability. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Saber",
+      "chooseOneWith": [
+        "010"
+      ],
+      "abilityMusic": [
+        "A3"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_billy_original"
+    },
+    {
+      "id": "010",
+      "folder": "01 - Heroes",
+      "subfolder": "Billy",
+      "title": "Billy as Neco Saber (Big Model)",
+      "filename": "Neco Arc - Billy as Neco Saber (Big Model).zip",
+      "bytes": 31207179,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Saber toma el lugar de Billy. Busca su ilustración en Bashdown y escucha la música de tu tercera habilidad. De pie mide un 70 % más, aproximadamente.",
+        "en": "Neco Saber takes Billy’s place. Watch for her artwork during Bashdown and listen for music on your third ability. About 70% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Saber",
+      "chooseOneWith": [
+        "009"
+      ],
+      "abilityMusic": [
+        "A3"
+      ],
+      "heightChangePercent": 70,
+      "facialLipSync": false,
+      "moduleId": "hero_billy_big"
+    },
+    {
+      "id": "011",
+      "folder": "01 - Heroes",
+      "subfolder": "Calico",
+      "title": "Calico as Neco Len (Original Size)",
+      "filename": "Neco Arc - Calico as Neco Len (Original Size).zip",
+      "bytes": 32014182,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Juega con Calico como Neco Len. Al lanzar Return to Shadows verás su ilustración y escucharás la música de la definitiva. Conserva el tamaño original.",
+        "en": "Play Calico as Neco Len. Cast Return to Shadows for a custom illustration and a musical cue on your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Len",
+      "chooseOneWith": [
+        "012"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_calico_original"
+    },
+    {
+      "id": "012",
+      "folder": "01 - Heroes",
+      "subfolder": "Calico",
+      "title": "Calico as Neco Len (Big Model)",
+      "filename": "Neco Arc - Calico as Neco Len (Big Model).zip",
+      "bytes": 32015167,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Juega con Calico como Neco Len. Al lanzar Return to Shadows verás su ilustración y escucharás la música de la definitiva. De pie mide un 40 % más, aproximadamente.",
+        "en": "Play Calico as Neco Len. Cast Return to Shadows for a custom illustration and a musical cue on your ultimate. About 40% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Len",
+      "chooseOneWith": [
+        "011"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 40,
+      "facialLipSync": false,
+      "moduleId": "hero_calico_big"
+    },
+    {
+      "id": "013",
+      "folder": "01 - Heroes",
+      "subfolder": "Celeste",
+      "title": "Celeste as Neco Dead Apostle Noel (Original Size)",
+      "filename": "Neco Arc - Celeste as Neco Dead Apostle Noel (Original Size).zip",
+      "bytes": 24755260,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Dead Apostle Noel se pone en el lugar de Celeste. Shining Wonder tiene su propia aparición ilustrada. Conserva el tamaño original.",
+        "en": "Neco Dead Apostle Noel steps in for Celeste. Use Shining Wonder to bring her custom artwork on screen. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Dead Apostle Noel",
+      "chooseOneWith": [
+        "014"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_celeste_original"
+    },
+    {
+      "id": "014",
+      "folder": "01 - Heroes",
+      "subfolder": "Celeste",
+      "title": "Celeste as Neco Dead Apostle Noel (Big Model)",
+      "filename": "Neco Arc - Celeste as Neco Dead Apostle Noel (Big Model).zip",
+      "bytes": 24768386,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Dead Apostle Noel se pone en el lugar de Celeste. Shining Wonder tiene su propia aparición ilustrada. De pie mide un 35 % más, aproximadamente.",
+        "en": "Neco Dead Apostle Noel steps in for Celeste. Use Shining Wonder to bring her custom artwork on screen. About 35% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Dead Apostle Noel",
+      "chooseOneWith": [
+        "013"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 35,
+      "facialLipSync": false,
+      "moduleId": "hero_celeste_big"
+    },
+    {
+      "id": "015",
+      "folder": "01 - Heroes",
+      "subfolder": "Deadman Danny",
+      "title": "Deadman Danny as Neco Mech-Hisui (Original Size)",
+      "filename": "Neco Arc - Deadman Danny as Neco Mech-Hisui (Original Size).zip",
+      "bytes": 60518085,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Convierte a Deadman Danny en Neco Mech-Hisui. Prueba Chimera Mk1 y Close The Deal para ver las dos ilustraciones especiales. Conserva el tamaño original.",
+        "en": "Turn Deadman Danny into Neco Mech-Hisui. Try Chimera Mk1 and Close The Deal to see both special illustrations. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Mech-Hisui",
+      "chooseOneWith": [
+        "016"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_deadman_danny_original"
+    },
+    {
+      "id": "016",
+      "folder": "01 - Heroes",
+      "subfolder": "Deadman Danny",
+      "title": "Deadman Danny as Neco Mech-Hisui (Big Model)",
+      "filename": "Neco Arc - Deadman Danny as Neco Mech-Hisui (Big Model).zip",
+      "bytes": 60530103,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Convierte a Deadman Danny en Neco Mech-Hisui. Prueba Chimera Mk1 y Close The Deal para ver las dos ilustraciones especiales. De pie mide un 75 % más, aproximadamente.",
+        "en": "Turn Deadman Danny into Neco Mech-Hisui. Try Chimera Mk1 and Close The Deal to see both special illustrations. About 75% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Mech-Hisui",
+      "chooseOneWith": [
+        "015"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 75,
+      "facialLipSync": false,
+      "moduleId": "hero_deadman_danny_big"
+    },
+    {
+      "id": "017",
+      "folder": "01 - Heroes",
+      "subfolder": "Doorman",
+      "title": "Doorman as Neco Archetype Earth (Original Size)",
+      "filename": "Neco Arc - Doorman as Neco Archetype Earth (Original Size).zip",
+      "bytes": 26130907,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Archetype Earth se encarga del hotel de Doorman. Manda a un rival con Hotel Guest para ver su ilustración especial. Conserva el tamaño original.",
+        "en": "Neco Archetype Earth takes over Doorman’s hotel. Send a rival away with Hotel Guest to see the custom artwork. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Archetype Earth",
+      "chooseOneWith": [
+        "018"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_doorman_original"
+    },
+    {
+      "id": "018",
+      "folder": "01 - Heroes",
+      "subfolder": "Doorman",
+      "title": "Doorman as Neco Archetype Earth (Big Model)",
+      "filename": "Neco Arc - Doorman as Neco Archetype Earth (Big Model).zip",
+      "bytes": 26140177,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Archetype Earth se encarga del hotel de Doorman. Manda a un rival con Hotel Guest para ver su ilustración especial. De pie mide un 60 % más, aproximadamente.",
+        "en": "Neco Archetype Earth takes over Doorman’s hotel. Send a rival away with Hotel Guest to see the custom artwork. About 60% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Archetype Earth",
+      "chooseOneWith": [
+        "017"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 60,
+      "facialLipSync": false,
+      "moduleId": "hero_doorman_big"
+    },
+    {
+      "id": "019",
+      "folder": "01 - Heroes",
+      "subfolder": "Drifter",
+      "title": "Drifter as Neco Wallachia (Original Size)",
+      "filename": "Neco Arc - Drifter as Neco Wallachia (Original Size).zip",
+      "bytes": 10478436,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Wallachia entra en escena como Drifter. Al activar Eternal Night aparece su ilustración y suena la música de la definitiva. Conserva el tamaño original.",
+        "en": "Neco Wallachia takes the stage as Drifter. Trigger Eternal Night to see the artwork and hear the music for your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Wallachia",
+      "chooseOneWith": [
+        "020"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_drifter_original"
+    },
+    {
+      "id": "020",
+      "folder": "01 - Heroes",
+      "subfolder": "Drifter",
+      "title": "Drifter as Neco Wallachia (Big Model)",
+      "filename": "Neco Arc - Drifter as Neco Wallachia (Big Model).zip",
+      "bytes": 10484534,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Wallachia entra en escena como Drifter. Al activar Eternal Night aparece su ilustración y suena la música de la definitiva. De pie mide un 60 % más, aproximadamente.",
+        "en": "Neco Wallachia takes the stage as Drifter. Trigger Eternal Night to see the artwork and hear the music for your ultimate. About 60% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Wallachia",
+      "chooseOneWith": [
+        "019"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 60,
+      "facialLipSync": false,
+      "moduleId": "hero_drifter_big"
+    },
+    {
+      "id": "021",
+      "folder": "01 - Heroes",
+      "subfolder": "Dynamo",
+      "title": "Dynamo as Neco Ciel (Original Size)",
+      "filename": "Neco Arc - Dynamo as Neco Ciel (Original Size).zip",
+      "bytes": 50147145,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Ciel sustituye a Dynamo. Singularidad incluida, con una ilustración especial al lanzar Singularity y efectos de sonido propios. Conserva el tamaño original.",
+        "en": "Trade Dynamo for Neco Ciel. Cast Singularity to see her illustration, and listen for custom sound effects as you play. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Ciel",
+      "chooseOneWith": [
+        "022"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_dynamo_original"
+    },
+    {
+      "id": "022",
+      "folder": "01 - Heroes",
+      "subfolder": "Dynamo",
+      "title": "Dynamo as Neco Ciel (Big Model)",
+      "filename": "Neco Arc - Dynamo as Neco Ciel (Big Model).zip",
+      "bytes": 50068318,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Ciel sustituye a Dynamo. Singularidad incluida, con una ilustración especial al lanzar Singularity y efectos de sonido propios. De pie mide un 50 % más, aproximadamente.",
+        "en": "Trade Dynamo for Neco Ciel. Cast Singularity to see her illustration, and listen for custom sound effects as you play. About 50% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Ciel",
+      "chooseOneWith": [
+        "021"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 50,
+      "facialLipSync": false,
+      "moduleId": "hero_dynamo_big"
+    },
+    {
+      "id": "023",
+      "folder": "01 - Heroes",
+      "subfolder": "Graves",
+      "title": "Graves as Hisui and Kohaku (Original Size)",
+      "filename": "Neco Arc - Graves as Hisui and Kohaku (Original Size).zip",
+      "bytes": 71687691,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Hisui y Kohaku se reparten el papel de Graves. Borrowed Decree muestra su ilustración, con voces y efectos de sonido del dúo. Conserva el tamaño original.",
+        "en": "Hisui and Kohaku share Graves’s role. Watch for their artwork on Borrowed Decree and listen for their voices and custom effects. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Hisui and Kohaku",
+      "chooseOneWith": [
+        "024"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_graves_original"
+    },
+    {
+      "id": "024",
+      "folder": "01 - Heroes",
+      "subfolder": "Graves",
+      "title": "Graves as Hisui and Kohaku (Big Model)",
+      "filename": "Neco Arc - Graves as Hisui and Kohaku (Big Model).zip",
+      "bytes": 71643412,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Hisui y Kohaku se reparten el papel de Graves. Borrowed Decree muestra su ilustración, con voces y efectos de sonido del dúo. De pie mide un 45 % más, aproximadamente.",
+        "en": "Hisui and Kohaku share Graves’s role. Watch for their artwork on Borrowed Decree and listen for their voices and custom effects. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Hisui and Kohaku",
+      "chooseOneWith": [
+        "023"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_graves_big"
+    },
+    {
+      "id": "025",
+      "folder": "01 - Heroes",
+      "subfolder": "Grey Talon",
+      "title": "Grey Talon as Neco Akiha Vermilion (Original Size)",
+      "filename": "Neco Arc - Grey Talon as Neco Akiha Vermilion (Original Size).zip",
+      "bytes": 38154553,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Akiha Vermilion toma el arco de Grey Talon. Cuando lances Guided Owl verás una ilustración especial en pantalla. Conserva el tamaño original.",
+        "en": "Neco Akiha Vermilion takes up Grey Talon’s bow. Launch Guided Owl to see a special illustration on screen. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Akiha Vermilion",
+      "chooseOneWith": [
+        "026"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_grey_talon_original"
+    },
+    {
+      "id": "026",
+      "folder": "01 - Heroes",
+      "subfolder": "Grey Talon",
+      "title": "Grey Talon as Neco Akiha Vermilion (Big Model)",
+      "filename": "Neco Arc - Grey Talon as Neco Akiha Vermilion (Big Model).zip",
+      "bytes": 38166985,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Akiha Vermilion toma el arco de Grey Talon. Cuando lances Guided Owl verás una ilustración especial en pantalla. De pie mide un 30 % más, aproximadamente.",
+        "en": "Neco Akiha Vermilion takes up Grey Talon’s bow. Launch Guided Owl to see a special illustration on screen. About 30% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Akiha Vermilion",
+      "chooseOneWith": [
+        "025"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 30,
+      "facialLipSync": false,
+      "moduleId": "hero_grey_talon_big"
+    },
+    {
+      "id": "027",
+      "folder": "01 - Heroes",
+      "subfolder": "Haze",
+      "title": "Haze as Neco Kohaku (Original Size)",
+      "filename": "Neco Arc - Haze as Neco Kohaku (Original Size).zip",
+      "bytes": 37397104,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Kohaku aparece como Haze. Smoke Bomb y Bullet Dance tienen ilustraciones y música para quien las lanza. Conserva el tamaño original.",
+        "en": "Neco Kohaku steps in for Haze. Smoke Bomb and Bullet Dance each give you a musical cue and custom artwork when you cast them. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Kohaku",
+      "chooseOneWith": [
+        "028"
+      ],
+      "abilityMusic": [
+        "A2",
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_haze_original"
+    },
+    {
+      "id": "028",
+      "folder": "01 - Heroes",
+      "subfolder": "Haze",
+      "title": "Haze as Neco Kohaku (Big Model)",
+      "filename": "Neco Arc - Haze as Neco Kohaku (Big Model).zip",
+      "bytes": 37398910,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Kohaku aparece como Haze. Smoke Bomb y Bullet Dance tienen ilustraciones y música para quien las lanza. De pie mide un 40 % más, aproximadamente.",
+        "en": "Neco Kohaku steps in for Haze. Smoke Bomb and Bullet Dance each give you a musical cue and custom artwork when you cast them. About 40% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Kohaku",
+      "chooseOneWith": [
+        "027"
+      ],
+      "abilityMusic": [
+        "A2",
+        "A4"
+      ],
+      "heightChangePercent": 40,
+      "facialLipSync": false,
+      "moduleId": "hero_haze_big"
+    },
+    {
+      "id": "029",
+      "folder": "01 - Heroes",
+      "subfolder": "Holliday",
+      "title": "Holliday as Neco Sion Eltnam Atlasia (Original Size)",
+      "filename": "Neco Arc - Holliday as Neco Sion Eltnam Atlasia (Original Size).zip",
+      "bytes": 18377807,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Sion Eltnam Atlasia toma el lazo de Holliday. Lanza Spirit Lasso para ver su ilustración y escuchar su música. Conserva el tamaño original.",
+        "en": "Neco Sion Eltnam Atlasia picks up Holliday’s lasso. Cast Spirit Lasso to see the artwork and hear the music. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Sion Eltnam Atlasia",
+      "chooseOneWith": [
+        "030"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_holliday_original"
+    },
+    {
+      "id": "030",
+      "folder": "01 - Heroes",
+      "subfolder": "Holliday",
+      "title": "Holliday as Neco Sion Eltnam Atlasia (Big Model)",
+      "filename": "Neco Arc - Holliday as Neco Sion Eltnam Atlasia (Big Model).zip",
+      "bytes": 18371861,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Sion Eltnam Atlasia toma el lazo de Holliday. Lanza Spirit Lasso para ver su ilustración y escuchar su música. De pie mide un 45 % más, aproximadamente.",
+        "en": "Neco Sion Eltnam Atlasia picks up Holliday’s lasso. Cast Spirit Lasso to see the artwork and hear the music. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Sion Eltnam Atlasia",
+      "chooseOneWith": [
+        "029"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_holliday_big"
+    },
+    {
+      "id": "031",
+      "folder": "01 - Heroes",
+      "subfolder": "Infernus",
+      "title": "Infernus as Neco Vlov (Original Size)",
+      "filename": "Neco Arc - Infernus as Neco Vlov (Original Size).zip",
+      "bytes": 32570106,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Vlov sustituye a Infernus. Enciende Concussive Combustion para ver su ilustración y escuchar la música de la cuarta habilidad. Conserva el tamaño original.",
+        "en": "Neco Vlov replaces Infernus. Fire up Concussive Combustion to see the illustration and hear the music for your fourth ability. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Vlov",
+      "chooseOneWith": [
+        "032"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_infernus_original"
+    },
+    {
+      "id": "032",
+      "folder": "01 - Heroes",
+      "subfolder": "Infernus",
+      "title": "Infernus as Neco Vlov (Big Model)",
+      "filename": "Neco Arc - Infernus as Neco Vlov (Big Model).zip",
+      "bytes": 32576012,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Vlov sustituye a Infernus. Enciende Concussive Combustion para ver su ilustración y escuchar la música de la cuarta habilidad. De pie mide un 55 % más, aproximadamente.",
+        "en": "Neco Vlov replaces Infernus. Fire up Concussive Combustion to see the illustration and hear the music for your fourth ability. About 55% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Vlov",
+      "chooseOneWith": [
+        "031"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 55,
+      "facialLipSync": false,
+      "moduleId": "hero_infernus_big"
+    },
+    {
+      "id": "033",
+      "folder": "01 - Heroes",
+      "subfolder": "Ivy",
+      "title": "Ivy as Neco Riesbyfe Stridberg (Original Size)",
+      "filename": "Neco Arc - Ivy as Neco Riesbyfe Stridberg (Original Size).zip",
+      "bytes": 42234346,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Con Ivy vuelas como Neco Riesbyfe Stridberg. Air Drop trae una ilustración especial y música al activar la definitiva. Conserva el tamaño original.",
+        "en": "Fly as Neco Riesbyfe Stridberg with Ivy. Air Drop brings up a special illustration and music when you cast your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Riesbyfe Stridberg",
+      "chooseOneWith": [
+        "034"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_ivy_original"
+    },
+    {
+      "id": "034",
+      "folder": "01 - Heroes",
+      "subfolder": "Ivy",
+      "title": "Ivy as Neco Riesbyfe Stridberg (Big Model)",
+      "filename": "Neco Arc - Ivy as Neco Riesbyfe Stridberg (Big Model).zip",
+      "bytes": 42240484,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Con Ivy vuelas como Neco Riesbyfe Stridberg. Air Drop trae una ilustración especial y música al activar la definitiva. De pie mide un 20 % más, aproximadamente.",
+        "en": "Fly as Neco Riesbyfe Stridberg with Ivy. Air Drop brings up a special illustration and music when you cast your ultimate. About 20% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Riesbyfe Stridberg",
+      "chooseOneWith": [
+        "033"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 20,
+      "facialLipSync": false,
+      "moduleId": "hero_ivy_big"
+    },
+    {
+      "id": "035",
+      "folder": "01 - Heroes",
+      "subfolder": "Kelvin",
+      "title": "Kelvin as Neco Santa (Original Size)",
+      "filename": "Neco Arc - Kelvin as Neco Santa (Original Size).zip",
+      "bytes": 63589524,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Santa toma el lugar de Kelvin. Dale un toque navideño a Frozen Shelter con su ilustración y la música de la definitiva. Conserva el tamaño original.",
+        "en": "Neco Santa steps in for Kelvin. Give Frozen Shelter a festive touch with custom artwork and music for your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Santa",
+      "chooseOneWith": [
+        "036"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_kelvin_original"
+    },
+    {
+      "id": "036",
+      "folder": "01 - Heroes",
+      "subfolder": "Kelvin",
+      "title": "Kelvin as Neco Santa (Big Model)",
+      "filename": "Neco Arc - Kelvin as Neco Santa (Big Model).zip",
+      "bytes": 63592028,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Santa toma el lugar de Kelvin. Dale un toque navideño a Frozen Shelter con su ilustración y la música de la definitiva. De pie mide un 45 % más, aproximadamente.",
+        "en": "Neco Santa steps in for Kelvin. Give Frozen Shelter a festive touch with custom artwork and music for your ultimate. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Santa",
+      "chooseOneWith": [
+        "035"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_kelvin_big"
+    },
+    {
+      "id": "037",
+      "folder": "01 - Heroes",
+      "subfolder": "Lady Geist",
+      "title": "Lady Geist as Neco Aoko (Original Size)",
+      "filename": "Neco Arc - Lady Geist as Neco Aoko (Original Size).zip",
+      "bytes": 28661518,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Aoko ocupa el lugar de Lady Geist. Prueba Soul Exchange para ver la ilustración especial del intercambio. Conserva el tamaño original.",
+        "en": "Neco Aoko takes Lady Geist’s place. Try Soul Exchange to see the special illustration as you swap health. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Aoko",
+      "chooseOneWith": [
+        "038"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_lady_geist_original"
+    },
+    {
+      "id": "038",
+      "folder": "01 - Heroes",
+      "subfolder": "Lady Geist",
+      "title": "Lady Geist as Neco Aoko (Big Model)",
+      "filename": "Neco Arc - Lady Geist as Neco Aoko (Big Model).zip",
+      "bytes": 28672890,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Aoko ocupa el lugar de Lady Geist. Prueba Soul Exchange para ver la ilustración especial del intercambio. De pie mide un 60 % más, aproximadamente.",
+        "en": "Neco Aoko takes Lady Geist’s place. Try Soul Exchange to see the special illustration as you swap health. About 60% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Aoko",
+      "chooseOneWith": [
+        "037"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 60,
+      "facialLipSync": false,
+      "moduleId": "hero_lady_geist_big"
+    },
+    {
+      "id": "039",
+      "folder": "01 - Heroes",
+      "subfolder": "Lash",
+      "title": "Lash as Neco Arc Chaos (Original Size)",
+      "filename": "Neco Arc - Lash as Neco Arc Chaos (Original Size).zip",
+      "bytes": 46896173,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Chaos también sabe pelear como Lash! Al usar Death Slam verás su ilustración y oirás la música de la definitiva. Conserva el tamaño original.",
+        "en": "Chaos can fight like Lash, too! Use Death Slam to see his artwork and hear the music for your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Arc Chaos",
+      "chooseOneWith": [
+        "040"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_lash_original"
+    },
+    {
+      "id": "040",
+      "folder": "01 - Heroes",
+      "subfolder": "Lash",
+      "title": "Lash as Neco Arc Chaos (Big Model)",
+      "filename": "Neco Arc - Lash as Neco Arc Chaos (Big Model).zip",
+      "bytes": 46886052,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Chaos también sabe pelear como Lash! Al usar Death Slam verás su ilustración y oirás la música de la definitiva. De pie mide un 55 % más, aproximadamente.",
+        "en": "Chaos can fight like Lash, too! Use Death Slam to see his artwork and hear the music for your ultimate. About 55% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Arc Chaos",
+      "chooseOneWith": [
+        "039"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 55,
+      "facialLipSync": false,
+      "moduleId": "hero_lash_big"
+    },
+    {
+      "id": "041",
+      "folder": "01 - Heroes",
+      "subfolder": "McGinnis",
+      "title": "McGinnis as Neco Ryougi Shiki (Original Size)",
+      "filename": "Neco Arc - McGinnis as Neco Ryougi Shiki (Original Size).zip",
+      "bytes": 36264250,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Ryougi Shiki sustituye a McGinnis. Al comenzar Heavy Barrage aparece su ilustración especial en pantalla. Conserva el tamaño original.",
+        "en": "Play McGinnis as Neco Ryougi Shiki. Watch for her special illustration at the start of Heavy Barrage. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Ryougi Shiki",
+      "chooseOneWith": [
+        "042"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_mcginnis_original"
+    },
+    {
+      "id": "042",
+      "folder": "01 - Heroes",
+      "subfolder": "McGinnis",
+      "title": "McGinnis as Neco Ryougi Shiki (Big Model)",
+      "filename": "Neco Arc - McGinnis as Neco Ryougi Shiki (Big Model).zip",
+      "bytes": 36278081,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Ryougi Shiki sustituye a McGinnis. Al comenzar Heavy Barrage aparece su ilustración especial en pantalla. De pie mide un 45 % más, aproximadamente.",
+        "en": "Play McGinnis as Neco Ryougi Shiki. Watch for her special illustration at the start of Heavy Barrage. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Ryougi Shiki",
+      "chooseOneWith": [
+        "041"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_mcginnis_big"
+    },
+    {
+      "id": "043",
+      "folder": "01 - Heroes",
+      "subfolder": "Mina",
+      "title": "Mina as Neco Sion Tatari (Original Size)",
+      "filename": "Neco Arc - Mina as Neco Sion Tatari (Original Size).zip",
+      "bytes": 11453550,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Sion Tatari toma el lugar de Mina. Activa Nox Nostra para ver su ilustración y escuchar la música de la cuarta habilidad. Conserva el tamaño original.",
+        "en": "Neco Sion Tatari replaces Mina. Trigger Nox Nostra to see her artwork and hear the music on your fourth ability. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Sion Tatari",
+      "chooseOneWith": [
+        "044"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_mina_original"
+    },
+    {
+      "id": "044",
+      "folder": "01 - Heroes",
+      "subfolder": "Mina",
+      "title": "Mina as Neco Sion Tatari (Big Model)",
+      "filename": "Neco Arc - Mina as Neco Sion Tatari (Big Model).zip",
+      "bytes": 11473204,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Sion Tatari toma el lugar de Mina. Activa Nox Nostra para ver su ilustración y escuchar la música de la cuarta habilidad. De pie mide un 35 % más, aproximadamente.",
+        "en": "Neco Sion Tatari replaces Mina. Trigger Nox Nostra to see her artwork and hear the music on your fourth ability. About 35% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Sion Tatari",
+      "chooseOneWith": [
+        "043"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 35,
+      "facialLipSync": false,
+      "moduleId": "hero_mina_big"
+    },
+    {
+      "id": "045",
+      "folder": "01 - Heroes",
+      "subfolder": "Mirage",
+      "title": "Mirage as Neco Hisui (Original Size)",
+      "filename": "Neco Arc - Mirage as Neco Hisui (Original Size).zip",
+      "bytes": 46155137,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Viaja con Neco Hisui en el lugar de Mirage. Traveler tiene su propia ilustración y música de activación. Conserva el tamaño original.",
+        "en": "Travel with Neco Hisui in Mirage’s place. Traveler gets its own illustration and music when you cast it. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Hisui",
+      "chooseOneWith": [
+        "046"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_mirage_original"
+    },
+    {
+      "id": "046",
+      "folder": "01 - Heroes",
+      "subfolder": "Mirage",
+      "title": "Mirage as Neco Hisui (Big Model)",
+      "filename": "Neco Arc - Mirage as Neco Hisui (Big Model).zip",
+      "bytes": 46186980,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Viaja con Neco Hisui en el lugar de Mirage. Traveler tiene su propia ilustración y música de activación. De pie mide un 55 % más, aproximadamente.",
+        "en": "Travel with Neco Hisui in Mirage’s place. Traveler gets its own illustration and music when you cast it. About 55% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Hisui",
+      "chooseOneWith": [
+        "045"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 55,
+      "facialLipSync": false,
+      "moduleId": "hero_mirage_big"
+    },
+    {
+      "id": "047",
+      "folder": "01 - Heroes",
+      "subfolder": "Mo & Krill",
+      "title": "Mo & Krill as Neco Miyako (Original Size)",
+      "filename": "Neco Arc - Mo & Krill as Neco Miyako (Original Size).zip",
+      "bytes": 40770966,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Miyako sustituye a Mo & Krill. Tendrás música en las habilidades 2 y 4 y una ilustración al lanzar Combo. Big Model conserva esta misma altura.",
+        "en": "Neco Miyako takes over for Mo & Krill. You get music on abilities 2 and 4 and an illustration when you cast Combo. Big Model keeps this same height."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Miyako",
+      "chooseOneWith": [
+        "048"
+      ],
+      "abilityMusic": [
+        "A2",
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_mo_krill_original"
+    },
+    {
+      "id": "048",
+      "folder": "01 - Heroes",
+      "subfolder": "Mo & Krill",
+      "title": "Mo & Krill as Neco Miyako (Big Model)",
+      "filename": "Neco Arc - Mo & Krill as Neco Miyako (Big Model).zip",
+      "bytes": 40770964,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Miyako sustituye a Mo & Krill. Tendrás música en las habilidades 2 y 4 y una ilustración al lanzar Combo. Misma altura que en Original Size.",
+        "en": "Neco Miyako takes over for Mo & Krill. You get music on abilities 2 and 4 and an illustration when you cast Combo. Same height as Original Size."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Miyako",
+      "chooseOneWith": [
+        "047"
+      ],
+      "abilityMusic": [
+        "A2",
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_mo_krill_big"
+    },
+    {
+      "id": "049",
+      "folder": "01 - Heroes",
+      "subfolder": "Nurse Harrow",
+      "title": "Nurse Harrow as Neco White Len (Original Size)",
+      "filename": "Neco Arc - Nurse Harrow as Neco White Len (Original Size).zip",
+      "bytes": 35567949,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco White Len toma el lugar de Nurse Harrow. Usa Lurking Terrors para que aparezca su ilustración especial. Conserva el tamaño original.",
+        "en": "Neco White Len steps in for Nurse Harrow. Use Lurking Terrors to bring up her special illustration. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco White Len",
+      "chooseOneWith": [
+        "050"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_nurse_harrow_original"
+    },
+    {
+      "id": "050",
+      "folder": "01 - Heroes",
+      "subfolder": "Nurse Harrow",
+      "title": "Nurse Harrow as Neco White Len (Big Model)",
+      "filename": "Neco Arc - Nurse Harrow as Neco White Len (Big Model).zip",
+      "bytes": 35583851,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco White Len toma el lugar de Nurse Harrow. Usa Lurking Terrors para que aparezca su ilustración especial. De pie mide un 55 % más, aproximadamente.",
+        "en": "Neco White Len steps in for Nurse Harrow. Use Lurking Terrors to bring up her special illustration. About 55% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco White Len",
+      "chooseOneWith": [
+        "049"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 55,
+      "facialLipSync": false,
+      "moduleId": "hero_nurse_harrow_big"
+    },
+    {
+      "id": "051",
+      "folder": "01 - Heroes",
+      "subfolder": "Paige",
+      "title": "Paige as Neco Mash (Original Size)",
+      "filename": "Neco Arc - Paige as Neco Mash (Original Size).zip",
+      "bytes": 51840085,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Mash sustituye a Paige. Al lanzar Rallying Charge verás su ilustración y escucharás el tema de la definitiva. Conserva el tamaño original.",
+        "en": "Neco Mash takes Paige’s place. Cast Rallying Charge to see the illustration and hear the theme for your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Mash",
+      "chooseOneWith": [
+        "052"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_paige_original"
+    },
+    {
+      "id": "052",
+      "folder": "01 - Heroes",
+      "subfolder": "Paige",
+      "title": "Paige as Neco Mash (Big Model)",
+      "filename": "Neco Arc - Paige as Neco Mash (Big Model).zip",
+      "bytes": 51847520,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Mash sustituye a Paige. Al lanzar Rallying Charge verás su ilustración y escucharás el tema de la definitiva. De pie mide un 30 % más, aproximadamente.",
+        "en": "Neco Mash takes Paige’s place. Cast Rallying Charge to see the illustration and hear the theme for your ultimate. About 30% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Mash",
+      "chooseOneWith": [
+        "051"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 30,
+      "facialLipSync": false,
+      "moduleId": "hero_paige_big"
+    },
+    {
+      "id": "053",
+      "folder": "01 - Heroes",
+      "subfolder": "Paradox",
+      "title": "Paradox as Neco Akiha (Original Size)",
+      "filename": "Neco Arc - Paradox as Neco Akiha (Original Size).zip",
+      "bytes": 42631105,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Akiha toma el lugar de Paradox. Prueba Paradoxical Swap para ver su ilustración y escucha los efectos personalizados. Conserva el tamaño original.",
+        "en": "Neco Akiha takes over for Paradox. Try Paradoxical Swap to see her artwork and listen for the custom sound effects. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Akiha",
+      "chooseOneWith": [
+        "054"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_paradox_original"
+    },
+    {
+      "id": "054",
+      "folder": "01 - Heroes",
+      "subfolder": "Paradox",
+      "title": "Paradox as Neco Akiha (Big Model)",
+      "filename": "Neco Arc - Paradox as Neco Akiha (Big Model).zip",
+      "bytes": 42503404,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Akiha toma el lugar de Paradox. Prueba Paradoxical Swap para ver su ilustración y escucha los efectos personalizados. De pie mide un 45 % más, aproximadamente.",
+        "en": "Neco Akiha takes over for Paradox. Try Paradoxical Swap to see her artwork and listen for the custom sound effects. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Akiha",
+      "chooseOneWith": [
+        "053"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_paradox_big"
+    },
+    {
+      "id": "055",
+      "folder": "01 - Heroes",
+      "subfolder": "Pocket",
+      "title": "Pocket as Neco Nanaya Shiki (Original Size)",
+      "filename": "Neco Arc - Pocket as Neco Nanaya Shiki (Original Size).zip",
+      "bytes": 58440108,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Nanaya Shiki sustituye a Pocket. Activa Affliction para ver la ilustración especial y escuchar la música de tu definitiva. Conserva el tamaño original.",
+        "en": "Neco Nanaya Shiki replaces Pocket. Cast Affliction to see the special artwork and hear music on your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Nanaya Shiki",
+      "chooseOneWith": [
+        "056"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_pocket_original"
+    },
+    {
+      "id": "056",
+      "folder": "01 - Heroes",
+      "subfolder": "Pocket",
+      "title": "Pocket as Neco Nanaya Shiki (Big Model)",
+      "filename": "Neco Arc - Pocket as Neco Nanaya Shiki (Big Model).zip",
+      "bytes": 58447005,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Nanaya Shiki sustituye a Pocket. Activa Affliction para ver la ilustración especial y escuchar la música de tu definitiva. De pie mide un 50 % más, aproximadamente.",
+        "en": "Neco Nanaya Shiki replaces Pocket. Cast Affliction to see the special artwork and hear music on your ultimate. About 50% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Nanaya Shiki",
+      "chooseOneWith": [
+        "055"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 50,
+      "facialLipSync": false,
+      "moduleId": "hero_pocket_big"
+    },
+    {
+      "id": "057",
+      "folder": "01 - Heroes",
+      "subfolder": "Rat King",
+      "title": "Rat King as King Neco Arc (Original Size)",
+      "filename": "Neco Arc - Rat King as King Neco Arc (Original Size).zip",
+      "bytes": 156829268,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Larga vida a King Neco Arc! Al elegir a Rat King tendrás voces, efectos propios y una ilustración al lanzar Rule, Ratannia! Big Model conserva esta misma altura.",
+        "en": "Long live King Neco Arc! Pick Rat King for custom voices, sound effects and artwork when you cast Rule, Ratannia! Big Model keeps this same height."
+      },
+      "edition": "Original Size",
+      "skin": "King Neco Arc",
+      "chooseOneWith": [
+        "058"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_rat_king_original"
+    },
+    {
+      "id": "058",
+      "folder": "01 - Heroes",
+      "subfolder": "Rat King",
+      "title": "Rat King as King Neco Arc (Big Model)",
+      "filename": "Neco Arc - Rat King as King Neco Arc (Big Model).zip",
+      "bytes": 156829284,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Larga vida a King Neco Arc! Al elegir a Rat King tendrás voces, efectos propios y una ilustración al lanzar Rule, Ratannia! Misma altura que en Original Size.",
+        "en": "Long live King Neco Arc! Pick Rat King for custom voices, sound effects and artwork when you cast Rule, Ratannia! Same height as Original Size."
+      },
+      "edition": "Big Model",
+      "skin": "King Neco Arc",
+      "chooseOneWith": [
+        "057"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_rat_king_big"
+    },
+    {
+      "id": "059",
+      "folder": "01 - Heroes",
+      "subfolder": "Rem",
+      "title": "Rem as Neco Arc (Original Size)",
+      "filename": "Neco Arc - Rem as Neco Arc (Original Size).zip",
+      "bytes": 266686260,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Me toca ser Rem! Muevo la boca al hablar y cambio de expresión según lo que pasa. Mira mi cara cuando recibo daño o uso Colossus. Big Model conserva esta misma altura.",
+        "en": "I get to be Rem! My mouth moves when I talk, and my expression changes with the action. Watch my face when I take damage or use Colossus. Big Model keeps this same height."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Arc",
+      "chooseOneWith": [
+        "060"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": true,
+      "moduleId": "hero_rem_original"
+    },
+    {
+      "id": "060",
+      "folder": "01 - Heroes",
+      "subfolder": "Rem",
+      "title": "Rem as Neco Arc (Big Model)",
+      "filename": "Neco Arc - Rem as Neco Arc (Big Model).zip",
+      "bytes": 266686257,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Me toca ser Rem! Muevo la boca al hablar y cambio de expresión según lo que pasa. Mira mi cara cuando recibo daño o uso Colossus. Misma altura que en Original Size.",
+        "en": "I get to be Rem! My mouth moves when I talk, and my expression changes with the action. Watch my face when I take damage or use Colossus. Same height as Original Size."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Arc",
+      "chooseOneWith": [
+        "059"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": true,
+      "moduleId": "hero_rem_big"
+    },
+    {
+      "id": "061",
+      "folder": "01 - Heroes",
+      "subfolder": "Seven",
+      "title": "Seven as Neco The Count of Monte Cristo (Original Size)",
+      "filename": "Neco Arc - Seven as Neco The Count of Monte Cristo (Original Size).zip",
+      "bytes": 28327693,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco The Count of Monte Cristo ocupa el lugar de Seven. Al lanzar Storm Cloud tendrás una ilustración y música propias. Conserva el tamaño original.",
+        "en": "Neco The Count of Monte Cristo takes Seven’s place. Cast Storm Cloud for custom art and music. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco The Count of Monte Cristo",
+      "chooseOneWith": [
+        "062"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_seven_original"
+    },
+    {
+      "id": "062",
+      "folder": "01 - Heroes",
+      "subfolder": "Seven",
+      "title": "Seven as Neco The Count of Monte Cristo (Big Model)",
+      "filename": "Neco Arc - Seven as Neco The Count of Monte Cristo (Big Model).zip",
+      "bytes": 28335334,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco The Count of Monte Cristo ocupa el lugar de Seven. Al lanzar Storm Cloud tendrás una ilustración y música propias. De pie mide un 45 % más, aproximadamente.",
+        "en": "Neco The Count of Monte Cristo takes Seven’s place. Cast Storm Cloud for custom art and music. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco The Count of Monte Cristo",
+      "chooseOneWith": [
+        "061"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_seven_big"
+    },
+    {
+      "id": "063",
+      "folder": "01 - Heroes",
+      "subfolder": "Shiv",
+      "title": "Shiv as Neco Shiki (Original Size)",
+      "filename": "Neco Arc - Shiv as Neco Shiki (Original Size).zip",
+      "bytes": 38843811,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Con Shiv juegas como Neco Shiki. Slice and Dice y Killing Blow muestran ilustraciones distintas durante el combate. Conserva el tamaño original.",
+        "en": "Play Shiv as Neco Shiki. Watch for two different illustrations in combat when you use Slice and Dice and Killing Blow. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Shiki",
+      "chooseOneWith": [
+        "064"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_shiv_original"
+    },
+    {
+      "id": "064",
+      "folder": "01 - Heroes",
+      "subfolder": "Shiv",
+      "title": "Shiv as Neco Shiki (Big Model)",
+      "filename": "Neco Arc - Shiv as Neco Shiki (Big Model).zip",
+      "bytes": 38852629,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Con Shiv juegas como Neco Shiki. Slice and Dice y Killing Blow muestran ilustraciones distintas durante el combate. De pie mide un 60 % más, aproximadamente.",
+        "en": "Play Shiv as Neco Shiki. Watch for two different illustrations in combat when you use Slice and Dice and Killing Blow. About 60% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Shiki",
+      "chooseOneWith": [
+        "063"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 60,
+      "facialLipSync": false,
+      "moduleId": "hero_shiv_big"
+    },
+    {
+      "id": "065",
+      "folder": "01 - Heroes",
+      "subfolder": "Silver",
+      "title": "Silver as Red Neco Arc (Original Size)",
+      "filename": "Neco Arc - Silver as Red Neco Arc (Original Size).zip",
+      "bytes": 41999202,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Red Neco Arc se transforma con Silver. Mira sus retratos en ambas formas y la ilustración que aparece al activar Lycan Curse. Conserva el tamaño original.",
+        "en": "Red Neco Arc transforms with Silver. Check out the portraits for both forms and the illustration that appears on Lycan Curse. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Red Neco Arc",
+      "chooseOneWith": [
+        "066"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_silver_original"
+    },
+    {
+      "id": "066",
+      "folder": "01 - Heroes",
+      "subfolder": "Silver",
+      "title": "Silver as Red Neco Arc (Big Model)",
+      "filename": "Neco Arc - Silver as Red Neco Arc (Big Model).zip",
+      "bytes": 42014295,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Red Neco Arc se transforma con Silver. Mira sus retratos en ambas formas y la ilustración que aparece al activar Lycan Curse. De pie mide un 45 % más, aproximadamente.",
+        "en": "Red Neco Arc transforms with Silver. Check out the portraits for both forms and the illustration that appears on Lycan Curse. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Red Neco Arc",
+      "chooseOneWith": [
+        "065"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_silver_big"
+    },
+    {
+      "id": "067",
+      "folder": "01 - Heroes",
+      "subfolder": "Sinclair",
+      "title": "Sinclair as Neco Arc & Riesbyfe Stridberg (Original Size)",
+      "filename": "Neco Arc - Sinclair as Neco Arc & Riesbyfe Stridberg (Original Size).zip",
+      "bytes": 125436434,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Riesbyfe y yo compartimos el papel de Sinclair. Prueba Spectral Assistant y Audience Participation para ver las dos ilustraciones. Conserva el tamaño original.",
+        "en": "Riesbyfe and I share Sinclair’s role. Try Spectral Assistant and Audience Participation to see both illustrations. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Arc & Riesbyfe Stridberg",
+      "chooseOneWith": [
+        "068"
+      ],
+      "abilityMusic": [],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_sinclair_original"
+    },
+    {
+      "id": "068",
+      "folder": "01 - Heroes",
+      "subfolder": "Sinclair",
+      "title": "Sinclair as Neco Arc & Riesbyfe Stridberg (Big Model)",
+      "filename": "Neco Arc - Sinclair as Neco Arc & Riesbyfe Stridberg (Big Model).zip",
+      "bytes": 125422345,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Riesbyfe y yo compartimos el papel de Sinclair. Prueba Spectral Assistant y Audience Participation para ver las dos ilustraciones. De pie mide un 55 % más, aproximadamente.",
+        "en": "Riesbyfe and I share Sinclair’s role. Try Spectral Assistant and Audience Participation to see both illustrations. About 55% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Arc & Riesbyfe Stridberg",
+      "chooseOneWith": [
+        "067"
+      ],
+      "abilityMusic": [],
+      "heightChangePercent": 55,
+      "facialLipSync": false,
+      "moduleId": "hero_sinclair_big"
+    },
+    {
+      "id": "069",
+      "folder": "01 - Heroes",
+      "subfolder": "Solomon",
+      "title": "Solomon as Neco Mario Gallo Bestino (Original Size)",
+      "filename": "Neco Arc - Solomon as Neco Mario Gallo Bestino (Original Size).zip",
+      "bytes": 52363701,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Juega con Solomon como Neco Mario Gallo Bestino. Develop Queen muestra una ilustración especial al lanzar la habilidad. Conserva el tamaño original.",
+        "en": "Play Solomon as Neco Mario Gallo Bestino. Cast Develop Queen to see the special illustration on screen. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Mario Gallo Bestino",
+      "chooseOneWith": [
+        "070"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_solomon_original"
+    },
+    {
+      "id": "070",
+      "folder": "01 - Heroes",
+      "subfolder": "Solomon",
+      "title": "Solomon as Neco Mario Gallo Bestino (Big Model)",
+      "filename": "Neco Arc - Solomon as Neco Mario Gallo Bestino (Big Model).zip",
+      "bytes": 51935494,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Juega con Solomon como Neco Mario Gallo Bestino. Develop Queen muestra una ilustración especial al lanzar la habilidad. De pie mide un 50 % más, aproximadamente.",
+        "en": "Play Solomon as Neco Mario Gallo Bestino. Cast Develop Queen to see the special illustration on screen. About 50% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Mario Gallo Bestino",
+      "chooseOneWith": [
+        "069"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 50,
+      "facialLipSync": false,
+      "moduleId": "hero_solomon_big"
+    },
+    {
+      "id": "071",
+      "folder": "01 - Heroes",
+      "subfolder": "Venator",
+      "title": "Venator as Neco Powered Ciel (Original Size)",
+      "filename": "Neco Arc - Venator as Neco Powered Ciel (Original Size).zip",
+      "bytes": 33524205,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Powered Ciel sustituye a Venator. Con Ira Domini aparece su ilustración y se activa la música de la definitiva. Conserva el tamaño original.",
+        "en": "Neco Powered Ciel takes Venator’s place. Use Ira Domini to bring up the artwork and music for your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Powered Ciel",
+      "chooseOneWith": [
+        "072"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_venator_original"
+    },
+    {
+      "id": "072",
+      "folder": "01 - Heroes",
+      "subfolder": "Venator",
+      "title": "Venator as Neco Powered Ciel (Big Model)",
+      "filename": "Neco Arc - Venator as Neco Powered Ciel (Big Model).zip",
+      "bytes": 33529156,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Powered Ciel sustituye a Venator. Con Ira Domini aparece su ilustración y se activa la música de la definitiva. De pie mide un 60 % más, aproximadamente.",
+        "en": "Neco Powered Ciel takes Venator’s place. Use Ira Domini to bring up the artwork and music for your ultimate. About 60% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Powered Ciel",
+      "chooseOneWith": [
+        "071"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 60,
+      "facialLipSync": false,
+      "moduleId": "hero_venator_big"
+    },
+    {
+      "id": "073",
+      "folder": "01 - Heroes",
+      "subfolder": "Victor",
+      "title": "Victor as Neco Mech-Hisui & Kohaku (Original Size)",
+      "filename": "Neco Arc - Victor as Neco Mech-Hisui & Kohaku (Original Size).zip",
+      "bytes": 23301148,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Victor se convierte en Neco Mech-Hisui y Kohaku. Jumpstart y Shocking Reanimation tienen ilustraciones diferentes. Conserva el tamaño original.",
+        "en": "Victor becomes Neco Mech-Hisui and Kohaku. Jumpstart and Shocking Reanimation each bring up a different illustration. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Mech-Hisui & Kohaku",
+      "chooseOneWith": [
+        "074"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_victor_original"
+    },
+    {
+      "id": "074",
+      "folder": "01 - Heroes",
+      "subfolder": "Victor",
+      "title": "Victor as Neco Mech-Hisui & Kohaku (Big Model)",
+      "filename": "Neco Arc - Victor as Neco Mech-Hisui & Kohaku (Big Model).zip",
+      "bytes": 23305005,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Victor se convierte en Neco Mech-Hisui y Kohaku. Jumpstart y Shocking Reanimation tienen ilustraciones diferentes. De pie mide un 70 % más, aproximadamente.",
+        "en": "Victor becomes Neco Mech-Hisui and Kohaku. Jumpstart and Shocking Reanimation each bring up a different illustration. About 70% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Mech-Hisui & Kohaku",
+      "chooseOneWith": [
+        "073"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 70,
+      "facialLipSync": false,
+      "moduleId": "hero_victor_big"
+    },
+    {
+      "id": "075",
+      "folder": "01 - Heroes",
+      "subfolder": "Vindicta",
+      "title": "Vindicta as Neco Satsuki Yumizuka (Original Size)",
+      "filename": "Neco Arc - Vindicta as Neco Satsuki Yumizuka (Original Size).zip",
+      "bytes": 14254031,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Satsuki Yumizuka toma el lugar de Vindicta. Flight y Assassinate muestran ilustraciones, y la música acompaña a la habilidad 2. Conserva el tamaño original.",
+        "en": "Neco Satsuki Yumizuka replaces Vindicta. Flight and Assassinate show custom artwork, and ability 2 gets its own music. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Satsuki Yumizuka",
+      "chooseOneWith": [
+        "076"
+      ],
+      "abilityMusic": [
+        "A2"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_vindicta_original"
+    },
+    {
+      "id": "076",
+      "folder": "01 - Heroes",
+      "subfolder": "Vindicta",
+      "title": "Vindicta as Neco Satsuki Yumizuka (Big Model)",
+      "filename": "Neco Arc - Vindicta as Neco Satsuki Yumizuka (Big Model).zip",
+      "bytes": 14266386,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Satsuki Yumizuka toma el lugar de Vindicta. Flight y Assassinate muestran ilustraciones, y la música acompaña a la habilidad 2. De pie mide un 45 % más, aproximadamente.",
+        "en": "Neco Satsuki Yumizuka replaces Vindicta. Flight and Assassinate show custom artwork, and ability 2 gets its own music. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Satsuki Yumizuka",
+      "chooseOneWith": [
+        "075"
+      ],
+      "abilityMusic": [
+        "A2"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_vindicta_big"
+    },
+    {
+      "id": "077",
+      "folder": "01 - Heroes",
+      "subfolder": "Violet",
+      "title": "Violet as Neco Arc V (Original Size)",
+      "filename": "Neco Arc - Violet as Neco Arc V (Original Size).zip",
+      "bytes": 207455144,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Arc V toma el pincel de Violet. Usa Abstract Landscape para ver la ilustración y escuchar la música de la definitiva. Conserva el tamaño original.",
+        "en": "Neco Arc V picks up Violet’s brush. Cast Abstract Landscape to see the artwork and hear the music for your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Arc V",
+      "chooseOneWith": [
+        "078"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_violet_original"
+    },
+    {
+      "id": "078",
+      "folder": "01 - Heroes",
+      "subfolder": "Violet",
+      "title": "Violet as Neco Arc V (Big Model)",
+      "filename": "Neco Arc - Violet as Neco Arc V (Big Model).zip",
+      "bytes": 207462643,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Arc V toma el pincel de Violet. Usa Abstract Landscape para ver la ilustración y escuchar la música de la definitiva. De pie mide un 40 % más, aproximadamente.",
+        "en": "Neco Arc V picks up Violet’s brush. Cast Abstract Landscape to see the artwork and hear the music for your ultimate. About 40% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Arc V",
+      "chooseOneWith": [
+        "077"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 40,
+      "facialLipSync": false,
+      "moduleId": "hero_violet_big"
+    },
+    {
+      "id": "079",
+      "folder": "01 - Heroes",
+      "subfolder": "Viscous",
+      "title": "Viscous as Neco Arc & Mech-Hisui (Original Size)",
+      "filename": "Neco Arc - Viscous as Neco Arc & Mech-Hisui (Original Size).zip",
+      "bytes": 40631690,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mech-Hisui y yo nos encargamos de Viscous! Prueba Puddle Punch y Goo Ball para ver las dos ilustraciones de habilidad. Conserva el tamaño original.",
+        "en": "Mech-Hisui and I take over for Viscous! Use Puddle Punch and Goo Ball to see both ability illustrations. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Arc & Mech-Hisui",
+      "chooseOneWith": [
+        "080"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_viscous_original"
+    },
+    {
+      "id": "080",
+      "folder": "01 - Heroes",
+      "subfolder": "Viscous",
+      "title": "Viscous as Neco Arc & Mech-Hisui (Big Model)",
+      "filename": "Neco Arc - Viscous as Neco Arc & Mech-Hisui (Big Model).zip",
+      "bytes": 40636892,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mech-Hisui y yo nos encargamos de Viscous! Prueba Puddle Punch y Goo Ball para ver las dos ilustraciones de habilidad. De pie mide un 45 % más, aproximadamente.",
+        "en": "Mech-Hisui and I take over for Viscous! Use Puddle Punch and Goo Ball to see both ability illustrations. About 45% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Arc & Mech-Hisui",
+      "chooseOneWith": [
+        "079"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 45,
+      "facialLipSync": false,
+      "moduleId": "hero_viscous_big"
+    },
+    {
+      "id": "081",
+      "folder": "01 - Heroes",
+      "subfolder": "Vyper",
+      "title": "Vyper as Neco Roa (Original Size)",
+      "filename": "Neco Arc - Vyper as Neco Roa (Original Size).zip",
+      "bytes": 27637037,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Roa sustituye a Vyper. Lanza Petrifying Bola para ver su ilustración especial y escuchar la música de la definitiva. Conserva el tamaño original.",
+        "en": "Neco Roa takes over for Vyper. Cast Petrifying Bola to see the special artwork and hear the music for your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Roa",
+      "chooseOneWith": [
+        "082"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_vyper_original"
+    },
+    {
+      "id": "082",
+      "folder": "01 - Heroes",
+      "subfolder": "Vyper",
+      "title": "Vyper as Neco Roa (Big Model)",
+      "filename": "Neco Arc - Vyper as Neco Roa (Big Model).zip",
+      "bytes": 27651422,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Roa sustituye a Vyper. Lanza Petrifying Bola para ver su ilustración especial y escuchar la música de la definitiva. De pie mide un 40 % más, aproximadamente.",
+        "en": "Neco Roa takes over for Vyper. Cast Petrifying Bola to see the special artwork and hear the music for your ultimate. About 40% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Roa",
+      "chooseOneWith": [
+        "081"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 40,
+      "facialLipSync": false,
+      "moduleId": "hero_vyper_big"
+    },
+    {
+      "id": "083",
+      "folder": "01 - Heroes",
+      "subfolder": "Warden",
+      "title": "Warden as Necoco-Necocolight (Original Size)",
+      "filename": "Neco Arc - Warden as Necoco-Necocolight (Original Size).zip",
+      "bytes": 41791016,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Convierte a Warden en Necoco-Necocolight. Activa Last Stand para ver su ilustración y escuchar la música de la cuarta habilidad. Conserva el tamaño original.",
+        "en": "Turn Warden into Necoco-Necocolight. Use Last Stand to see the illustration and hear music on your fourth ability. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Necoco-Necocolight",
+      "chooseOneWith": [
+        "084"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_warden_original"
+    },
+    {
+      "id": "084",
+      "folder": "01 - Heroes",
+      "subfolder": "Warden",
+      "title": "Warden as Necoco-Necocolight (Big Model)",
+      "filename": "Neco Arc - Warden as Necoco-Necocolight (Big Model).zip",
+      "bytes": 41804742,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Convierte a Warden en Necoco-Necocolight. Activa Last Stand para ver su ilustración y escuchar la música de la cuarta habilidad. De pie mide un 70 % más, aproximadamente.",
+        "en": "Turn Warden into Necoco-Necocolight. Use Last Stand to see the illustration and hear music on your fourth ability. About 70% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Necoco-Necocolight",
+      "chooseOneWith": [
+        "083"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 70,
+      "facialLipSync": false,
+      "moduleId": "hero_warden_big"
+    },
+    {
+      "id": "085",
+      "folder": "01 - Heroes",
+      "subfolder": "Wraith",
+      "title": "Wraith as Neco Dust of Osiris (Original Size)",
+      "filename": "Neco Arc - Wraith as Neco Dust of Osiris (Original Size).zip",
+      "bytes": 21392450,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Dust of Osiris toma el lugar de Wraith. Al activar Telekinesis verás una ilustración especial en pantalla. Conserva el tamaño original.",
+        "en": "Neco Dust of Osiris steps in for Wraith. Activate Telekinesis to bring up a special illustration on screen. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Dust of Osiris",
+      "chooseOneWith": [
+        "086"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_wraith_original"
+    },
+    {
+      "id": "086",
+      "folder": "01 - Heroes",
+      "subfolder": "Wraith",
+      "title": "Wraith as Neco Dust of Osiris (Big Model)",
+      "filename": "Neco Arc - Wraith as Neco Dust of Osiris (Big Model).zip",
+      "bytes": 21398583,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Dust of Osiris toma el lugar de Wraith. Al activar Telekinesis verás una ilustración especial en pantalla. De pie mide un 55 % más, aproximadamente.",
+        "en": "Neco Dust of Osiris steps in for Wraith. Activate Telekinesis to bring up a special illustration on screen. About 55% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Dust of Osiris",
+      "chooseOneWith": [
+        "085"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 55,
+      "facialLipSync": false,
+      "moduleId": "hero_wraith_big"
+    },
+    {
+      "id": "087",
+      "folder": "01 - Heroes",
+      "subfolder": "Yamato",
+      "title": "Yamato as Neco Ushiwakamaru (Original Size)",
+      "filename": "Neco Arc - Yamato as Neco Ushiwakamaru (Original Size).zip",
+      "bytes": 49645893,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Ushiwakamaru toma la espada de Yamato. Activa Shadow Transformation para ver la ilustración y escuchar la música de la definitiva. Conserva el tamaño original.",
+        "en": "Neco Ushiwakamaru takes up Yamato’s sword. Use Shadow Transformation to see the artwork and hear the music for your ultimate. Keeps the original size."
+      },
+      "edition": "Original Size",
+      "skin": "Neco Ushiwakamaru",
+      "chooseOneWith": [
+        "088"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 0,
+      "facialLipSync": false,
+      "moduleId": "hero_yamato_original"
+    },
+    {
+      "id": "088",
+      "folder": "01 - Heroes",
+      "subfolder": "Yamato",
+      "title": "Yamato as Neco Ushiwakamaru (Big Model)",
+      "filename": "Neco Arc - Yamato as Neco Ushiwakamaru (Big Model).zip",
+      "bytes": 49655396,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Neco Ushiwakamaru toma la espada de Yamato. Activa Shadow Transformation para ver la ilustración y escuchar la música de la definitiva. De pie mide un 60 % más, aproximadamente.",
+        "en": "Neco Ushiwakamaru takes up Yamato’s sword. Use Shadow Transformation to see the artwork and hear the music for your ultimate. About 60% taller when standing."
+      },
+      "edition": "Big Model",
+      "skin": "Neco Ushiwakamaru",
+      "chooseOneWith": [
+        "087"
+      ],
+      "abilityMusic": [
+        "A4"
+      ],
+      "heightChangePercent": 60,
+      "facialLipSync": false,
+      "moduleId": "hero_yamato_big"
+    },
+    {
+      "id": "089",
+      "folder": "02 - Breakable Objects",
+      "subfolder": "",
+      "title": "Neco Arc - Breakable Vases",
+      "filename": "Neco Arc - Breakable Vases.zip",
+      "bytes": 26127361,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Rompe un jarrón y mira el suelo. Hasta los pedacitos llevan el diseño de Neco Daily.",
+        "en": "Smash a vase and look down. Even the little pieces get the Neco Daily design."
+      },
+      "moduleId": "obj_vases"
+    },
+    {
+      "id": "090",
+      "folder": "02 - Breakable Objects",
+      "subfolder": "",
+      "title": "Neco Arc - City Crates and Boxes",
+      "filename": "Neco Arc - City Crates and Boxes.zip",
+      "bytes": 22205061,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Date una vuelta por el mercado y los muelles. Verás mi sello en las cajas de cartón, los cajones de carga y otros adornos.",
+        "en": "Take a stroll through the market and along the docks. You’ll spot my handiwork on cardboard boxes, cargo crates and other scenery."
+      },
+      "moduleId": "obj_city_crates"
+    },
+    {
+      "id": "091",
+      "folder": "02 - Breakable Objects",
+      "subfolder": "",
+      "title": "Neco Arc - Reinforced Crates",
+      "filename": "Neco Arc - Reinforced Crates.zip",
+      "bytes": 49482193,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Vas por las cajas reforzadas? Aquí tienes los dos modelos con diseños Neco, desde el primer golpe hasta el último trocito.",
+        "en": "Going after reinforced crates? Both kinds get the Neco treatment, right down to the last chunk you knock loose."
+      },
+      "moduleId": "obj_reinforced_crates"
+    },
+    {
+      "id": "092",
+      "folder": "02 - Breakable Objects",
+      "subfolder": "",
+      "title": "Neco Arc - Safes",
+      "filename": "Neco Arc - Safes.zip",
+      "bytes": 5085,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Fíjate en el acabado de las cajas fuertes de la ciudad. Les di una nueva apariencia sin cambiar su forma.",
+        "en": "Take a closer look at the city’s safes. I gave them a fresh finish and kept their original shape."
+      },
+      "moduleId": "obj_safes"
+    },
+    {
+      "id": "093",
+      "folder": "02 - Breakable Objects",
+      "subfolder": "",
+      "title": "Neco Arc - Sinner's Sacrifice - Chaos Jukebox and Sounds",
+      "filename": "Neco Arc - Sinner's Sacrifice - Chaos Jukebox and Sounds.zip",
+      "bytes": 55408786,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Convierte Sinner’s Sacrifice en una rockola de Chaos. Acércate para oír la música y rómpela para ver los efectos de los orbes y escuchar el remate.",
+        "en": "Turn Sinner’s Sacrifice into a Chaos jukebox. Step closer for the music, then smash it for orb effects and a parting sound."
+      },
+      "moduleId": "obj_sinners"
+    },
+    {
+      "id": "094",
+      "folder": "02 - Breakable Objects",
+      "subfolder": "",
+      "title": "Neco Arc - Wooden Crates",
+      "filename": "Neco Arc - Wooden Crates.zip",
+      "bytes": 40196160,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Cuando vayas por botín, busca las cajas de madera con diseño Neco. Incluye las cúbicas, las alargadas y los pedazos que salen volando.",
+        "en": "On your next loot run, look for Neco designs on wooden crates. You get the cubes, the long crates and the flying debris."
+      },
+      "moduleId": "obj_crates"
+    },
+    {
+      "id": "095",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Armor Tome",
+      "filename": "Neco Arc - Armor Tome.zip",
+      "bytes": 4030884,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Dale al tomo de armadura un diseño de papel al estilo Neco. Puedes vestir a juego los demás tomos por separado.",
+        "en": "Give your Armor Tome a Neco paper design. You can dress up the other tomes individually to match."
+      },
+      "moduleId": "obj_tome_armor"
+    },
+    {
+      "id": "096",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Battle Tome",
+      "filename": "Neco Arc - Battle Tome.zip",
+      "bytes": 4030876,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Si quieres renovar el tomo de batalla, elige este. El de daño tiene su propio diseño en el 098.",
+        "en": "Pick this one to give your Battle Tome a makeover. You’ll find the Damage Tome’s matching design in 098."
+      },
+      "moduleId": "obj_tome_battle"
+    },
+    {
+      "id": "097",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Cooldown Tome",
+      "filename": "Neco Arc - Cooldown Tome.zip",
+      "bytes": 4030874,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Busca el nuevo modelo Neco del tomo de enfriamiento. El cambio es visual, así que tus habilidades conservan sus tiempos habituales.",
+        "en": "Look for the new Neco model on the Cooldown Tome. Your abilities still use their usual timers."
+      },
+      "moduleId": "obj_tome_cooldown"
+    },
+    {
+      "id": "098",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Damage Tome",
+      "filename": "Neco Arc - Damage Tome.zip",
+      "bytes": 4030878,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Ponle mi sello al tomo de daño. En tu colección puedes combinarlo con el tomo de arma del 110 o llevarlo solo.",
+        "en": "Put my stamp on your Damage Tome. Pair it with the Weapon Tome in 110 or keep this one on its own."
+      },
+      "moduleId": "obj_tome_damage"
+    },
+    {
+      "id": "099",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Enemy Soul Orbs",
+      "filename": "Neco Arc - Enemy Soul Orbs.zip",
+      "bytes": 1349428,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Cuando aparezcan orbes de almas enemigos, verás monedas Neco en su lugar. También cambian las almas enemigas que caen al suelo.",
+        "en": "Watch enemy soul orbs turn into Neco coins. You’ll see the same design on enemy souls that drop to the ground."
+      },
+      "moduleId": "obj_enemy_orbs"
+    },
+    {
+      "id": "100",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Friendly Soul Orbs",
+      "filename": "Neco Arc - Friendly Soul Orbs.zip",
+      "bytes": 1349837,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Convierte los orbes y las almas caídas de tu equipo en monedas Neco. Combina este diseño con el 099 para verlas en ambos bandos.",
+        "en": "Turn your team’s soul orbs and dropped souls into Neco coins. Pair this with 099 to see coins on both sides."
+      },
+      "moduleId": "obj_ally_orbs"
+    },
+    {
+      "id": "101",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Health Tome",
+      "filename": "Neco Arc - Health Tome.zip",
+      "bytes": 4030881,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Buscas el tomo de salud? Dale el mismo estilo de papel y bordes de la colección Neco, sin cambiar la bonificación.",
+        "en": "Looking for the Health Tome? Give it the Neco collection’s paper design and matching edges while keeping the same bonus."
+      },
+      "moduleId": "obj_tome_health"
+    },
+    {
+      "id": "102",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Movement Speed Tome",
+      "filename": "Neco Arc - Movement Speed Tome.zip",
+      "bytes": 4030888,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Antes de salir corriendo, échale un vistazo al tomo de velocidad de movimiento. Le puse el diseño de papel de la colección.",
+        "en": "Before you dash off, take a peek at the Movement Speed Tome. I gave it the collection’s signature paper design."
+      },
+      "moduleId": "obj_tome_movespeed"
+    },
+    {
+      "id": "103",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Powerup Idol - Neco Coin",
+      "filename": "Neco Arc - Powerup Idol - Neco Coin.zip",
+      "bytes": 1365674,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Cambia el ídolo de bonificación por una moneda Neco. Puedes conservar los orbes de almas tal como los tienes.",
+        "en": "Swap the Powerup Idol for a Neco coin. You can keep your soul orbs just the way they are."
+      },
+      "moduleId": "obj_idol"
+    },
+    {
+      "id": "104",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Powerup Spawners",
+      "filename": "Neco Arc - Powerup Spawners.zip",
+      "bytes": 8250470,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Busca el diseño de atún en los generadores de bonificaciones. Verás cómo cambia al recibir daño y tendrás un icono a juego.",
+        "en": "Look for the tuna design on powerup spawners. You’ll see a damaged version when they take a hit, plus a matching icon."
+      },
+      "moduleId": "obj_powerups"
+    },
+    {
+      "id": "105",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Rejuvenator and Sounds",
+      "filename": "Neco Arc - Rejuvenator and Sounds.zip",
+      "bytes": 8320179,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Escucha la música mientras baja el Rejuvenator. Al golpearlo, descubrirás tres sonidos de impacto, partículas y un modelo dañado.",
+        "en": "Listen to the music as the Rejuvenator descends. Hit it to discover three impact sounds, particle effects and a damaged model."
+      },
+      "moduleId": "obj_rejuv"
+    },
+    {
+      "id": "106",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Soul Container - Chaos Plush",
+      "filename": "Neco Arc - Soul Container - Chaos Plush.zip",
+      "bytes": 1108681,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Quién cuida tus almas? Ahora el contenedor tiene forma de peluche de Neco Arc Chaos. Promete portarse bien.",
+        "en": "Who’s looking after your souls? Your Soul Container now looks like a Neco Arc Chaos plush. He promises to behave."
+      },
+      "moduleId": "obj_soul_container"
+    },
+    {
+      "id": "107",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Spirit Range Tome",
+      "filename": "Neco Arc - Spirit Range Tome.zip",
+      "bytes": 4030884,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Elige este para darle un aspecto Neco al tomo de alcance espiritual. Si buscas resistencia espiritual, la encontrarás en el 108.",
+        "en": "Pick this one for a Neco look on your Spirit Range Tome. If you’re after Spirit Resist, head to 108."
+      },
+      "moduleId": "obj_tome_spiritrange"
+    },
+    {
+      "id": "108",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Spirit Resist Tome",
+      "filename": "Neco Arc - Spirit Resist Tome.zip",
+      "bytes": 4030892,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Puedes darle al tomo de resistencia espiritual el diseño de papel Neco y dejar los de alcance y poder espiritual como están.",
+        "en": "Dress up your Spirit Resist Tome with Neco paper art. You can leave the Range and Spirit tomes just as they are."
+      },
+      "moduleId": "obj_tome_spiritresist"
+    },
+    {
+      "id": "109",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Spirit Tome",
+      "filename": "Neco Arc - Spirit Tome.zip",
+      "bytes": 4030884,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Aquí tienes el tomo de poder espiritual con su modelo Neco. Busca los diseños de alcance y resistencia en el 107 y el 108.",
+        "en": "Here’s your Spirit Tome with its Neco model. You’ll find the matching Range and Resist designs in 107 and 108."
+      },
+      "moduleId": "obj_tome_spirit"
+    },
+    {
+      "id": "110",
+      "folder": "03 - Buffs and Collectibles",
+      "subfolder": "",
+      "title": "Neco Arc - Weapon Tome",
+      "filename": "Neco Arc - Weapon Tome.zip",
+      "bytes": 4030873,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Completa tu colección de libros Neco con el tomo de arma. Puedes usar su nuevo modelo sin tocar la apariencia de tu arma.",
+        "en": "Round out your Neco bookshelf with the Weapon Tome. You can use its new model without changing your weapon’s appearance."
+      },
+      "moduleId": "obj_tome_weapon"
+    },
+    {
+      "id": "111",
+      "folder": "04 - Guardians and Structures",
+      "subfolder": "",
+      "title": "Neco Arc - Amber Shrines and Icons",
+      "filename": "Neco Arc - Amber Shrines and Icons.zip",
+      "bytes": 3887475,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Busca a Necoco-Necocolight en los santuarios de Ámbar. También podrás reconocerlos por su propio icono en el minimapa.",
+        "en": "Look for Necoco-Necocolight at the Amber Shrines. You can also spot them by their own minimap icon."
+      },
+      "moduleId": "obj_shrine_amber"
+    },
+    {
+      "id": "112",
+      "folder": "04 - Guardians and Structures",
+      "subfolder": "",
+      "title": "Neco Arc - Base Guardians - Evolution and Icons",
+      "filename": "Neco Arc - Base Guardians - Evolution and Icons.zip",
+      "bytes": 6334733,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Encuentra a Neco Arc Evolution defendiendo ambas bases. Fíjate en sus animaciones de reposo, ataque de área y derrota, y en los iconos a juego.",
+        "en": "Meet Neco Arc Evolution guarding both bases. Watch the idle, area attack and defeat animations, and look for matching icons."
+      },
+      "moduleId": "obj_base_guardian"
+    },
+    {
+      "id": "113",
+      "folder": "04 - Guardians and Structures",
+      "subfolder": "",
+      "title": "Neco Arc - Guardians - Bubbles and Icons",
+      "filename": "Neco Arc - Guardians - Bubbles and Icons.zip",
+      "bytes": 4670647,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En la primera línea te espera Neco Arc Bubbles. Mira cómo despierta, embiste y reacciona a tus golpes como Guardián de carril.",
+        "en": "Neco Arc Bubbles awaits you on the front line. Watch your lane Guardian wake up, charge and flinch when hit."
+      },
+      "moduleId": "obj_guardian"
+    },
+    {
+      "id": "114",
+      "folder": "04 - Guardians and Structures",
+      "subfolder": "",
+      "title": "Neco Arc - Sapphire Shrines and Icons",
+      "filename": "Neco Arc - Sapphire Shrines and Icons.zip",
+      "bytes": 3498655,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Dale a los santuarios de Zafiro la apariencia de Neco-Arc V. Cada bando tiene su icono de minimapa, aunque ambos comparten el retrato del HUD.",
+        "en": "Give the Sapphire Shrines a Neco-Arc V look. Each side gets its own minimap icon, though both share a HUD portrait."
+      },
+      "moduleId": "obj_shrine_sapphire"
+    },
+    {
+      "id": "115",
+      "folder": "04 - Guardians and Structures",
+      "subfolder": "",
+      "title": "Neco Arc - Walkers - Destiny and Icons",
+      "filename": "Neco Arc - Walkers - Destiny and Icons.zip",
+      "bytes": 4653094,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Cuando te acerques a un Walker, fíjate en los pisotones y el rayo de Neco Arc Destiny. También verás sus iconos en pantalla.",
+        "en": "Get close to a Walker and watch Neco Arc Destiny stomp and fire the beam. You’ll see matching icons on your HUD too."
+      },
+      "moduleId": "obj_walker"
+    },
+    {
+      "id": "116",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "Amber Base - Tower of 37 Necos",
+      "filename": "Neco Arc - Amber Base - Tower of 37 Necos.zip",
+      "bytes": 23083448,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En la base de Ámbar te esperan 37 Necos bailando en una torre de siete pisos. Cuando caiga, escucha el estruendo y mira las partículas.",
+        "en": "Visit the Amber base to see 37 dancing Necos stacked seven stories high. When the tower falls, listen for the crash and watch the particles."
+      },
+      "moduleId": "tower_amber"
+    },
+    {
+      "id": "117",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "Archmother - Neco Arc Voice",
+      "filename": "Neco Arc - Archmother - Neco Arc Voice.zip",
+      "bytes": 47847873,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Oirás mi voz en los anuncios de la Archmother, desde rachas de bajas hasta avisos sobre la urna. Para escucharme cantar, elige el 121.",
+        "en": "You’ll hear my voice in the Archmother’s announcements, from kill streaks to urn calls. Pick 121 if you’d like to hear me sing."
+      },
+      "moduleId": "voice_female"
+    },
+    {
+      "id": "118",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "CHAOS and NECO ARC Team Emblems",
+      "filename": "Neco Arc - CHAOS and NECO ARC Team Emblems.zip",
+      "bytes": 4233713,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Luce los emblemas de CHAOS y NECO ARC al presentar los equipos y al terminar la partida. Si quieres cambiar los nombres, añade el 119.",
+        "en": "Show off CHAOS and NECO ARC emblems at the team reveal and after the match. Add 119 if you want the team names too."
+      },
+      "moduleId": "logos"
+    },
+    {
+      "id": "119",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "CHAOS and NECO ARC Team Names",
+      "filename": "Neco Arc - CHAOS and NECO ARC Team Names.zip",
+      "bytes": 2045919,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Verás CHAOS y NECO ARC como nombres de equipo en los 17 idiomas incluidos. Si elegiste el dúo del 122, ya los tienes.",
+        "en": "You’ll see CHAOS and NECO ARC as team names across 17 languages. If you picked the duo in 122, you’ve got these already."
+      },
+      "includedIn": [
+        "122"
+      ],
+      "moduleId": "teams"
+    },
+    {
+      "id": "120",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "Hidden King - Chaos Voice",
+      "filename": "Neco Arc - Hidden King - Chaos Voice.zip",
+      "bytes": 61501488,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Deja que Neco Arc Chaos anuncie la partida por el Hidden King. Lo oirás comentar las bajas de aliados y enemigos y pedir ayuda.",
+        "en": "Let Neco Arc Chaos make the Hidden King’s match announcements. You’ll hear him call out ally and enemy kills and ask for help."
+      },
+      "moduleId": "voice_male"
+    },
+    {
+      "id": "121",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "Neco Arc - Archmother Concert",
+      "filename": "Neco Arc - Archmother Concert.zip",
+      "bytes": 398626449,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Ven a verme cantar en la base de Zafiro. Hay 45 canciones posibles para abrir el concierto y una animación especial en la fase final.",
+        "en": "Come hear me sing at the Sapphire base. You get 45 possible opening songs and a special animation for the final phase."
+      },
+      "includedIn": [
+        "122"
+      ],
+      "moduleId": "sing_neco"
+    },
+    {
+      "id": "122",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "Neco Arc and Chaos - Singing Patrons Only",
+      "filename": "Neco Arc and Chaos - Singing Patrons Only.zip",
+      "bytes": 771825944,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Escúchanos a Chaos y a mí en nuestras bases, con 81 canciones en total. El dúo incluye los nombres y conciertos de los paquetes 119, 121 y 123.",
+        "en": "Want both shows? Chaos and I sing at our bases with 81 songs in all. You get the team names and concerts from 119, 121 and 123."
+      },
+      "includes": [
+        "119",
+        "121",
+        "123"
+      ],
+      "moduleId": "sing_both"
+    },
+    {
+      "id": "123",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "Neco Arc Chaos - Hidden King Concert",
+      "filename": "Neco Arc Chaos - Hidden King Concert.zip",
+      "bytes": 367079276,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Acércate a la base de Ámbar para oír cantar a Chaos. Tiene 46 posibles temas de apertura y la música se desvanece antes de los Walkers.",
+        "en": "Head to the Amber base to hear Chaos sing. He has 46 possible openers, and the music fades before you reach the Walkers."
+      },
+      "includedIn": [
+        "122"
+      ],
+      "moduleId": "sing_chaos"
+    },
+    {
+      "id": "124",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "Objective and Minimap Icons",
+      "filename": "Neco Arc - Objective and Minimap Icons.zip",
+      "bytes": 1090321,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Identifica a los Patronos, Guardianes, Walkers, Guardianes de base y santuarios con nuevos retratos e iconos. Puedes conservar sus modelos originales.",
+        "en": "Spot Patrons, Guardians, Walkers, Base Guardians and Shrines by their new portraits and icons. You can keep the original models."
+      },
+      "moduleId": "objectives"
+    },
+    {
+      "id": "125",
+      "folder": "05 - Patrons and Teams",
+      "subfolder": "",
+      "title": "Sapphire Base - Tower of 37 Necos",
+      "filename": "Neco Arc - Sapphire Base - Tower of 37 Necos.zip",
+      "bytes": 22867082,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Mira hacia arriba en la base de Zafiro. Son 37 Necos bailando en siete niveles, con efectos y sonido propios al derrumbarse la torre.",
+        "en": "Look up at the Sapphire base. You’ll see 37 Necos dancing across seven tiers, with custom effects and sound when the tower collapses."
+      },
+      "moduleId": "tower_sapphire"
+    },
+    {
+      "id": "126",
+      "folder": "06 - Troopers",
+      "subfolder": "",
+      "title": "Neco Arc - Amber Medic - Akiha",
+      "filename": "Neco Arc - Amber Medic - Akiha.zip",
+      "bytes": 6016574,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Busca a Akiha entre las tropas de Ámbar. La verás en el puesto de médica, con las animaciones de esa clase compartidas por ambos equipos.",
+        "en": "Look for Akiha among the Amber troops. You’ll see her as the medic, with class animations shared across both teams."
+      },
+      "moduleId": "obj_amber_medic_01"
+    },
+    {
+      "id": "127",
+      "folder": "06 - Troopers",
+      "subfolder": "",
+      "title": "Neco Arc - Amber Melee Trooper - Ciel",
+      "filename": "Neco Arc - Amber Melee Trooper - Ciel.zip",
+      "bytes": 7469868,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Sigue a Ciel al frente de la oleada de Ámbar. Cambia el aspecto de tus soldados cuerpo a cuerpo y conserva el de los tiradores.",
+        "en": "Follow Ciel to the front of the Amber wave. Give your melee troopers her look while keeping your ranged troops as they are."
+      },
+      "moduleId": "obj_amber_trooper_01_melee"
+    },
+    {
+      "id": "128",
+      "folder": "06 - Troopers",
+      "subfolder": "",
+      "title": "Neco Arc - Amber Ranged Trooper - Ciel",
+      "filename": "Neco Arc - Amber Ranged Trooper - Ciel.zip",
+      "bytes": 7450761,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Prefieres ver a Ciel disparando? Elige a los tiradores de Ámbar y combina este diseño con el 127 si también la quieres en primera línea.",
+        "en": "Want to see Ciel shooting? Pick the Amber ranged troopers and pair this with 127 if you want her on the front line too."
+      },
+      "moduleId": "obj_amber_trooper_01"
+    },
+    {
+      "id": "129",
+      "folder": "06 - Troopers",
+      "subfolder": "",
+      "title": "Neco Arc - Sapphire Medic - Akiha",
+      "filename": "Neco Arc - Sapphire Medic - Akiha.zip",
+      "bytes": 6012816,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Dale a la médica de Zafiro la apariencia de Akiha. Si quieres verla curando en ambas oleadas, combina este diseño con el 126.",
+        "en": "Give the Sapphire medic Akiha’s look. Pair this design with 126 if you’d like to see her healing on both sides."
+      },
+      "moduleId": "obj_sapphire_medic_01"
+    },
+    {
+      "id": "130",
+      "folder": "06 - Troopers",
+      "subfolder": "",
+      "title": "Neco Arc - Sapphire Melee Trooper - Ciel",
+      "filename": "Neco Arc - Sapphire Melee Trooper - Ciel.zip",
+      "bytes": 7467195,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Cuando las tropas de Zafiro entren en combate cuerpo a cuerpo, verás a Ciel en acción. La médica conserva su aspecto actual.",
+        "en": "Watch Ciel spring into action when the Sapphire troopers enter melee combat. Your medic keeps her current look."
+      },
+      "moduleId": "obj_sapphire_trooper_01_melee"
+    },
+    {
+      "id": "131",
+      "folder": "06 - Troopers",
+      "subfolder": "",
+      "title": "Neco Arc - Sapphire Ranged Trooper - Ciel",
+      "filename": "Neco Arc - Sapphire Ranged Trooper - Ciel.zip",
+      "bytes": 7449444,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Pon a Ciel en la retaguardia de Zafiro como tiradora. Añade el 130 si quieres que también luche cuerpo a cuerpo.",
+        "en": "Put Ciel in the Sapphire back line as a ranged trooper. Add 130 if you want her fighting up close too."
+      },
+      "moduleId": "obj_sapphire_trooper_01"
+    },
+    {
+      "id": "132",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Barrel Mimic 1 - Level 1",
+      "filename": "Neco Arc - Jungle - Barrel Mimic 1 - Level 1.zip",
+      "bytes": 3617934,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "El primer barril mimético de nivel 1 se convierte en una Neco clásica. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Barrel Mimic 1 turns into a classic Neco. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_barrel_mimic_01"
+    },
+    {
+      "id": "133",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Barrel Mimic 1 - Level 2",
+      "filename": "Neco Arc - Jungle - Barrel Mimic 1 - Level 2.zip",
+      "bytes": 3792873,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, una Neco clásica sustituye a el primer barril mimético con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "A classic Neco takes over as the level 2 Barrel Mimic 1, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_barrel_mimic_01"
+    },
+    {
+      "id": "134",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Barrel Mimic 1 - Level 3",
+      "filename": "Neco Arc - Jungle - Barrel Mimic 1 - Level 3.zip",
+      "bytes": 1029026,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! El primer barril mimético de nivel 3 ahora es Neco Warachia, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Barrel Mimic 1 is now Neco Warachia, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_barrel_mimic_01"
+    },
+    {
+      "id": "135",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Barrel Mimic 2 - Level 1",
+      "filename": "Neco Arc - Jungle - Barrel Mimic 2 - Level 1.zip",
+      "bytes": 3528205,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "El segundo barril mimético de nivel 1 se convierte en una Neco clásica. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Barrel Mimic 2 turns into a classic Neco. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_barrel_mimic_02"
+    },
+    {
+      "id": "136",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Barrel Mimic 2 - Level 2",
+      "filename": "Neco Arc - Jungle - Barrel Mimic 2 - Level 2.zip",
+      "bytes": 1034550,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, Neco Kouma sustituye a el segundo barril mimético con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "Neco Kouma takes over as the level 2 Barrel Mimic 2, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_barrel_mimic_02"
+    },
+    {
+      "id": "137",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Barrel Mimic 2 - Level 3",
+      "filename": "Neco Arc - Jungle - Barrel Mimic 2 - Level 3.zip",
+      "bytes": 5452190,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! El segundo barril mimético de nivel 3 ahora es una Neco musculosa, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Barrel Mimic 2 is now a muscular Neco, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_barrel_mimic_02"
+    },
+    {
+      "id": "138",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Dock Creature - Level 1",
+      "filename": "Neco Arc - Jungle - Dock Creature - Level 1.zip",
+      "bytes": 6287645,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La criatura del muelle de nivel 1 se convierte en una Neco clásica. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Dock Creature turns into a classic Neco. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_dock_creature_01"
+    },
+    {
+      "id": "139",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Dock Creature - Level 2",
+      "filename": "Neco Arc - Jungle - Dock Creature - Level 2.zip",
+      "bytes": 6471129,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, una Neco clásica sustituye a la criatura del muelle con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "A classic Neco takes over as the level 2 Dock Creature, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_dock_creature_01"
+    },
+    {
+      "id": "140",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Dock Creature - Level 3",
+      "filename": "Neco Arc - Jungle - Dock Creature - Level 3.zip",
+      "bytes": 8206424,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! La criatura del muelle de nivel 3 ahora es una Neco musculosa, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Dock Creature is now a muscular Neco, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_dock_creature_01"
+    },
+    {
+      "id": "141",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Drain Creature - Level 1",
+      "filename": "Neco Arc - Jungle - Drain Creature - Level 1.zip",
+      "bytes": 1447661,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La criatura del desagüe de nivel 1 se convierte en Neco Riesbyfe Stridberg. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Drain Creature turns into Neco Riesbyfe Stridberg. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_drain_creature"
+    },
+    {
+      "id": "142",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Drain Creature - Level 2",
+      "filename": "Neco Arc - Jungle - Drain Creature - Level 2.zip",
+      "bytes": 1563838,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, Neco Noel sustituye a la criatura del desagüe con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "Neco Noel takes over as the level 2 Drain Creature, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_drain_creature"
+    },
+    {
+      "id": "143",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Drain Creature - Level 3",
+      "filename": "Neco Arc - Jungle - Drain Creature - Level 3.zip",
+      "bytes": 2491583,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! La criatura del desagüe de nivel 3 ahora es Neco Shiki, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Drain Creature is now Neco Shiki, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_drain_creature_large"
+    },
+    {
+      "id": "144",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Lantern - Level 1",
+      "filename": "Neco Arc - Jungle - Lantern - Level 1.zip",
+      "bytes": 3466292,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La criatura del farol de nivel 1 se convierte en una Neco clásica. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Lantern turns into a classic Neco. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_ct_lantern"
+    },
+    {
+      "id": "145",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Lantern - Level 2",
+      "filename": "Neco Arc - Jungle - Lantern - Level 2.zip",
+      "bytes": 968076,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, Neco Roa sustituye a la criatura del farol con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "Neco Roa takes over as the level 2 Lantern, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_ct_lantern"
+    },
+    {
+      "id": "146",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Lantern - Level 3",
+      "filename": "Neco Arc - Jungle - Lantern - Level 3.zip",
+      "bytes": 1793722,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! La criatura del farol de nivel 3 ahora es Neco Satsuki, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Lantern is now Neco Satsuki, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_ct_lantern_elite"
+    },
+    {
+      "id": "147",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Library - Level 1",
+      "filename": "Neco Arc - Jungle - Library - Level 1.zip",
+      "bytes": 1272860,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La criatura de la biblioteca de nivel 1 se convierte en Neco Len. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Library turns into Neco Len. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_library_bookmoth"
+    },
+    {
+      "id": "148",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Library - Level 2",
+      "filename": "Neco Arc - Jungle - Library - Level 2.zip",
+      "bytes": 1422830,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, Neco Aoko sustituye a la criatura de la biblioteca con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "Neco Aoko takes over as the level 2 Library, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_library_watcher_01"
+    },
+    {
+      "id": "149",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Library - Level 3",
+      "filename": "Neco Arc - Jungle - Library - Level 3.zip",
+      "bytes": 5836656,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! La criatura de la biblioteca de nivel 3 ahora es una Neco musculosa, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Library is now a muscular Neco, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_library_watcher_01"
+    },
+    {
+      "id": "150",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Mushroom - Level 1",
+      "filename": "Neco Arc - Jungle - Mushroom - Level 1.zip",
+      "bytes": 3425376,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "El hongo de la jungla de nivel 1 se convierte en una Neco clásica. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Mushroom turns into a classic Neco. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_mushroom_small_01"
+    },
+    {
+      "id": "151",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Mushroom - Level 2",
+      "filename": "Neco Arc - Jungle - Mushroom - Level 2.zip",
+      "bytes": 928023,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, Neco Miyako sustituye a el hongo de la jungla con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "Neco Miyako takes over as the level 2 Mushroom, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_mushroom_small_01"
+    },
+    {
+      "id": "152",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Mushroom - Level 3",
+      "filename": "Neco Arc - Jungle - Mushroom - Level 3.zip",
+      "bytes": 1939618,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! El hongo de la jungla de nivel 3 ahora es Neco Mario Gallo Bestino, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Mushroom is now Neco Mario Gallo Bestino, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_mushroom_large_01"
+    },
+    {
+      "id": "153",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Park Watcher - Level 1",
+      "filename": "Neco Arc - Jungle - Park Watcher - Level 1.zip",
+      "bytes": 3696561,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "El vigilante del parque de nivel 1 se convierte en una Neco clásica. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Park Watcher turns into a classic Neco. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_park_watcher_01"
+    },
+    {
+      "id": "154",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Park Watcher - Level 2",
+      "filename": "Neco Arc - Jungle - Park Watcher - Level 2.zip",
+      "bytes": 3871272,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, una Neco clásica sustituye a el vigilante del parque con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "A classic Neco takes over as the level 2 Park Watcher, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_park_watcher_01"
+    },
+    {
+      "id": "155",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Park Watcher - Level 3",
+      "filename": "Neco Arc - Jungle - Park Watcher - Level 3.zip",
+      "bytes": 5619416,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! El vigilante del parque de nivel 3 ahora es una Neco musculosa, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Park Watcher is now a muscular Neco, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_park_watcher_01"
+    },
+    {
+      "id": "156",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Plant - Level 1",
+      "filename": "Neco Arc - Jungle - Plant - Level 1.zip",
+      "bytes": 2759681,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La planta de la jungla de nivel 1 se convierte en Neco Ryougi Shiki. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Plant turns into Neco Ryougi Shiki. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_plant_small_01"
+    },
+    {
+      "id": "157",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Plant - Level 2",
+      "filename": "Neco Arc - Jungle - Plant - Level 2.zip",
+      "bytes": 2167691,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, Neco Sion Tatari sustituye a la planta de la jungla con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "Neco Sion Tatari takes over as the level 2 Plant, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_plant_large_01"
+    },
+    {
+      "id": "158",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Plant - Level 3",
+      "filename": "Neco Arc - Jungle - Plant - Level 3.zip",
+      "bytes": 2083951,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! La planta de la jungla de nivel 3 ahora es Neco Sion Eltnam Atlasia, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Plant is now Neco Sion Eltnam Atlasia, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_plant_large_01"
+    },
+    {
+      "id": "159",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Rooftop Pigeon - Level 1",
+      "filename": "Neco Arc - Jungle - Rooftop Pigeon - Level 1.zip",
+      "bytes": 3761395,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La paloma de la azotea de nivel 1 se convierte en una Neco clásica. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Rooftop Pigeon turns into a classic Neco. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_pigeon_cerberus"
+    },
+    {
+      "id": "160",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Rooftop Pigeon - Level 2",
+      "filename": "Neco Arc - Jungle - Rooftop Pigeon - Level 2.zip",
+      "bytes": 3930735,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, una Neco clásica sustituye a la paloma de la azotea con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "A classic Neco takes over as the level 2 Rooftop Pigeon, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_pigeon_cerberus"
+    },
+    {
+      "id": "161",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Rooftop Pigeon - Level 3",
+      "filename": "Neco Arc - Jungle - Rooftop Pigeon - Level 3.zip",
+      "bytes": 5684461,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! La paloma de la azotea de nivel 3 ahora es una Neco musculosa, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Rooftop Pigeon is now a muscular Neco, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_pigeon_cerberus"
+    },
+    {
+      "id": "162",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Specimen - Level 1",
+      "filename": "Neco Arc - Jungle - Specimen - Level 1.zip",
+      "bytes": 952692,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "El espécimen de la jungla de nivel 1 se convierte en Neco Dust of Osiris. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Specimen turns into Neco Dust of Osiris. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_specimen_01"
+    },
+    {
+      "id": "163",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Specimen - Level 2",
+      "filename": "Neco Arc - Jungle - Specimen - Level 2.zip",
+      "bytes": 1033275,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, Neco Saber sustituye a el espécimen de la jungla con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "Neco Saber takes over as the level 2 Specimen, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_specimen_01"
+    },
+    {
+      "id": "164",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Specimen - Level 3",
+      "filename": "Neco Arc - Jungle - Specimen - Level 3.zip",
+      "bytes": 5458020,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! El espécimen de la jungla de nivel 3 ahora es una Neco musculosa, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Specimen is now a muscular Neco, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_specimen_01"
+    },
+    {
+      "id": "165",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Street Trash - Level 1",
+      "filename": "Neco Arc - Jungle - Street Trash - Level 1.zip",
+      "bytes": 4834153,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La criatura de la basura callejera de nivel 1 se convierte en una Neco clásica. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Street Trash turns into a classic Neco. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_street_trash_01"
+    },
+    {
+      "id": "166",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Street Trash - Level 2",
+      "filename": "Neco Arc - Jungle - Street Trash - Level 2.zip",
+      "bytes": 5013007,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, una Neco clásica sustituye a la criatura de la basura callejera con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "A classic Neco takes over as the level 2 Street Trash, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_street_trash_01"
+    },
+    {
+      "id": "167",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Street Trash - Level 3",
+      "filename": "Neco Arc - Jungle - Street Trash - Level 3.zip",
+      "bytes": 6757233,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! La criatura de la basura callejera de nivel 3 ahora es una Neco musculosa, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Street Trash is now a muscular Neco, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_street_trash_01"
+    },
+    {
+      "id": "168",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Theater Puppeteer - Level 1",
+      "filename": "Neco Arc - Jungle - Theater Puppeteer - Level 1.zip",
+      "bytes": 5770536,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "El titiritero del teatro de nivel 1 se convierte en Neco Dead Apostle Noel. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Theater Puppeteer turns into Neco Dead Apostle Noel. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_theatre_puppeteer_01"
+    },
+    {
+      "id": "169",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Theater Puppeteer - Level 2",
+      "filename": "Neco Arc - Jungle - Theater Puppeteer - Level 2.zip",
+      "bytes": 5835455,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, Neco Vlov sustituye a el titiritero del teatro con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "Neco Vlov takes over as the level 2 Theater Puppeteer, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_theatre_puppeteer_02"
+    },
+    {
+      "id": "170",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Theater Puppeteer - Level 3",
+      "filename": "Neco Arc - Jungle - Theater Puppeteer - Level 3.zip",
+      "bytes": 8534598,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! El titiritero del teatro de nivel 3 ahora es Neco White Len, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Theater Puppeteer is now Neco White Len, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_theatre_puppeteer_03"
+    },
+    {
+      "id": "171",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Underground - Level 1",
+      "filename": "Neco Arc - Jungle - Underground - Level 1.zip",
+      "bytes": 1192722,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La criatura subterránea de nivel 1 se convierte en Neco The Count of Monte Cristo. Fíjate en el baile y escucha los sonidos de aparición y muerte.",
+        "en": "The level 1 Underground turns into Neco The Count of Monte Cristo. Watch the dance and listen for custom spawn and death sounds."
+      },
+      "level": 1,
+      "moduleId": "obj_level1_neutral_underhand_01"
+    },
+    {
+      "id": "172",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Underground - Level 2",
+      "filename": "Neco Arc - Jungle - Underground - Level 2.zip",
+      "bytes": 1271804,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En el nivel 2, Neco Mash sustituye a la criatura subterránea con baile y sonidos de aparición y muerte. Los otros niveles quedan igual.",
+        "en": "Neco Mash takes over as the level 2 Underground, with a dance and spawn and death sounds. Other levels stay the same."
+      },
+      "level": 2,
+      "moduleId": "obj_level2_neutral_underhand_01"
+    },
+    {
+      "id": "173",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle - Underground - Level 3",
+      "filename": "Neco Arc - Jungle - Underground - Level 3.zip",
+      "bytes": 1186198,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Mira quién baila! La criatura subterránea de nivel 3 ahora es Neco Ushiwakamaru, con sonidos al aparecer y al caer en combate.",
+        "en": "Look who’s dancing! The level 3 Underground is now Neco Ushiwakamaru, with sound effects on spawn and defeat."
+      },
+      "level": 3,
+      "moduleId": "obj_level3_neutral_underhand_01"
+    },
+    {
+      "id": "174",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Jungle Camp Spawn Sounds",
+      "filename": "Neco Arc - Jungle Camp Spawn Sounds.zip",
+      "bytes": 131874,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Quieres oír cuándo aparecen los campamentos? Cambia los avisos de los pequeños, medianos y grandes y conserva sus modelos.",
+        "en": "Want to hear when camps spawn? Change the cues for small, medium and large camps while keeping their models."
+      },
+      "moduleId": "obj_camp_sounds"
+    },
+    {
+      "id": "175",
+      "folder": "07 - Jungle and Mid Boss",
+      "subfolder": "",
+      "title": "Neco Arc - Mid Boss - G-Akiha and Sounds",
+      "filename": "Neco Arc - Mid Boss - G-Akiha and Sounds.zip",
+      "bytes": 6999628,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "G-Akiha ocupa el centro del mapa. Cambia el jefe, su icono, efectos y música, con sonidos de llegada, poca vida y muerte.",
+        "en": "G-Akiha takes center stage as the Mid Boss. Get a new icon, effects, music and cues for arrival, low health and defeat."
+      },
+      "moduleId": "obj_midboss"
+    },
+    {
+      "id": "176",
+      "folder": "08 - Shops and Newspaper",
+      "subfolder": "",
+      "title": "Afterschool Alliance Newsstand",
+      "filename": "Neco Arc - Afterschool Alliance Newsstand.zip",
+      "bytes": 938750567,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Extra, extra! Sion, Satsuki y Riesbyfe convierten el quiosco de periódicos en un escenario animado con música propia.",
+        "en": "Extra, extra! Sion, Satsuki and Riesbyfe turn the newsstand into an animated stage with its own music."
+      },
+      "moduleId": "scene_news_sc"
+    },
+    {
+      "id": "177",
+      "folder": "08 - Shops and Newspaper",
+      "subfolder": "",
+      "title": "Ahnenerbe Cafe Music",
+      "filename": "Neco Arc - Ahnenerbe Cafe Music.zip",
+      "bytes": 2313807,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Pásate por la tienda normal y escucha el tema de Ahnenerbe mientras decides en qué gastar tus almas.",
+        "en": "Stop by the regular shop and enjoy the Ahnenerbe theme while you decide how to spend your souls."
+      },
+      "moduleId": "shop_music"
+    },
+    {
+      "id": "178",
+      "folder": "08 - Shops and Newspaper",
+      "subfolder": "",
+      "title": "Ahnenerbe Cafe Storefronts",
+      "filename": "Neco Arc - Ahnenerbe Cafe Storefronts.zip",
+      "bytes": 40765071,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Te monté una cafetería en plena calle. Ahnenerbe reemplaza los puestos de la tienda con letreros, mostradores y personajes animados.",
+        "en": "I opened a café right on your street! Ahnenerbe takes over the shop stalls with new signs, counters and animated characters."
+      },
+      "moduleId": "scene_shop_sc"
+    },
+    {
+      "id": "179",
+      "folder": "08 - Shops and Newspaper",
+      "subfolder": "",
+      "title": "Ahnenerbe Pixel Art Shop Interface",
+      "filename": "Neco Arc - Ahnenerbe Pixel Art Shop Interface.zip",
+      "bytes": 3733513,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Abre la tienda y verás el arte pixelado de Ahnenerbe en las categorías, los niveles de objetos y la pantalla de compra.",
+        "en": "Open the shop to see Ahnenerbe pixel art on the category tabs, item tiers and purchase screen."
+      },
+      "moduleId": "shop_art"
+    },
+    {
+      "id": "180",
+      "folder": "08 - Shops and Newspaper",
+      "subfolder": "",
+      "title": "Secret Shop Music",
+      "filename": "Neco Arc - Secret Shop Music.zip",
+      "bytes": 2313761,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Encontraste la tienda secreta? Aquí puedes ponerle el tema de Ahnenerbe sin cambiar la música de la tienda normal.",
+        "en": "Found the secret shop? Give it the same Ahnenerbe theme while leaving the regular shop’s music alone."
+      },
+      "moduleId": "shop_secret"
+    },
+    {
+      "id": "181",
+      "folder": "08 - Shops and Newspaper",
+      "subfolder": "",
+      "title": "Shopkeeper Voices",
+      "filename": "Neco Arc - Shopkeeper Voices.zip",
+      "bytes": 2993463,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Kohaku y Hisui atienden el mostrador. Las oirás al abrir la tienda, comprar objetos y recibir consejos del tutorial.",
+        "en": "Kohaku and Hisui are behind the counter. You’ll hear them when you open the shop, buy items and get tutorial tips."
+      },
+      "moduleId": "voice_dealer"
+    },
+    {
+      "id": "182",
+      "folder": "08 - Shops and Newspaper",
+      "subfolder": "",
+      "title": "Silent Newscaster",
+      "filename": "Neco Arc - Silent Newscaster.zip",
+      "bytes": 1196376,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Le quité el micrófono a la reportera. También quedan en silencio sus consejos para principiantes y sus anuncios de temporada.",
+        "en": "I took the reporter’s mic away. That silences her beginner tips and seasonal announcements along with her regular lines."
+      },
+      "moduleId": "voice_news"
+    },
+    {
+      "id": "183",
+      "folder": "09 - Objectives and Items",
+      "subfolder": "",
+      "title": "Magic Carpet",
+      "filename": "Neco Arc - Magic Carpet.zip",
+      "bytes": 374264,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Súbete a la alfombra mágica. Le puse música en bucle para que tengas banda sonora durante el vuelo.",
+        "en": "Hop on the Magic Carpet! I gave it a music loop so you’ve got a soundtrack for the flight."
+      },
+      "moduleId": "fx_carpet"
+    },
+    {
+      "id": "184",
+      "folder": "09 - Objectives and Items",
+      "subfolder": "",
+      "title": "Neco Arc - Respawn and Rejuvenator Ritual",
+      "filename": "Neco Arc - Respawn and Rejuvenator Ritual.zip",
+      "bytes": 12610165,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Chaos, Akiha, Ciel, Hisui, Kohaku y yo nos reunimos para tu ritual de reaparición y para revivirte con el Rejuvenecedor.",
+        "en": "Chaos, Akiha, Ciel, Hisui, Kohaku and I gather for your respawn ritual and your revival with the Rejuvenator."
+      },
+      "moduleId": "hero_ritual"
+    },
+    {
+      "id": "185",
+      "folder": "09 - Objectives and Items",
+      "subfolder": "",
+      "title": "PILK Spirit Urn",
+      "filename": "Neco Arc - PILK Spirit Urn.zip",
+      "bytes": 15335355,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Entrega especial de PILK! La urna se convierte en un cartón con iconos, marcadores del minimapa y sonidos para llevarlo, soltarlo y entregarlo.",
+        "en": "Special PILK delivery! The Spirit Urn becomes a carton with new icons, minimap markers and sounds for carrying, dropping and delivering it."
+      },
+      "moduleId": "urn"
+    },
+    {
+      "id": "186",
+      "folder": "09 - Objectives and Items",
+      "subfolder": "",
+      "title": "Rift Music and Alerts",
+      "filename": "Neco Arc - Rift Music and Alerts.zip",
+      "bytes": 4750715,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La grieta tiene música de captura, un aviso cuando se acaba el tiempo y sonidos distintos si ganas, pierdes o empatas.",
+        "en": "Capture the Rift to hear its music. You’ll also get a time warning and separate cues for a win, loss or draw."
+      },
+      "moduleId": "rift"
+    },
+    {
+      "id": "187",
+      "folder": "09 - Objectives and Items",
+      "subfolder": "",
+      "title": "Spirit Urn - Ciel Voice",
+      "filename": "Neco Arc - Spirit Urn - Ciel Voice.zip",
+      "bytes": 1430230,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Ciel le da voz a la urna. Te habla cuando la recoges o la entregas y hasta te apura si te demoras.",
+        "en": "Ciel gives the Spirit Urn a voice. She talks when you pick it up or deliver it and nudges you if you dawdle."
+      },
+      "moduleId": "voice_jar"
+    },
+    {
+      "id": "188",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Allied Tower Alerts",
+      "filename": "Neco Arc - Allied Tower Alerts.zip",
+      "bytes": 20177,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Nos atacan! Este aviso suena cuando cae una torre aliada o el rival destruye uno de los escudos de tu base.",
+        "en": "We’re under attack! This alert plays when an allied tower falls or the enemy destroys one of your base’s shields."
+      },
+      "moduleId": "fx_friend"
+    },
+    {
+      "id": "189",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Camouflage Music",
+      "filename": "Neco Arc - Camouflage Music.zip",
+      "bytes": 2502244,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Te escondes en el vapor? La música de camuflaje se activa con el efecto de vapor que aparece en tu pantalla.",
+        "en": "Hiding in the steam? Your camouflage theme kicks in when the steam effect rolls across your screen."
+      },
+      "moduleId": "fx_camo"
+    },
+    {
+      "id": "190",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Defeat Music",
+      "filename": "Neco Arc - Defeat Music.zip",
+      "bytes": 132316,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Hasta una derrota merece música. Te cambié el tema que suena al perder, también en Street Brawl.",
+        "en": "Even a loss deserves a soundtrack. You get a new defeat theme when you lose, including in Street Brawl."
+      },
+      "moduleId": "fx_lose"
+    },
+    {
+      "id": "191",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Enemy Tower Alerts",
+      "filename": "Neco Arc - Enemy Tower Alerts.zip",
+      "bytes": 23658,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Una menos! Oirás este aviso al derribar una torre enemiga o romper uno de los escudos de la base rival.",
+        "en": "One down! You’ll hear this cue when your team topples an enemy tower or breaks one of the shields at their base."
+      },
+      "moduleId": "fx_enemy"
+    },
+    {
+      "id": "192",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Hero Reveals",
+      "filename": "Neco Arc - Hero Reveals.zip",
+      "bytes": 10686161,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Mientras se conectan los jugadores, la presentación de los héroes puede sonar de cuatro maneras distintas. ¿Cuál te tocará esta vez?",
+        "en": "The hero reveal has four different audio clips while players connect. Which one will you get this time?"
+      },
+      "moduleId": "fx_reveal"
+    },
+    {
+      "id": "193",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Match Intro",
+      "filename": "Neco Arc - Match Intro.zip",
+      "bytes": 476459,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Te preparé treinta segundos de música para la presentación de la partida, juegues del lado que juegues.",
+        "en": "I put together a thirty-second theme for the match intro. You’ll hear it whichever team you’re on."
+      },
+      "moduleId": "fx_intro"
+    },
+    {
+      "id": "194",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Match Start",
+      "filename": "Neco Arc - Match Start.zip",
+      "bytes": 16330,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Ya! Esta señal de apenas segundo y medio marca el momento en que empieza la partida, después de la presentación.",
+        "en": "Go! This little cue lasts a second and a half and marks the start of the match after the intro."
+      },
+      "moduleId": "fx_start"
+    },
+    {
+      "id": "195",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Melee Kick Hits",
+      "filename": "Neco Arc - Melee Kick Hits.zip",
+      "bytes": 37297,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Dale sonido de patada a los golpes cuerpo a cuerpo. Hay cuatro variantes para los impactos que das y recibes.",
+        "en": "Give your melee hits a kick! You get four impact sounds for the blows you land and the ones you take."
+      },
+      "moduleId": "fx_kick"
+    },
+    {
+      "id": "196",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Melee Punch Hits",
+      "filename": "Neco Arc - Melee Punch Hits.zip",
+      "bytes": 35683,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Prefieres los puñetazos? Tienes cuatro sonidos de impacto para golpes normales y fuertes. Puedes mezclarlos con las patadas en el ensamblador.",
+        "en": "Prefer punches? You get four impact sounds for light and heavy melee hits. Mix them with kicks in the Pack Builder."
+      },
+      "moduleId": "fx_punch"
+    },
+    {
+      "id": "197",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Multi-Kill Announcer",
+      "filename": "Neco Arc - Multi-Kill Announcer.zip",
+      "bytes": 1334626,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Anuncio las bajas dobles, triples y hasta las séxtuples. La racha sigue si el mismo jugador consigue otra baja en diez segundos.",
+        "en": "I call out double kills all the way up to six. The streak continues if the same player scores again within ten seconds."
+      },
+      "moduleId": "fx_multi"
+    },
+    {
+      "id": "198",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Parry Sounds",
+      "filename": "Neco Arc - Parry Sounds.zip",
+      "bytes": 32734,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Escucha al intentar un parry y al acertarlo. También cambié el sonido de bloquear el golpe de un soldado.",
+        "en": "Listen for separate sounds when you try a parry and when you land it. Parrying a trooper gets a cue too."
+      },
+      "moduleId": "fx_parry"
+    },
+    {
+      "id": "199",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Player Death",
+      "filename": "Neco Arc - Player Death.zip",
+      "bytes": 114596,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Ay, esa dolió. Esta señal suena justo cuando mueres y deja intactos los avisos de cuenta atrás y reaparición.",
+        "en": "Ouch, that one hurt. This cue plays the moment you die and leaves your countdown and respawn sounds alone."
+      },
+      "moduleId": "fx_death"
+    },
+    {
+      "id": "200",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Player Respawn",
+      "filename": "Neco Arc - Player Respawn.zip",
+      "bytes": 135979,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡De vuelta a la pelea! Este sonido te recibe justo al reaparecer, cuando ya terminó la cuenta atrás.",
+        "en": "Back in the fight! This sound welcomes you back the moment you respawn, once the countdown is over."
+      },
+      "moduleId": "fx_respawn"
+    },
+    {
+      "id": "201",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Postgame Music",
+      "filename": "Neco Arc - Postgame Music.zip",
+      "bytes": 1302704,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Mientras repasas las estadísticas al final de la partida, te acompaña un tema distinto de los de victoria y derrota.",
+        "en": "Check your stats after the match with a separate postgame theme that plays after the victory or defeat music."
+      },
+      "moduleId": "fx_post"
+    },
+    {
+      "id": "202",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Respawn Countdown",
+      "filename": "Neco Arc - Respawn Countdown.zip",
+      "bytes": 84842,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Ya casi vuelves. Este aviso acompaña la cuenta atrás antes de reaparecer y conserva el sonido de tu regreso.",
+        "en": "Almost there! This cue plays during the countdown before you respawn and leaves the sound of your return alone."
+      },
+      "moduleId": "fx_countdown"
+    },
+    {
+      "id": "203",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Single Kill Announcer",
+      "filename": "Neco Arc - Single Kill Announcer.zip",
+      "bytes": 179740,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Anuncio la primera baja de cada racha. Si pasan más de diez segundos entre bajas del mismo jugador, vuelvo a empezar.",
+        "en": "I announce the first kill of each streak. If a player goes more than ten seconds between kills, I start over."
+      },
+      "moduleId": "fx_single"
+    },
+    {
+      "id": "204",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Veil Walker Music",
+      "filename": "Neco Arc - Veil Walker Music.zip",
+      "bytes": 3167219,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Llevas Veil Walker? Te puse un tema que se activa con el efecto del objeto y deja intacta la música del camuflaje por vapor.",
+        "en": "Equipped Veil Walker? I gave it a theme that kicks in with the item’s effect and leaves the steam camouflage music alone."
+      },
+      "moduleId": "fx_veil"
+    },
+    {
+      "id": "205",
+      "folder": "10 - Match Sounds",
+      "subfolder": "",
+      "title": "Victory Music",
+      "filename": "Neco Arc - Victory Music.zip",
+      "bytes": 215141,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Ganamos! Celebra con un nuevo tema de victoria al terminar la partida. También suena cuando ganas en Street Brawl.",
+        "en": "We won! Celebrate with a new victory theme at the end of the match. You’ll hear it in Street Brawl too."
+      },
+      "moduleId": "fx_win"
+    },
+    {
+      "id": "206",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Brazier Guardian Team Colors",
+      "filename": "Neco Arc - Brazier Guardian Team Colors.zip",
+      "bytes": 6513,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Fíjate en los dos Guardianes con brasero. Cada uno luce los colores Neco de su equipo.",
+        "en": "Take a look at the two brazier Guardians. Each one wears its team’s Neco colors."
+      },
+      "moduleId": "scene_brazier"
+    },
+    {
+      "id": "207",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Generator Team Colors",
+      "filename": "Neco Arc - Generator Team Colors.zip",
+      "bytes": 6827,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Ahora los generadores aliados y enemigos también llevan los colores de sus equipos al estilo Neco.",
+        "en": "You’ll spot the Neco team colors on both friendly and enemy generators, too."
+      },
+      "moduleId": "scene_generators"
+    },
+    {
+      "id": "208",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Hideout Window Skyline",
+      "filename": "Neco Arc - Hideout Window Skyline.zip",
+      "bytes": 5850354,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Asómate a la ventana del refugio. Desde aquí ya puedes ver el cielo de la aldea Neco.",
+        "en": "Peek out the Hideout window. You can see the sky over the Neco village from here!"
+      },
+      "moduleId": "scene_window"
+    },
+    {
+      "id": "209",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Dancing Statues",
+      "filename": "Neco Arc - Midtown Dancing Statues.zip",
+      "bytes": 866608303,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Quién dijo que las estatuas tenían que quedarse quietas? En Midtown, 12 estatuas de Neco Arc bailan en lugar de las originales.",
+        "en": "Who says statues have to stand still? In Midtown, 12 dancing Neco Arc statues take the place of the original figures."
+      },
+      "moduleId": "scene_statues"
+    },
+    {
+      "id": "210",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Framed Posters",
+      "filename": "Neco Arc - Midtown Framed Posters.zip",
+      "bytes": 878992128,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Entre los 132 carteles enmarcados de Midtown hay 89 ilustraciones distintas. ¿Cuántas reconoces?",
+        "en": "Midtown has 132 framed posters featuring 89 different illustrations. How many do you recognize?"
+      },
+      "moduleId": "scene_posters"
+    },
+    {
+      "id": "211",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Night Colors",
+      "filename": "Neco Arc - Midtown Night Colors.zip",
+      "bytes": 71193,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Dale a Midtown un aire nocturno con un ajuste de color que cambia el aspecto de toda la ciudad.",
+        "en": "Give Midtown a nighttime look with custom color grading that changes the mood across the whole city."
+      },
+      "moduleId": "scene_night"
+    },
+    {
+      "id": "212",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Parade Balloons",
+      "filename": "Neco Arc - Midtown Parade Balloons.zip",
+      "bytes": 4798662,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¡Llegó el desfile! Seis globos de la pandilla Neco reemplazan a los globos de temporada de Midtown.",
+        "en": "The parade’s here! Six balloons featuring the Neco crew take the place of Midtown’s seasonal balloons."
+      },
+      "moduleId": "scene_balloons"
+    },
+    {
+      "id": "213",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Street Seats",
+      "filename": "Neco Arc - Midtown Street Seats.zip",
+      "bytes": 872347868,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Buscas dónde sentarte? Ya hay 183 Necos repartidos por los bancos, las sillas y los sofás de Midtown.",
+        "en": "Looking for a seat? There are already 183 Necos lounging on benches, chairs and couches all over Midtown."
+      },
+      "moduleId": "scene_seated"
+    },
+    {
+      "id": "214",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Theater Audience",
+      "filename": "Neco Arc - Midtown Theater Audience.zip",
+      "bytes": 873220096,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Pasa por el teatro de Midtown y mira las butacas. ¡Se han reunido 135 espectadores Neco para la función!",
+        "en": "Stop by the Midtown theater and check the seats. A crowd of 135 Neco fans has turned up for the show!"
+      },
+      "moduleId": "scene_theatre"
+    },
+    {
+      "id": "215",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Village Color Palette",
+      "filename": "Neco Arc - Midtown Village Color Palette.zip",
+      "bytes": 1056658931,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Pinta Midtown con los colores de la aldea Neco. Los verás en las calles, los edificios y hasta en los carteles.",
+        "en": "Paint Midtown in the colors of the Neco village. You’ll see them on the streets, buildings and even the signs."
+      },
+      "moduleId": "scene_palette"
+    },
+    {
+      "id": "216",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Village Gravestones",
+      "filename": "Neco Arc - Midtown Village Gravestones.zip",
+      "bytes": 865847007,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Recorre Midtown con la mirada atenta. Hay 15 lápidas de la aldea Neco repartidas por la ciudad.",
+        "en": "Keep an eye out as you explore Midtown. There are 15 gravestones from the Neco village scattered around the city."
+      },
+      "moduleId": "scene_graves"
+    },
+    {
+      "id": "217",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Village Sky and Clouds",
+      "filename": "Neco Arc - Midtown Village Sky and Clouds.zip",
+      "bytes": 5850855,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Mira hacia arriba y verás el cielo y las nubes de la aldea Neco en las dos versiones de temporada de Midtown.",
+        "en": "Look up to see the Neco village sky and clouds in both seasonal versions of Midtown."
+      },
+      "moduleId": "scene_sky"
+    },
+    {
+      "id": "218",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Village Street Lamps",
+      "filename": "Neco Arc - Midtown Village Street Lamps.zip",
+      "bytes": 866146653,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Busca las cuatro farolas de la aldea Neco que ahora iluminan las calles de Midtown.",
+        "en": "See if you can spot all four Neco village lamps lighting up the streets of Midtown."
+      },
+      "moduleId": "scene_lamps"
+    },
+    {
+      "id": "219",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Midtown Zipline Effects",
+      "filename": "Neco Arc - Midtown Zipline Effects.zip",
+      "bytes": 15189,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Al elegir una tirolesa, verás los colores Neco de cada equipo en el trayecto y en las flechas de selección.",
+        "en": "When you pick a zipline, you’ll see Neco team colors along the route and on the selection arrows."
+      },
+      "moduleId": "scene_lines"
+    },
+    {
+      "id": "220",
+      "folder": "11 - Midtown",
+      "subfolder": "",
+      "title": "Shrine Energy and Team Colors",
+      "filename": "Neco Arc - Shrine Energy and Team Colors.zip",
+      "bytes": 218488,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Los santuarios lucen los colores Neco de cada equipo. Fíjate también en el brillo de sus efectos de energía.",
+        "en": "The shrines wear their teams’ Neco colors. Watch for those same colors in the glow of their energy effects."
+      },
+      "moduleId": "scene_energy"
+    },
+    {
+      "id": "221",
+      "folder": "12 - Hideout",
+      "subfolder": "",
+      "title": "Christmas Hideout and Portraits",
+      "filename": "Neco Arc - Christmas Hideout and Portraits.zip",
+      "bytes": 185009022,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Celebra la Navidad en el refugio con el árbol, el tren y los retratos de Neco Arc. Elige esta edición o la clásica.",
+        "en": "Spend Christmas in the Hideout with the tree, train and Neco Arc portraits. Pick either this edition or the classic one."
+      },
+      "chooseOneWith": [
+        "223"
+      ],
+      "moduleId": "scene_christmas"
+    },
+    {
+      "id": "222",
+      "folder": "12 - Hideout",
+      "subfolder": "",
+      "title": "Clapping Piano Audience",
+      "filename": "Neco Arc - Clapping Piano Audience.zip",
+      "bytes": 182677276,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Vas a tocar el piano? Ya tienes tres fans Neco aplaudiendo desde el sofá de al lado.",
+        "en": "Playing the piano? You’ve already got three Neco fans applauding you from the nearby couch."
+      },
+      "moduleId": "scene_piano"
+    },
+    {
+      "id": "223",
+      "folder": "12 - Hideout",
+      "subfolder": "",
+      "title": "Classic Hideout and Portraits",
+      "filename": "Neco Arc - Classic Hideout and Portraits.zip",
+      "bytes": 164487953,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Vuelve al refugio clásico con la galería de retratos de Neco Arc, sin el árbol ni el tren de Navidad.",
+        "en": "Return to the classic Hideout and its gallery of Neco Arc portraits, without the Christmas tree or train."
+      },
+      "chooseOneWith": [
+        "221"
+      ],
+      "moduleId": "scene_classic"
+    },
+    {
+      "id": "224",
+      "folder": "12 - Hideout",
+      "subfolder": "",
+      "title": "Hideout Lounge Guests",
+      "filename": "Neco Arc - Hideout Lounge Guests.zip",
+      "bytes": 193539413,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Encuentra a 18 invitados Neco entre los taburetes del bar, los sofás y el banco del piano. El trío que aplaude va aparte.",
+        "en": "Meet 18 Neco guests on the bar stools, couches and piano bench. The three clapping fans come separately."
+      },
+      "moduleId": "scene_lounge"
+    },
+    {
+      "id": "225",
+      "folder": "12 - Hideout",
+      "subfolder": "",
+      "title": "Hideout Original Lighting",
+      "filename": "Neco Arc - Hideout Original Lighting.zip",
+      "bytes": 180492487,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Conserva los colores originales del refugio aunque cambies la paleta de Midtown. Ahí es donde más se nota la diferencia.",
+        "en": "Keep the Hideout’s original color grading even when you change Midtown’s palette. That’s when you’ll notice the difference most."
+      },
+      "moduleId": "scene_lut"
+    },
+    {
+      "id": "226",
+      "folder": "12 - Hideout",
+      "subfolder": "",
+      "title": "Play Button Ritual",
+      "filename": "Neco Arc - Play Button Ritual.zip",
+      "bytes": 181958765,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Cuando pulses Jugar en el refugio, verás un ritual con modelos de la pandilla Neco.",
+        "en": "Press Play in the Hideout and watch the Neco crew take center stage in the ritual."
+      },
+      "moduleId": "scene_ritual"
+    },
+    {
+      "id": "227",
+      "folder": "12 - Hideout",
+      "subfolder": "",
+      "title": "Rem Secret Room",
+      "filename": "Neco Arc - Rem Secret Room.zip",
+      "bytes": 189274572,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En la sala secreta de Rem te esperan pan Neco, un póster de Rem, música propia y poses de sueño y despertar.",
+        "en": "Step into Rem’s secret room for Neco bread, a Rem poster, a dedicated soundtrack and poses for sleeping and waking up."
+      },
+      "moduleId": "scene_room"
+    },
+    {
+      "id": "228",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Animated Pause Screen and Countdown",
+      "filename": "Neco Arc - Animated Pause Screen and Countdown.zip",
+      "bytes": 2768630,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La pausa tiene una animación Neco de 90 fotogramas, avisos de cuenta atrás y un sonido al reanudar la partida.",
+        "en": "Pause your match for a 90-frame Neco animation, custom countdown cues and a sound when play resumes."
+      },
+      "moduleId": "scene_pause"
+    },
+    {
+      "id": "229",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Back Button Sound",
+      "filename": "Neco Arc - Back Button Sound.zip",
+      "bytes": 15843,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Cada vez que vuelvas atrás por los menús, escucharás el sonido Neco de cancelar.",
+        "en": "You’ll hear the Neco cancel sound whenever you go back a step in the menus."
+      },
+      "moduleId": "scene_back"
+    },
+    {
+      "id": "230",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Bot Difficulty Cards",
+      "filename": "Neco Arc - Bot Difficulty Cards.zip",
+      "bytes": 28197732,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Elige una partida cooperativa o enfréntate a bots en dificultad fácil, media o difícil desde las tarjetas ilustradas de la aldea.",
+        "en": "Pick co-op or take on easy, medium or hard bots using illustrated cards on the village selection screen."
+      },
+      "moduleId": "scene_bots"
+    },
+    {
+      "id": "231",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Dancing Commend Cursor",
+      "filename": "Neco Arc - Dancing Commend Cursor.zip",
+      "bytes": 5906,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Alguien se lució en la partida? Dale un me gusta con el cursor de Neco Arc bailando.",
+        "en": "Did someone make your day in a match? Give them a like with the dancing Neco Arc cursor."
+      },
+      "moduleId": "scene_like"
+    },
+    {
+      "id": "232",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Game Mode Cards and Voices",
+      "filename": "Neco Arc - Game Mode Cards and Voices.zip",
+      "bytes": 30524203,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En Jugar te esperan siete tarjetas ilustradas con la aldea de fondo. Pasa el cursor sobre cada modo para escuchar su voz.",
+        "en": "The Play page has seven illustrated mode cards against a village backdrop. Hover over each card to hear its matching voice."
+      },
+      "moduleId": "scene_modes"
+    },
+    {
+      "id": "233",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Hero Selection Sounds",
+      "filename": "Neco Arc - Hero Selection Sounds.zip",
+      "bytes": 121905,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Escucha sonidos Neco al abrir la lista de héroes, pasar el cursor, elegir a tu personaje, confirmar y cerrar la selección.",
+        "en": "Hear Neco sounds as you open the roster, hover over heroes, make your pick, confirm it and close the selection screen."
+      },
+      "moduleId": "scene_hero_sounds"
+    },
+    {
+      "id": "234",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Hideout Lobby Music",
+      "filename": "Neco Arc - Hideout Lobby Music.zip",
+      "bytes": 1895870,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Disfruta de una nueva melodía de fondo mientras pasas el rato en el refugio entre partidas.",
+        "en": "Enjoy a new background tune while you hang out in the Hideout between matches."
+      },
+      "moduleId": "scene_lobby"
+    },
+    {
+      "id": "235",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Match Found Sound",
+      "filename": "Neco Arc - Match Found Sound.zip",
+      "bytes": 66922,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "En cuanto encuentres partida, un aviso sonoro Neco te dirá que llegó la hora de jugar.",
+        "en": "When matchmaking finds you a game, a Neco sound cue lets you know it’s time to play."
+      },
+      "moduleId": "scene_match"
+    },
+    {
+      "id": "236",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Matchmaking Music",
+      "filename": "Neco Arc - Matchmaking Music.zip",
+      "bytes": 217734822,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La espera tiene su propia banda sonora. Disfruta de una colección de 25 canciones en las pantallas de búsqueda y espera.",
+        "en": "Your queue has its own soundtrack. Enjoy a collection of 25 tracks on the matchmaking and waiting screens."
+      },
+      "moduleId": "scene_queue"
+    },
+    {
+      "id": "237",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Player Stat Icons",
+      "filename": "Neco Arc - Player Stat Icons.zip",
+      "bytes": 18964,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Consulta tus estadísticas con seis iconos Neco para bajas, asistencias, curación, daño a héroes, daño a objetivos y patrimonio neto.",
+        "en": "Check your stats with six Neco icons for kills, assists, healing, hero damage, objective damage and net worth."
+      },
+      "moduleId": "scene_stats"
+    },
+    {
+      "id": "238",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Village Title Screen and Intro Music",
+      "filename": "Neco Arc - Village Title Screen and Intro Music.zip",
+      "bytes": 37970297,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Abre Deadlock con vistas a la aldea, el logo de Neco Arc, música de introducción y un sonido al empezar.",
+        "en": "Launch Deadlock to a view of the village, the Neco Arc logo, intro music and a sound cue as you start."
+      },
+      "moduleId": "scene_title"
+    },
+    {
+      "id": "239",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Voice Lines Menu Music",
+      "filename": "Neco Arc - Voice Lines Menu Music.zip",
+      "bytes": 2966436,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Explora los diálogos de tus héroes con un tema musical propio para el menú de líneas de voz.",
+        "en": "Browse your heroes’ dialogue with a dedicated background theme for the Voice Lines menu."
+      },
+      "moduleId": "scene_dialogues"
+    },
+    {
+      "id": "240",
+      "folder": "13 - Menus and Interface",
+      "subfolder": "",
+      "title": "Watch Menu Music",
+      "filename": "Neco Arc - Watch Menu Music.zip",
+      "bytes": 3059493,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Mientras decides qué partida ver, escucha el tema musical que acompaña al menú de espectador.",
+        "en": "Enjoy the Watch menu’s own theme while you browse matches and pick a game to spectate."
+      },
+      "moduleId": "scene_watch"
+    },
+    {
+      "id": "241",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Hero Debut",
+      "filename": "Neco Arc - Village Background - Hero Debut.zip",
+      "bytes": 27401185,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La aldea animada aparece detrás del héroe en su presentación de debut. Para verla al elegir personaje, busca el 242.",
+        "en": "The animated village appears behind the hero during their debut. For the character picker, look for 242."
+      },
+      "moduleId": "scene_debut"
+    },
+    {
+      "id": "242",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Hero Selection",
+      "filename": "Neco Arc - Village Background - Hero Selection.zip",
+      "bytes": 27402943,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Elige a tu héroe con nuestra aldea animada de fondo. Si también quieres mis sonidos al seleccionar, busca el 233.",
+        "en": "Pick your hero against our animated village. For my sounds when you browse and confirm your pick, check out 233."
+      },
+      "moduleId": "scene_roster"
+    },
+    {
+      "id": "243",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Hero Vote Results",
+      "filename": "Neco Arc - Village Background - Hero Vote Results.zip",
+      "bytes": 27401045,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Cuando termine la votación de héroes, verás los resultados sobre el paisaje animado de la aldea.",
+        "en": "When the hero vote ends, the results appear against the animated village skyline."
+      },
+      "moduleId": "scene_vote"
+    },
+    {
+      "id": "244",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Match Loading",
+      "filename": "Neco Arc - Village Background - Match Loading.zip",
+      "bytes": 27400771,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Mientras carga la partida, puedes pasear la vista por la aldea animada. El mapa donde jugarás se queda igual.",
+        "en": "Enjoy a view of our animated village while the match loads. The map you play on stays the same."
+      },
+      "moduleId": "scene_loading"
+    },
+    {
+      "id": "245",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - MVP",
+      "filename": "Neco Arc - Village Background - MVP.zip",
+      "bytes": 27413756,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Quién se llevó el MVP? La aldea animada sirve de escenario para presentar al jugador destacado de la partida.",
+        "en": "Who got MVP? The animated village sets the scene for the match’s standout player."
+      },
+      "moduleId": "scene_mvp"
+    },
+    {
+      "id": "246",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Postgame Graphs",
+      "filename": "Neco Arc - Village Background - Postgame Graphs.zip",
+      "bytes": 27413805,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Mira las gráficas de la partida con la aldea animada detrás. Tus datos y resultados siguen siendo los mismos.",
+        "en": "Review your postgame graphs with the animated village in the background. Your numbers and results stay the same."
+      },
+      "moduleId": "scene_graphs"
+    },
+    {
+      "id": "247",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Ranked Player Summary",
+      "filename": "Neco Arc - Village Background - Ranked Player Summary.zip",
+      "bytes": 27400748,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Pon la aldea animada detrás de tu resumen personal en clasificatorias. Para ver el progreso de rango, busca el 248.",
+        "en": "Bring the animated village to your individual ranked summary. For the rank progress screen, look for 248."
+      },
+      "moduleId": "scene_summary"
+    },
+    {
+      "id": "248",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Ranked Progress",
+      "filename": "Neco Arc - Village Background - Ranked Progress.zip",
+      "bytes": 27401966,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La aldea animada te acompaña cuando revisas cómo avanzas de rango después de jugar clasificatorias.",
+        "en": "The animated village appears behind your rank progress as you check how far you’ve climbed."
+      },
+      "moduleId": "scene_progress"
+    },
+    {
+      "id": "249",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Ranked Season",
+      "filename": "Neco Arc - Village Background - Ranked Season.zip",
+      "bytes": 27404492,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Dale a la pantalla de temporada clasificatoria una vista animada de la aldea. El progreso individual tiene su propio ZIP.",
+        "en": "Give the ranked season screen an animated village view. Your personal rank progress screen has a separate ZIP."
+      },
+      "moduleId": "scene_season"
+    },
+    {
+      "id": "250",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Scoreboard",
+      "filename": "Neco Arc - Village Background - Scoreboard.zip",
+      "bytes": 27413786,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "Abre el marcador y verás la aldea en movimiento detrás de las estadísticas de los jugadores.",
+        "en": "Open the scoreboard to see the village in motion behind the player stats."
+      },
+      "moduleId": "scene_score"
+    },
+    {
+      "id": "251",
+      "folder": "14 - Backgrounds",
+      "subfolder": "",
+      "title": "Village Background - Team Results",
+      "filename": "Neco Arc - Village Background - Team Results.zip",
+      "bytes": 27415326,
+      "kind": "standalone",
+      "downloadUrl": null,
+      "speech": {
+        "es": "La aldea animada enmarca los resultados de los dos equipos. Para cambiar también la música posterior, busca el 201.",
+        "en": "The animated village frames both teams’ results. For the music that plays after the match, see 201."
+      },
+      "moduleId": "scene_teams"
+    },
+    {
+      "id": "259",
+      "folder": "16 - Pack Builder",
+      "subfolder": "",
+      "title": "Neco Arc - Pack Builder",
+      "filename": "Neco Arc - Pack Builder.zip",
+      "bytes": 95499307,
+      "kind": "tool",
+      "downloadUrl": null,
+      "speech": {
+        "es": "¿Quieres mezclar tus favoritos? Extrae Pack Builder, deja los ZIP individuales sin descomprimir en Mods y crea tu colección. La herramienta combina los archivos compartidos.",
+        "en": "Want to mix your favorites? Extract Pack Builder, put the unopened standalone ZIPs in Mods and build your collection. It merges shared game files."
+      }
+    }
+  ]
+}

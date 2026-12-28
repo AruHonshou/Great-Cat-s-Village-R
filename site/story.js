@@ -1,5 +1,6 @@
-import {createSpeaker} from './speaker.js';
-import {conversations} from './conversations.js?v=4';
+import {createSpeaker} from './speaker.js?v=2';
+import {conversations} from './conversations.js?v=5';
+import {createCatalog} from './catalog.js';
 import {welcome,watchDownloads} from './download-count.js';
 import {supporterBoard} from './supporter-board.js';
 import {createSound,bindSounds,createVoicePicker} from './music.js?v=2';
@@ -13,6 +14,11 @@ const sound=createSound();
 installVolume(sound,()=>sound.resume());
 const pickVoice=createVoicePicker();
 const speaker=createSpeaker($('#neco'),sound.voiceLevel);
+const catalog=createCatalog($('#catalog'),speaker,go);
+const catalogScenes=new Set(['catalog','builder']);
+// Preserve bookmarks to the old guide and the former complete-collection tab.
+const oldGuide=new Set(('complete contents heroes big-models original-size hud voices audio npc announcer rift world '+
+  'city hideout regular-hideout village shop teams patrons guardians jungle troopers items buffs crates rejuvenator urn').split(' '));
 sound.prepare(location.hash==='#skins');
 bindSounds(sound);
 const village=import('./character-stage.js').then(mod=>mod.showVillage($('#village')))
@@ -160,9 +166,11 @@ function typeLine(text,immediate,intro){
 function route(instant=false,starting=false){
   const previous=starting?'':scene;
   const hash=location.hash.slice(1);
-  const key=hash==='the-mod'?'project':hash;
-  scene=key==='skins'||Object.hasOwn(scenes,key)?key:'home';
+  const key=oldGuide.has(hash)?'catalog':hash==='the-mod'?'project':hash;
+  if(oldGuide.has(hash))history.replaceState({trail},'',sceneURL(key));
+  scene=key==='skins'||catalogScenes.has(key)||Object.hasOwn(scenes,key)?key:'home';
   const selecting=scene==='skins';
+  const browsing=catalogScenes.has(scene);
   const returning=!started&&hash==='home';
   const intro=!started&&scene==='home'&&!returning;
   // Keep shared links to individual heroes and FAQ topics directly accessible.
@@ -171,7 +179,8 @@ function route(instant=false,starting=false){
   if(!waitingForStart){
     sound.scene(selecting);
     // A language refresh or a new selected skin is still the same dialogue.
-    if((starting||previous||!sound.locked)&&!document.hidden){
+    if(browsing)sound.stopVoice();
+    else if((starting||previous||!sound.locked)&&!document.hidden){
       const voice=pickVoice(scene,previous);
       if(voice)sound.speak(voice);
     }
@@ -180,10 +189,20 @@ function route(instant=false,starting=false){
   entrance=null;
   board.hide();
   cancelAnimationFrame(typing);typing=0;
-  story.hidden=selecting;cast.hidden=!selecting;
+  story.hidden=selecting||browsing;cast.hidden=!selecting;
+  if(catalogScenes.has(previous)&&!browsing){
+    catalog.hide();
+    $('#speaker').append($('#neco'));
+  }
   document.body.classList.toggle('selecting',selecting);
   $('.navigation').hidden=scene==='home';
-  $('#home').hidden=trail.at(-1)==='home'||(!trail.length&&(selecting||scenes[scene]?.back==='home'));
+  $('#home').hidden=trail.at(-1)==='home'||(!trail.length&&(selecting||browsing||scenes[scene]?.back==='home'));
+  if(browsing){
+    if(!catalogScenes.has(previous))$('#catalog-portrait').append($('#neco'));
+    selector?.then(mod=>{if(scene!=='skins')mod?.hideSelector()});
+    catalog.show(lang,scene);
+    return;
+  }
   if(selecting){
     speaker.talk(false);
     if(!selector)selector=import('./selector.js').catch(error=>{
@@ -201,8 +220,6 @@ function route(instant=false,starting=false){
   story.classList.toggle('staged',!intro);
   speaker.pose(node.face);
   $('#choices').hidden=!node.choices.length;
-  $('#mod-file').hidden=!node.file;
-  $('#mod-file').textContent=node.file||'';
   const choices=waitingForStart?[{start:true,label:t('Empezar','Start')}]:node.choices;
   $('#choices').classList.toggle('five',choices.length===5);
   strip.replaceChildren(...choices.map(makeOption));
@@ -276,6 +293,7 @@ function menuPad(now){
     return;
   }
   if(tap[1]&&scene!=='home')return $('#back').click();
+  if(catalogScenes.has(scene))return catalog.navigate(tap);
   if(scene==='skins'||scene==='donors')return;
   if(tap[12]||tap[14])moveChoice(-1);
   else if(tap[13]||tap[15])moveChoice(1);
@@ -288,9 +306,10 @@ document.addEventListener('keydown',e=>{
     if(['Escape','Enter',' '].includes(e.key)){e.preventDefault();sound.cue('cancel');look(false)}
     return;
   }
-  if(document.querySelector('dialog[open]')||e.target.matches('input,select'))return;
+  if(e.defaultPrevented||e.isComposing||document.querySelector('dialog[open]'))return;
+  if(e.target.matches('input,select')&&!(e.target.id==='catalog-query'&&e.key==='Escape'))return;
   if(e.key==='Escape'&&scene!=='home'){e.preventDefault();sound.cue('cancel');back();return}
-  if(scene==='skins')return;
+  if(scene==='skins'||catalogScenes.has(scene))return;
   if(scene==='donors'&&!typing)return;
   if(e.key==='ArrowUp'||e.key==='ArrowDown'){
     e.preventDefault();
