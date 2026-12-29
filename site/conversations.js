@@ -8,10 +8,11 @@ export function conversations(lang,stats,duelUrl) {
   const scene = (face, back, es, en, ...choices) => ({ face, text: t(es, en), choices, back });
 
   const skins = go('skins', 'Elegir un héroe', 'Choose a hero');
-  const contact = go('contact', 'Contactar con AruHonshou', 'Contact AruHonshou');
+  const commissions = {...go('commissions', 'Comisiones', 'Commissions'), icon:'commission'};
   const fullMod = link('https://gamebanana.com/mods/721867', 'Mod completo en GameBanana', 'Full mod on GameBanana');
   const gamebanana = link(fullMod.href, 'Proyecto en GameBanana', 'Project on GameBanana');
-  const x = link('https://x.com/Honshou__Aru', 'X · @Honshou__Aru');
+  const handle = '@Honshou__Aru';
+  const x = link('https://x.com/Honshou__Aru', 'X · '+handle);
   const discord = link('https://discord.com/users/413389568029753354', 'Discord');
 
   const catalog = go('catalog', 'MOD COMPLETO INDIVIDUAL');
@@ -24,7 +25,7 @@ export function conversations(lang,stats,duelUrl) {
       choices:[
         ...(duel ? [{...link(duel.href, gameLabel), sameTab:true}] : []),
         go('skins', 'Ver los 44 personajes', 'View all 44 characters'),
-        catalog, fullMod,
+        catalog, commissions, fullMod,
         go('more', 'Más información', 'More information'),
       ],
     },
@@ -38,7 +39,7 @@ export function conversations(lang,stats,duelUrl) {
       'What would you like to know about Great Cat’s Village R?',
       go('project', 'El proyecto y sus créditos', 'Project and credits'),
       go('faq', 'Preguntas frecuentes', 'Frequently asked questions'),
-      go('commissions', 'Encargar un mod', 'Commission a mod'),
+      commissions,
       go('support', 'Apoyar el proyecto', 'Support the project')),
 
     project: scene(109, 'more',
@@ -117,33 +118,26 @@ export function conversations(lang,stats,duelUrl) {
       'Leave a comment on GameBanana describing what happened. Include the character and the versions of the mod and Deadlock you’re using.',
       gamebanana),
 
-    commissions: scene(118, 'more',
-      '¿Tienes una idea para un mod? Los precios están en USD. AruHonshou confirma el encargo y su disponibilidad contigo.',
-      'Have a mod in mind? These prices are in USD. AruHonshou will confirm the details and availability before starting.',
-      go('commission-models', 'Modelos y objetos', 'Models and objects'),
-      go('commission-poses', 'Poses y animaciones', 'Poses and animations'),
-      go('commission-effects', 'Imágenes, sonidos y partículas', 'Images, sounds and particles'),
-      contact),
-
-    'commission-models': scene(106, 'commissions',
-      'Reemplazar el modelo de un personaje cuesta 35 USD. Modelar un objeto para el juego también cuesta 35 USD.',
-      'Replacing a character model costs $35 USD. Modeling an in-game object also costs $35 USD.',
-      contact),
-
-    'commission-poses': scene(106, 'commissions',
-      'Las poses animadas cuestan 35 USD. Una pose de presentación para la selección, el MVP o el jugador clave cuesta 25 USD.',
-      'Animated poses cost $35 USD. A presentation pose for hero select, MVP or key player costs $25 USD.',
-      contact),
-
-    'commission-effects': scene(106, 'commissions',
-      'Cada imagen o sonido cuesta 5 USD. Modificar los efectos de partículas cuesta 25 USD.',
-      'Each image or sound costs $5 USD. Changing particle effects costs $25 USD.',
-      contact),
-
-    contact: scene(118, 'commissions',
-      'Escríbele a AruHonshou por X o Discord. Describe tu idea, el servicio y la cantidad. Adjunta referencias si las tienes.',
-      'Message AruHonshou on X or Discord. Include your idea, the service, the quantity and any references you have.',
-      x, discord),
+    commissions: {
+      ...scene(118, 'home',
+        'Programo con ayuda de IA. Si te parece bien, ¡cuéntame tu idea! Si prefieres que no use IA, no soy la persona indicada para tu encargo.',
+        'I use AI to help me code. If that works for you, tell me about your idea! If you want someone who works without AI, I’m not the right fit.',
+        {...x, icon:'x', label:handle, accessibleLabel:x.label}, {...discord, icon:'discord'}),
+      speaker: 'AruHonshou',
+      title: commissions.label,
+      currency: t('Precios en USD', 'Prices in USD'),
+      instruction: t('Combina servicios', 'Pick your services'),
+      services: [
+        ['model', 65, t('Modelado 3D', '3D modeling'), t('Creo un modelo desde cero con tus referencias', 'A new model built from your references')],
+        ['hero', 35, t('Reemplazo de héroe', 'Hero replacement'), t('Adapto tu modelo a un héroe de Deadlock', 'Fit your model to a Deadlock hero')],
+        ['object', 25, t('Reemplazo de objeto 3D', '3D object replacement'), t('Con un modelo a medida o uno que elijas', 'Use a custom model or one you choose')],
+        ['motion', 40, t('Pose animada', 'Animated pose'), t('Movimiento personalizado para tu héroe', 'Custom movement for your hero')],
+        ['mvp', 20, t('Pose de MVP', 'MVP pose'), t('Para la pantalla de fin de partida', 'For the end-of-match screen')],
+        ['pose', 20, t('Pose de presentación', 'Showcase pose'), t('Para la selección de héroe', 'For the hero selection screen')],
+        ['particles', 25, t('Efectos de partículas', 'Particle effects'), t('Modifico un efecto del juego', 'Customize an in-game effect')],
+        ['media', 10, t('Imagen o sonido', 'Image or sound'), t('Por cada imagen o archivo de audio', 'Per image or audio file')],
+      ]
+    },
 
     support: scene(108, 'more',
       'Las donaciones son opcionales y ayudan a mantener el mod. Los encargos se pagan aparte. ¡Gracias por apoyar el proyecto!',

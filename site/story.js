@@ -1,5 +1,6 @@
 import {createSpeaker} from './speaker.js?v=2';
-import {conversations} from './conversations.js?v=5';
+import {conversations} from './conversations.js?v=8';
+import {createCommissionBoard} from './commissions.js?v=2';
 import {createCatalog} from './catalog.js';
 import {welcome,watchDownloads} from './download-count.js';
 import {supporterBoard} from './supporter-board.js';
@@ -16,6 +17,7 @@ const pickVoice=createVoicePicker();
 const speaker=createSpeaker($('#neco'),sound.voiceLevel);
 const catalog=createCatalog($('#catalog'),speaker,go);
 const catalogScenes=new Set(['catalog','builder']);
+const formerCommissionPages=new Set(['commission-models','commission-poses','commission-effects','contact']);
 // Preserve bookmarks to the old guide and the former complete-collection tab.
 const oldGuide=new Set(('complete contents heroes big-models original-size hud voices audio npc announcer rift world '+
   'city hideout regular-hideout village shop teams patrons guardians jungle troopers items buffs crates rejuvenator urn').split(' '));
@@ -41,6 +43,7 @@ const name=(el,value)=>{el.title=value;el.setAttribute('aria-label',value)};
 let scenes,scene='',trail=[],choice=0,typing=0,started=false;
 let selector,stats,entrance,waitingForStart=false;
 const board=supporterBoard($('#supporters'));
+const commissions=createCommissionBoard($('#commission-board'),strip,sound);
 
 function settings(){
   name($('#home'),t('Inicio','Home'));
@@ -103,6 +106,16 @@ function makeOption(item,i){
   title.className='option-text';
   title.textContent=item.label;
   b.append(panel,title);
+  if(item.accessibleLabel)b.setAttribute('aria-label',item.accessibleLabel);
+  if(item.to==='commissions')b.classList.add('commission-link');
+  if(item.icon){
+    const icon=document.createElementNS('http://www.w3.org/2000/svg','svg');
+    const use=document.createElementNS(icon.namespaceURI,'use');
+    use.setAttribute('href','#icon-'+item.icon);
+    icon.setAttribute('aria-hidden','true');
+    icon.append(use);
+    title.before(icon);
+  }
   if(item.href){
     b.href=item.href;
     if(!item.sameTab){
@@ -166,9 +179,11 @@ function typeLine(text,immediate,intro){
 function route(instant=false,starting=false){
   const previous=starting?'':scene;
   const hash=location.hash.slice(1);
-  const key=oldGuide.has(hash)?'catalog':hash==='the-mod'?'project':hash;
-  if(oldGuide.has(hash))history.replaceState({trail},'',sceneURL(key));
+  const alias=oldGuide.has(hash)?'catalog':formerCommissionPages.has(hash)?'commissions':null;
+  const key=alias||(hash==='the-mod'?'project':hash);
+  if(alias)history.replaceState({trail},'',sceneURL(key));
   scene=key==='skins'||catalogScenes.has(key)||Object.hasOwn(scenes,key)?key:'home';
+  if(scene!=='commissions')commissions.close();
   const selecting=scene==='skins';
   const browsing=catalogScenes.has(scene);
   const returning=!started&&hash==='home';
@@ -218,15 +233,22 @@ function route(instant=false,starting=false){
   story.classList.remove('ready');
   story.classList.toggle('enter',intro);
   story.classList.toggle('staged',!intro);
+  story.classList.toggle('commission-scene',scene==='commissions');
+  $('#commission-board').hidden=scene!=='commissions';
+  if(scene==='commissions')commissions.show(node,lang);
+  $('#speech .speaker-name').textContent=node.speaker||'Neco-Arc';
   speaker.pose(node.face);
   $('#choices').hidden=!node.choices.length;
-  const choices=waitingForStart?[{start:true,label:t('Empezar','Start')}]:node.choices;
+  const choices=waitingForStart
+    ? [{start:true,label:t('Empezar','Start')},...node.choices.filter(item=>item.to==='commissions')]
+    : node.choices;
   $('#choices').classList.toggle('five',choices.length===5);
+  $('#choices').classList.toggle('six',choices.length===6);
   strip.replaceChildren(...choices.map(makeOption));
   highlight(instant?old:0);
   if(scene==='donors')board.show(lang);
   if(scene==='creator')showDownloads();
-  typeLine(node.text,instant||returning,intro);
+  typeLine(node.text,instant||returning||scene==='commissions',intro);
 }
 function showDownloads(){
   if(scene==='creator'){
@@ -276,7 +298,12 @@ function moveChoice(step){
 }
 function confirmChoice(){
   if(typing)finish();
+  else if(scene==='commissions')commissions.navigate('confirm');
   else strip.children[choice]?.click();
+}
+function moveMenu(direction){
+  if(scene==='commissions'&&commissions.navigate(direction))return;
+  moveChoice(direction==='ArrowUp'||direction==='ArrowLeft'?-1:1);
 }
 const pads=createGamepad(),readMenu=createPadNavigation();
 // A held confirm from the arcade's return link must not reopen it.
@@ -287,7 +314,9 @@ function menuPad(now){
   const ready=!!scene&&!document.hidden&&document.hasFocus();
   const tap=readMenu(pad,now,!ready||!acceptPad);
   acceptPad=ready;
-  if(!tap.some(Boolean)||$('dialog[open]'))return;
+  if(!tap.some(Boolean))return;
+  if($('#commission-request').open)return commissions.navigateDialog(tap);
+  if($('dialog[open]'))return;
   if(document.body.classList.contains('scenery')){
     if(tap[0]||tap[1])$('#return-to-story').click();
     return;
@@ -295,8 +324,10 @@ function menuPad(now){
   if(tap[1]&&scene!=='home')return $('#back').click();
   if(catalogScenes.has(scene))return catalog.navigate(tap);
   if(scene==='skins'||scene==='donors')return;
-  if(tap[12]||tap[14])moveChoice(-1);
-  else if(tap[13]||tap[15])moveChoice(1);
+  if(tap[12])moveMenu('ArrowUp');
+  else if(tap[13])moveMenu('ArrowDown');
+  else if(tap[14])moveMenu('ArrowLeft');
+  else if(tap[15])moveMenu('ArrowRight');
   else if(tap[0])confirmChoice();
 }
 requestAnimationFrame(menuPad);
@@ -311,9 +342,9 @@ document.addEventListener('keydown',e=>{
   if(e.key==='Escape'&&scene!=='home'){e.preventDefault();sound.cue('cancel');back();return}
   if(scene==='skins'||catalogScenes.has(scene))return;
   if(scene==='donors'&&!typing)return;
-  if(e.key==='ArrowUp'||e.key==='ArrowDown'){
+  if(e.key==='ArrowUp'||e.key==='ArrowDown'||(scene==='commissions'&&(e.key==='ArrowLeft'||e.key==='ArrowRight'))){
     e.preventDefault();
-    moveChoice(e.key==='ArrowUp'?-1:1);
+    moveMenu(e.key);
   }else if((e.key==='Enter'||e.key===' ')&&!e.target.closest('button,a')){
     e.preventDefault();
     if(!e.repeat)confirmChoice();
