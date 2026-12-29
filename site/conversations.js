@@ -120,22 +120,22 @@ export function conversations(lang,stats,duelUrl) {
 
     commissions: {
       ...scene(118, 'home',
-        'Programo con ayuda de IA. Si te parece bien, ¡cuéntame tu idea! Si prefieres que no use IA, no soy la persona indicada para tu encargo.',
-        'I use AI to help me code. If that works for you, tell me about your idea! If you want someone who works without AI, I’m not the right fit.',
+        'Soy Aru, ingeniero en sistemas con 6 años de experiencia. Actualmente hago mods por hobby y programo con ayuda de la IA. Si estás de acuerdo, ¡adelante, haz tu encargo! Si no, no soy el indicado para ti.',
+        'I’m Aru, a systems engineer with 6 years of experience. I make mods as a hobby and use AI to help me write code. If you’re comfortable with that, go ahead and send me your request! If not, I’m not the right fit for you.',
         {...x, icon:'x', label:handle, accessibleLabel:x.label}, {...discord, icon:'discord'}),
       speaker: 'AruHonshou',
       title: commissions.label,
       currency: t('Precios en USD', 'Prices in USD'),
       instruction: t('Combina servicios', 'Pick your services'),
       services: [
-        ['model', 65, t('Modelado 3D', '3D modeling'), t('Creo un modelo desde cero con tus referencias', 'A new model built from your references')],
+        ['model', 50, t('Modelado 3D', '3D modeling'), t('Creo un modelo desde cero con tus referencias', 'A new model built from your references')],
         ['hero', 35, t('Reemplazo de héroe', 'Hero replacement'), t('Adapto tu modelo a un héroe de Deadlock', 'Fit your model to a Deadlock hero')],
         ['object', 25, t('Reemplazo de objeto 3D', '3D object replacement'), t('Con un modelo a medida o uno que elijas', 'Use a custom model or one you choose')],
-        ['motion', 40, t('Pose animada', 'Animated pose'), t('Movimiento personalizado para tu héroe', 'Custom movement for your hero')],
+        ['motion', 35, t('Pose animada', 'Animated pose'), t('Movimiento personalizado para tu héroe', 'Custom movement for your hero')],
         ['mvp', 20, t('Pose de MVP', 'MVP pose'), t('Para la pantalla de fin de partida', 'For the end-of-match screen')],
         ['pose', 20, t('Pose de presentación', 'Showcase pose'), t('Para la selección de héroe', 'For the hero selection screen')],
         ['particles', 25, t('Efectos de partículas', 'Particle effects'), t('Modifico un efecto del juego', 'Customize an in-game effect')],
-        ['media', 10, t('Imagen o sonido', 'Image or sound'), t('Por cada imagen o archivo de audio', 'Per image or audio file')],
+        ['media', 5, t('Imagen o sonido', 'Image or sound'), t('Por cada imagen o archivo de audio', 'Per image or audio file')],
       ]
     },
 

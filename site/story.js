@@ -1,5 +1,5 @@
 import {createSpeaker} from './speaker.js?v=2';
-import {conversations} from './conversations.js?v=8';
+import {conversations} from './conversations.js?v=9';
 import {createCommissionBoard} from './commissions.js?v=2';
 import {createCatalog} from './catalog.js';
 import {welcome,watchDownloads} from './download-count.js';
