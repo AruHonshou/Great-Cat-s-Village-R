@@ -3736,14 +3736,14 @@
       "id": "183",
       "folder": "09 - Objectives and Items",
       "subfolder": "",
-      "title": "Magic Carpet",
-      "filename": "Neco Arc - Magic Carpet.zip",
-      "bytes": 374264,
+      "title": "Magic Carpet Convertible",
+      "filename": "Neco Arc - Magic Carpet Convertible.zip",
+      "bytes": 4834015,
       "kind": "standalone",
       "downloadUrl": null,
       "speech": {
-        "es": "Súbete a la alfombra mágica. Le puse música en bucle para que tengas banda sonora durante el vuelo.",
-        "en": "Hop on the Magic Carpet! I gave it a music loop so you’ve got a soundtrack for the flight."
+        "es": "¡Yo conduzco el descapotable y tu héroe va atrás! Canto mientras volamos. Si tenías la versión anterior, desactiva pak316_dir.vpk antes de instalar esta.",
+        "en": "I drive the convertible and your hero rides in the back! I sing while we fly. If you had the old version, disable pak316_dir.vpk before installing this one."
       },
       "moduleId": "fx_carpet"
     },
